@@ -1,0 +1,2146 @@
+{
+ "levels": [
+  {
+   "id": 40001401,
+   "eventid": 40001,
+   "difficulty": 1,
+   "levelpicselect": 15655,
+   "levelpicgrey": 15654,
+   "leveltitle": 1901684,
+   "levelname": 1901638,
+   "levelinfo": 1901692,
+   "levelentrylocation": "-31,625",
+   "unlockCondition": 0,
+   "forebattleplot": 1,
+   "afterbattleplot": 2,
+   "plotdescribe": 1901700,
+   "bosslevelornot": 0,
+   "suggestlevel": 80,
+   "levelstart": "2022-08-18 04:00:00",
+   "levelend": "2022-11-14 03:59:59",
+   "monsterformid": 10045,
+   "battleid": 11141,
+   "battlesceneid": 20054,
+   "spirit": 10,
+   "firstItems": [
+    35008
+   ],
+   "firstItemNums": [
+    50
+   ],
+   "mayDropItems": [
+    75001,
+    75002
+   ],
+   "mayDropItemsNums": [
+    1,
+    1
+   ],
+   "sureDropItems": [
+    35071
+   ],
+   "sureDropItemsNums": [
+    20
+   ]
+  },
+  {
+   "id": 40001402,
+   "eventid": 40001,
+   "difficulty": 1,
+   "levelpicselect": 15657,
+   "levelpicgrey": 15656,
+   "leveltitle": 1901685,
+   "levelname": 1901639,
+   "levelinfo": 1901693,
+   "levelentrylocation": "315,510",
+   "unlockCondition": 40001401,
+   "forebattleplot": 3,
+   "afterbattleplot": 4,
+   "plotdescribe": 1901701,
+   "bosslevelornot": 0,
+   "suggestlevel": 90,
+   "levelstart": "2022-08-18 04:00:01",
+   "levelend": "2022-11-14 03:59:59",
+   "monsterformid": 20003,
+   "battleid": 11142,
+   "battlesceneid": 20054,
+   "spirit": 10,
+   "firstItems": [
+    35008
+   ],
+   "firstItemNums": [
+    50
+   ],
+   "mayDropItems": [
+    75004,
+    75005
+   ],
+   "mayDropItemsNums": [
+    1,
+    1
+   ],
+   "sureDropItems": [
+    35071
+   ],
+   "sureDropItemsNums": [
+    20
+   ]
+  },
+  {
+   "id": 40001403,
+   "eventid": 40001,
+   "difficulty": 1,
+   "levelpicselect": 15659,
+   "levelpicgrey": 15658,
+   "leveltitle": 1901686,
+   "levelname": 1901640,
+   "levelinfo": 1901694,
+   "levelentrylocation": "93,195",
+   "unlockCondition": 40001402,
+   "forebattleplot": 5,
+   "afterbattleplot": 6,
+   "plotdescribe": 1901702,
+   "bosslevelornot": 0,
+   "suggestlevel": 100,
+   "levelstart": "2022-08-18 04:00:02",
+   "levelend": "2022-11-14 03:59:59",
+   "monsterformid": 20079,
+   "battleid": 11143,
+   "battlesceneid": 20054,
+   "spirit": 10,
+   "firstItems": [
+    35008
+   ],
+   "firstItemNums": [
+    50
+   ],
+   "mayDropItems": [
+    75007,
+    75008
+   ],
+   "mayDropItemsNums": [
+    1,
+    1
+   ],
+   "sureDropItems": [
+    35071
+   ],
+   "sureDropItemsNums": [
+    20
+   ]
+  },
+  {
+   "id": 40001404,
+   "eventid": 40001,
+   "difficulty": 1,
+   "levelpicselect": 15651,
+   "levelpicgrey": 15650,
+   "leveltitle": 1901687,
+   "levelname": 1901641,
+   "levelinfo": 1901695,
+   "levelentrylocation": "456,44",
+   "unlockCondition": 40001403,
+   "forebattleplot": 7,
+   "afterbattleplot": 8,
+   "plotdescribe": 1901703,
+   "bosslevelornot": 0,
+   "suggestlevel": 110,
+   "levelstart": "2022-08-18 04:00:03",
+   "levelend": "2022-11-14 03:59:59",
+   "monsterformid": 20176,
+   "battleid": 11144,
+   "battlesceneid": 20055,
+   "spirit": 20,
+   "firstItems": [
+    35008
+   ],
+   "firstItemNums": [
+    50
+   ],
+   "mayDropItems": [
+    75010,
+    75011
+   ],
+   "mayDropItemsNums": [
+    2,
+    2
+   ],
+   "sureDropItems": [
+    35071
+   ],
+   "sureDropItemsNums": [
+    40
+   ]
+  },
+  {
+   "id": 40001405,
+   "eventid": 40001,
+   "difficulty": 1,
+   "levelpicselect": 15661,
+   "levelpicgrey": 15660,
+   "leveltitle": 1901688,
+   "levelname": 1901642,
+   "levelinfo": 1901696,
+   "levelentrylocation": "1082,156",
+   "unlockCondition": 40001404,
+   "forebattleplot": 9,
+   "afterbattleplot": 10,
+   "plotdescribe": 1901704,
+   "bosslevelornot": 0,
+   "suggestlevel": 120,
+   "levelstart": "2022-08-18 04:00:04",
+   "levelend": "2022-11-14 03:59:59",
+   "monsterformid": 20175,
+   "battleid": 11145,
+   "battlesceneid": 20055,
+   "spirit": 20,
+   "firstItems": [
+    35008
+   ],
+   "firstItemNums": [
+    50
+   ],
+   "mayDropItems": [
+    75013,
+    75014
+   ],
+   "mayDropItemsNums": [
+    2,
+    2
+   ],
+   "sureDropItems": [
+    35071
+   ],
+   "sureDropItemsNums": [
+    40
+   ]
+  },
+  {
+   "id": 40001406,
+   "eventid": 40001,
+   "difficulty": 1,
+   "levelpicselect": 15663,
+   "levelpicgrey": 15662,
+   "leveltitle": 1901689,
+   "levelname": 1901643,
+   "levelinfo": 1901697,
+   "levelentrylocation": "1111,565",
+   "unlockCondition": 40001405,
+   "forebattleplot": 11,
+   "afterbattleplot": 12,
+   "plotdescribe": 1901705,
+   "bosslevelornot": 0,
+   "suggestlevel": 130,
+   "levelstart": "2022-08-18 04:00:05",
+   "levelend": "2022-11-14 03:59:59",
+   "monsterformid": 20177,
+   "battleid": 11146,
+   "battlesceneid": 20055,
+   "spirit": 20,
+   "firstItems": [
+    35008
+   ],
+   "firstItemNums": [
+    50
+   ],
+   "mayDropItems": [
+    75016,
+    75017
+   ],
+   "mayDropItemsNums": [
+    2,
+    2
+   ],
+   "sureDropItems": [
+    35071
+   ],
+   "sureDropItemsNums": [
+    40
+   ]
+  },
+  {
+   "id": 40001407,
+   "eventid": 40001,
+   "difficulty": 1,
+   "levelpicselect": 15653,
+   "levelpicgrey": 15652,
+   "leveltitle": 1901690,
+   "levelname": 1901644,
+   "levelinfo": 1901698,
+   "levelentrylocation": "1516,617",
+   "unlockCondition": 40001406,
+   "forebattleplot": 13,
+   "afterbattleplot": 14,
+   "plotdescribe": 1901706,
+   "bosslevelornot": 0,
+   "suggestlevel": 140,
+   "levelstart": "2022-08-18 04:00:06",
+   "levelend": "2022-11-14 03:59:59",
+   "monsterformid": 20178,
+   "battleid": 11147,
+   "battlesceneid": 20055,
+   "spirit": 20,
+   "firstItems": [
+    35008
+   ],
+   "firstItemNums": [
+    50
+   ],
+   "mayDropItems": [
+    74001,
+    74002
+   ],
+   "mayDropItemsNums": [
+    4,
+    4
+   ],
+   "sureDropItems": [
+    35071
+   ],
+   "sureDropItemsNums": [
+    40
+   ]
+  },
+  {
+   "id": 40001408,
+   "eventid": 40001,
+   "difficulty": 1,
+   "levelpicselect": 15665,
+   "levelpicgrey": 15664,
+   "leveltitle": 1901691,
+   "levelname": 1901645,
+   "levelinfo": 1901699,
+   "levelentrylocation": "710,487",
+   "unlockCondition": 40001407,
+   "forebattleplot": 15,
+   "afterbattleplot": 16,
+   "plotdescribe": 1901707,
+   "bosslevelornot": 1,
+   "suggestlevel": 170,
+   "levelstart": "2022-08-18 04:00:07",
+   "levelend": "2022-11-14 03:59:59",
+   "monsterformid": 20209,
+   "battleid": 11148,
+   "battlesceneid": 20055,
+   "spirit": 30,
+   "firstItems": [
+    35008
+   ],
+   "firstItemNums": [
+    50
+   ],
+   "mayDropItems": [],
+   "mayDropItemsNums": [],
+   "sureDropItems": [
+    35071,
+    70001,
+    70002
+   ],
+   "sureDropItemsNums": [
+    100,
+    2,
+    1
+   ]
+  },
+  {
+   "id": 40001409,
+   "eventid": 40001,
+   "difficulty": 2,
+   "levelpicselect": 15655,
+   "levelpicgrey": 15654,
+   "leveltitle": 1901684,
+   "levelname": 1901646,
+   "levelinfo": 1901692,
+   "levelentrylocation": "-31,625",
+   "unlockCondition": 40001417,
+   "forebattleplot": -1,
+   "afterbattleplot": -1,
+   "plotdescribe": 1901700,
+   "bosslevelornot": 0,
+   "suggestlevel": 110,
+   "levelstart": "2022-08-18 04:00:08",
+   "levelend": "2022-11-14 03:59:59",
+   "monsterformid": 10045,
+   "battleid": 11149,
+   "battlesceneid": 20054,
+   "spirit": 20,
+   "firstItems": [
+    35008
+   ],
+   "firstItemNums": [
+    50
+   ],
+   "mayDropItems": [
+    75002,
+    75018,
+    75019
+   ],
+   "mayDropItemsNums": [
+    1,
+    1,
+    1
+   ],
+   "sureDropItems": [
+    35072
+   ],
+   "sureDropItemsNums": [
+    40
+   ]
+  },
+  {
+   "id": 40001410,
+   "eventid": 40001,
+   "difficulty": 2,
+   "levelpicselect": 15657,
+   "levelpicgrey": 15656,
+   "leveltitle": 1901685,
+   "levelname": 1901647,
+   "levelinfo": 1901693,
+   "levelentrylocation": "315,510",
+   "unlockCondition": 40001417,
+   "forebattleplot": -1,
+   "afterbattleplot": -1,
+   "plotdescribe": 1901701,
+   "bosslevelornot": 0,
+   "suggestlevel": 120,
+   "levelstart": "2022-08-18 04:00:09",
+   "levelend": "2022-11-14 03:59:59",
+   "monsterformid": 20003,
+   "battleid": 11150,
+   "battlesceneid": 20054,
+   "spirit": 20,
+   "firstItems": [
+    35008
+   ],
+   "firstItemNums": [
+    50
+   ],
+   "mayDropItems": [
+    75005,
+    75018,
+    75019
+   ],
+   "mayDropItemsNums": [
+    1,
+    1,
+    1
+   ],
+   "sureDropItems": [
+    35072
+   ],
+   "sureDropItemsNums": [
+    40
+   ]
+  },
+  {
+   "id": 40001411,
+   "eventid": 40001,
+   "difficulty": 2,
+   "levelpicselect": 15659,
+   "levelpicgrey": 15658,
+   "leveltitle": 1901686,
+   "levelname": 1901648,
+   "levelinfo": 1901694,
+   "levelentrylocation": "93,195",
+   "unlockCondition": 40001417,
+   "forebattleplot": -1,
+   "afterbattleplot": -1,
+   "plotdescribe": 1901702,
+   "bosslevelornot": 0,
+   "suggestlevel": 130,
+   "levelstart": "2022-08-18 04:00:10",
+   "levelend": "2022-11-14 03:59:59",
+   "monsterformid": 20079,
+   "battleid": 11151,
+   "battlesceneid": 20054,
+   "spirit": 20,
+   "firstItems": [
+    35008
+   ],
+   "firstItemNums": [
+    50
+   ],
+   "mayDropItems": [
+    75008,
+    75018,
+    75019
+   ],
+   "mayDropItemsNums": [
+    1,
+    1,
+    1
+   ],
+   "sureDropItems": [
+    35072
+   ],
+   "sureDropItemsNums": [
+    40
+   ]
+  },
+  {
+   "id": 40001412,
+   "eventid": 40001,
+   "difficulty": 2,
+   "levelpicselect": 15651,
+   "levelpicgrey": 15650,
+   "leveltitle": 1901687,
+   "levelname": 1901649,
+   "levelinfo": 1901695,
+   "levelentrylocation": "456,44",
+   "unlockCondition": 40001417,
+   "forebattleplot": -1,
+   "afterbattleplot": -1,
+   "plotdescribe": 1901703,
+   "bosslevelornot": 0,
+   "suggestlevel": 140,
+   "levelstart": "2022-08-18 04:00:11",
+   "levelend": "2022-11-14 03:59:59",
+   "monsterformid": 20176,
+   "battleid": 11152,
+   "battlesceneid": 20055,
+   "spirit": 40,
+   "firstItems": [
+    35008
+   ],
+   "firstItemNums": [
+    50
+   ],
+   "mayDropItems": [
+    75011,
+    75018,
+    75019
+   ],
+   "mayDropItemsNums": [
+    2,
+    2,
+    2
+   ],
+   "sureDropItems": [
+    35072
+   ],
+   "sureDropItemsNums": [
+    80
+   ]
+  },
+  {
+   "id": 40001413,
+   "eventid": 40001,
+   "difficulty": 2,
+   "levelpicselect": 15661,
+   "levelpicgrey": 15660,
+   "leveltitle": 1901688,
+   "levelname": 1901650,
+   "levelinfo": 1901696,
+   "levelentrylocation": "1082,156",
+   "unlockCondition": 40001417,
+   "forebattleplot": -1,
+   "afterbattleplot": -1,
+   "plotdescribe": 1901704,
+   "bosslevelornot": 0,
+   "suggestlevel": 150,
+   "levelstart": "2022-08-18 04:00:12",
+   "levelend": "2022-11-14 03:59:59",
+   "monsterformid": 20175,
+   "battleid": 11153,
+   "battlesceneid": 20055,
+   "spirit": 40,
+   "firstItems": [
+    35008
+   ],
+   "firstItemNums": [
+    50
+   ],
+   "mayDropItems": [
+    75014,
+    75018,
+    75019
+   ],
+   "mayDropItemsNums": [
+    2,
+    2,
+    2
+   ],
+   "sureDropItems": [
+    35072
+   ],
+   "sureDropItemsNums": [
+    80
+   ]
+  },
+  {
+   "id": 40001414,
+   "eventid": 40001,
+   "difficulty": 2,
+   "levelpicselect": 15663,
+   "levelpicgrey": 15662,
+   "leveltitle": 1901689,
+   "levelname": 1901651,
+   "levelinfo": 1901697,
+   "levelentrylocation": "1111,565",
+   "unlockCondition": 40001417,
+   "forebattleplot": -1,
+   "afterbattleplot": -1,
+   "plotdescribe": 1901705,
+   "bosslevelornot": 0,
+   "suggestlevel": 160,
+   "levelstart": "2022-08-18 04:00:13",
+   "levelend": "2022-11-14 03:59:59",
+   "monsterformid": 20177,
+   "battleid": 11154,
+   "battlesceneid": 20055,
+   "spirit": 40,
+   "firstItems": [
+    35008
+   ],
+   "firstItemNums": [
+    50
+   ],
+   "mayDropItems": [
+    75017,
+    75018,
+    75019
+   ],
+   "mayDropItemsNums": [
+    2,
+    2,
+    2
+   ],
+   "sureDropItems": [
+    35072
+   ],
+   "sureDropItemsNums": [
+    80
+   ]
+  },
+  {
+   "id": 40001415,
+   "eventid": 40001,
+   "difficulty": 2,
+   "levelpicselect": 15653,
+   "levelpicgrey": 15652,
+   "leveltitle": 1901690,
+   "levelname": 1901652,
+   "levelinfo": 1901698,
+   "levelentrylocation": "1516,617",
+   "unlockCondition": 40001417,
+   "forebattleplot": -1,
+   "afterbattleplot": -1,
+   "plotdescribe": 1901706,
+   "bosslevelornot": 0,
+   "suggestlevel": 170,
+   "levelstart": "2022-08-18 04:00:14",
+   "levelend": "2022-11-14 03:59:59",
+   "monsterformid": 20178,
+   "battleid": 11155,
+   "battlesceneid": 20055,
+   "spirit": 40,
+   "firstItems": [
+    35008
+   ],
+   "firstItemNums": [
+    50
+   ],
+   "mayDropItems": [
+    74002,
+    74004,
+    74005
+   ],
+   "mayDropItemsNums": [
+    4,
+    4,
+    4
+   ],
+   "sureDropItems": [
+    35072
+   ],
+   "sureDropItemsNums": [
+    80
+   ]
+  },
+  {
+   "id": 40001416,
+   "eventid": 40001,
+   "difficulty": 2,
+   "levelpicselect": 15665,
+   "levelpicgrey": 15664,
+   "leveltitle": 1901691,
+   "levelname": 1901653,
+   "levelinfo": 1901699,
+   "levelentrylocation": "710,487",
+   "unlockCondition": 40001417,
+   "forebattleplot": 17,
+   "afterbattleplot": -1,
+   "plotdescribe": 1901708,
+   "bosslevelornot": 1,
+   "suggestlevel": 200,
+   "levelstart": "2022-08-18 04:00:15",
+   "levelend": "2022-11-14 03:59:59",
+   "monsterformid": 20216,
+   "battleid": 11156,
+   "battlesceneid": 20055,
+   "spirit": 60,
+   "firstItems": [
+    35008
+   ],
+   "firstItemNums": [
+    50
+   ],
+   "mayDropItems": [],
+   "mayDropItemsNums": [],
+   "sureDropItems": [
+    35072,
+    70001,
+    70002
+   ],
+   "sureDropItemsNums": [
+    200,
+    4,
+    2
+   ]
+  },
+  {
+   "id": 40001417,
+   "eventid": 40001,
+   "difficulty": 1,
+   "levelpicselect": 15665,
+   "levelpicgrey": 15664,
+   "leveltitle": 1901691,
+   "levelname": 1901645,
+   "levelinfo": 1901699,
+   "levelentrylocation": "710,487",
+   "unlockCondition": 40001408,
+   "forebattleplot": -1,
+   "afterbattleplot": -1,
+   "plotdescribe": 1901708,
+   "bosslevelornot": 2,
+   "suggestlevel": 170,
+   "levelstart": "2022-08-18 04:00:16",
+   "levelend": "2022-11-14 03:59:59",
+   "monsterformid": 20209,
+   "battleid": 11157,
+   "battlesceneid": 20055,
+   "spirit": 0,
+   "firstItems": [
+    35008
+   ],
+   "firstItemNums": [
+    100
+   ],
+   "mayDropItems": [],
+   "mayDropItemsNums": [],
+   "sureDropItems": [],
+   "sureDropItemsNums": []
+  },
+  {
+   "id": 40001418,
+   "eventid": 40001,
+   "difficulty": 2,
+   "levelpicselect": 15665,
+   "levelpicgrey": 15664,
+   "leveltitle": 1901691,
+   "levelname": 1901653,
+   "levelinfo": 1901699,
+   "levelentrylocation": "710,487",
+   "unlockCondition": 40001416,
+   "forebattleplot": -1,
+   "afterbattleplot": -1,
+   "plotdescribe": 1901708,
+   "bosslevelornot": 2,
+   "suggestlevel": 200,
+   "levelstart": "2022-08-18 04:00:17",
+   "levelend": "2022-11-14 03:59:59",
+   "monsterformid": 20216,
+   "battleid": 11158,
+   "battlesceneid": 20055,
+   "spirit": 0,
+   "firstItems": [
+    35008
+   ],
+   "firstItemNums": [
+    100
+   ],
+   "mayDropItems": [],
+   "mayDropItemsNums": [],
+   "sureDropItems": [],
+   "sureDropItemsNums": []
+  }
+ ],
+ "difficulty": [
+  {
+   "id": 1,
+   "eventid": 40001,
+   "eventmainbackground": 15707,
+   "levelpic": 12170,
+   "bosspage": 15714,
+   "bosspagetxt": 1900766,
+   "difficultystart": "2022-08-18 04:00:00",
+   "difficultyend": "2022-11-14 03:59:59",
+   "bgm": 135,
+   "backeffect": 1075,
+   "bossdetailtitle": 13057,
+   "bossdetaileffect": 1149
+  },
+  {
+   "id": 2,
+   "eventid": 40001,
+   "eventmainbackground": 15708,
+   "levelpic": 12173,
+   "bosspage": 15714,
+   "bosspagetxt": 1900767,
+   "difficultystart": "2022-11-07 04:00:00",
+   "difficultyend": "2022-11-14 03:59:59",
+   "bgm": 129,
+   "backeffect": 1075,
+   "bossdetailtitle": 13058,
+   "bossdetaileffect": 1150
+  }
+ ],
+ "special": [
+  {
+   "id": 1,
+   "type": "35071;35072"
+  },
+  {
+   "id": 2,
+   "type": "0"
+  },
+  {
+   "id": 3,
+   "type": "60"
+  },
+  {
+   "id": 4,
+   "type": "37"
+  },
+  {
+   "id": 5,
+   "type": "35008;35071"
+  },
+  {
+   "id": 6,
+   "type": "35008;35072"
+  },
+  {
+   "id": 7,
+   "type": "0"
+  },
+  {
+   "id": 8,
+   "type": "0"
+  }
+ ],
+ "funcUnlock": [
+  {
+   "id": 1,
+   "eventid": 40001,
+   "unlocklevel": 40001402
+  },
+  {
+   "id": 2,
+   "eventid": 40001,
+   "unlocklevel": 40001402
+  },
+  {
+   "id": 3,
+   "eventid": 40001,
+   "unlocklevel": 40001402
+  },
+  {
+   "id": 4,
+   "eventid": 40001,
+   "unlocklevel": 40001417
+  },
+  {
+   "id": 5,
+   "eventid": 40001,
+   "unlocklevel": 40001402
+  }
+ ],
+ "dailyTasks": [
+  {
+   "id": 1,
+   "eventid": 1,
+   "missiontype": 1,
+   "levelid": 40001401,
+   "battlecount": 3,
+   "itemid": 31386,
+   "itemnum": 5
+  },
+  {
+   "id": 2,
+   "eventid": 1,
+   "missiontype": 2,
+   "levelid": 40001404,
+   "battlecount": 3,
+   "itemid": 31383,
+   "itemnum": 5
+  },
+  {
+   "id": 3,
+   "eventid": 2,
+   "missiontype": 1,
+   "levelid": 40001402,
+   "battlecount": 3,
+   "itemid": 31389,
+   "itemnum": 5
+  },
+  {
+   "id": 4,
+   "eventid": 2,
+   "missiontype": 2,
+   "levelid": 40001405,
+   "battlecount": 3,
+   "itemid": 31380,
+   "itemnum": 5
+  },
+  {
+   "id": 5,
+   "eventid": 3,
+   "missiontype": 1,
+   "levelid": 40001403,
+   "battlecount": 3,
+   "itemid": 31383,
+   "itemnum": 5
+  },
+  {
+   "id": 6,
+   "eventid": 3,
+   "missiontype": 2,
+   "levelid": 40001406,
+   "battlecount": 3,
+   "itemid": 31386,
+   "itemnum": 5
+  },
+  {
+   "id": 7,
+   "eventid": 4,
+   "missiontype": 1,
+   "levelid": 40001401,
+   "battlecount": 3,
+   "itemid": 31380,
+   "itemnum": 5
+  },
+  {
+   "id": 8,
+   "eventid": 4,
+   "missiontype": 2,
+   "levelid": 40001404,
+   "battlecount": 3,
+   "itemid": 31389,
+   "itemnum": 5
+  },
+  {
+   "id": 9,
+   "eventid": 5,
+   "missiontype": 1,
+   "levelid": 40001402,
+   "battlecount": 3,
+   "itemid": 31386,
+   "itemnum": 5
+  },
+  {
+   "id": 10,
+   "eventid": 5,
+   "missiontype": 2,
+   "levelid": 40001405,
+   "battlecount": 3,
+   "itemid": 31383,
+   "itemnum": 5
+  },
+  {
+   "id": 11,
+   "eventid": 6,
+   "missiontype": 1,
+   "levelid": 40001403,
+   "battlecount": 3,
+   "itemid": 31389,
+   "itemnum": 5
+  },
+  {
+   "id": 12,
+   "eventid": 6,
+   "missiontype": 2,
+   "levelid": 40001406,
+   "battlecount": 3,
+   "itemid": 31380,
+   "itemnum": 5
+  },
+  {
+   "id": 13,
+   "eventid": 7,
+   "missiontype": 1,
+   "levelid": 40001404,
+   "battlecount": 3,
+   "itemid": 31383,
+   "itemnum": 5
+  },
+  {
+   "id": 14,
+   "eventid": 7,
+   "missiontype": 2,
+   "levelid": 40001407,
+   "battlecount": 3,
+   "itemid": 31386,
+   "itemnum": 5
+  },
+  {
+   "id": 15,
+   "eventid": 8,
+   "missiontype": 1,
+   "levelid": 40001401,
+   "battlecount": 3,
+   "itemid": 31380,
+   "itemnum": 5
+  },
+  {
+   "id": 16,
+   "eventid": 8,
+   "missiontype": 2,
+   "levelid": 40001409,
+   "battlecount": 3,
+   "itemid": 31387,
+   "itemnum": 5
+  },
+  {
+   "id": 17,
+   "eventid": 9,
+   "missiontype": 1,
+   "levelid": 40001402,
+   "battlecount": 3,
+   "itemid": 31386,
+   "itemnum": 5
+  },
+  {
+   "id": 18,
+   "eventid": 9,
+   "missiontype": 2,
+   "levelid": 40001410,
+   "battlecount": 3,
+   "itemid": 31390,
+   "itemnum": 5
+  },
+  {
+   "id": 19,
+   "eventid": 10,
+   "missiontype": 1,
+   "levelid": 40001403,
+   "battlecount": 3,
+   "itemid": 31389,
+   "itemnum": 5
+  },
+  {
+   "id": 20,
+   "eventid": 10,
+   "missiontype": 2,
+   "levelid": 40001411,
+   "battlecount": 3,
+   "itemid": 31384,
+   "itemnum": 5
+  },
+  {
+   "id": 21,
+   "eventid": 11,
+   "missiontype": 1,
+   "levelid": 40001404,
+   "battlecount": 3,
+   "itemid": 31383,
+   "itemnum": 5
+  },
+  {
+   "id": 22,
+   "eventid": 11,
+   "missiontype": 2,
+   "levelid": 40001412,
+   "battlecount": 3,
+   "itemid": 31381,
+   "itemnum": 5
+  },
+  {
+   "id": 23,
+   "eventid": 12,
+   "missiontype": 1,
+   "levelid": 40001405,
+   "battlecount": 3,
+   "itemid": 31380,
+   "itemnum": 5
+  },
+  {
+   "id": 24,
+   "eventid": 12,
+   "missiontype": 2,
+   "levelid": 40001413,
+   "battlecount": 3,
+   "itemid": 31387,
+   "itemnum": 5
+  },
+  {
+   "id": 25,
+   "eventid": 13,
+   "missiontype": 1,
+   "levelid": 40001406,
+   "battlecount": 3,
+   "itemid": 31386,
+   "itemnum": 5
+  },
+  {
+   "id": 26,
+   "eventid": 13,
+   "missiontype": 2,
+   "levelid": 40001414,
+   "battlecount": 3,
+   "itemid": 31390,
+   "itemnum": 5
+  },
+  {
+   "id": 27,
+   "eventid": 14,
+   "missiontype": 1,
+   "levelid": 40001407,
+   "battlecount": 3,
+   "itemid": 31389,
+   "itemnum": 5
+  },
+  {
+   "id": 28,
+   "eventid": 14,
+   "missiontype": 2,
+   "levelid": 40001415,
+   "battlecount": 3,
+   "itemid": 31384,
+   "itemnum": 5
+  },
+  {
+   "id": 29,
+   "eventid": 15,
+   "missiontype": 1,
+   "levelid": 40001401,
+   "battlecount": 3,
+   "itemid": 31380,
+   "itemnum": 5
+  },
+  {
+   "id": 30,
+   "eventid": 15,
+   "missiontype": 2,
+   "levelid": 40001409,
+   "battlecount": 3,
+   "itemid": 31387,
+   "itemnum": 5
+  }
+ ],
+ "dailyAward": [
+  {
+   "id": 1,
+   "count": 15,
+   "Items": [
+    30076,
+    70003,
+    35026
+   ],
+   "ItemNums": [
+    5,
+    2,
+    100
+   ]
+  }
+ ],
+ "supply": [
+  {
+   "id": 1,
+   "type": 1,
+   "itemid": 35003,
+   "itemnum": 30,
+   "missionstart": "2022-10-31 04:00:00",
+   "missionend": "2022-11-01 03:59:59"
+  },
+  {
+   "id": 2,
+   "type": 2,
+   "itemid": 35003,
+   "itemnum": 30,
+   "missionstart": "2022-10-31 12:00:00",
+   "missionend": "2022-11-01 03:59:59"
+  },
+  {
+   "id": 3,
+   "type": 1,
+   "itemid": 35003,
+   "itemnum": 30,
+   "missionstart": "2022-11-01 04:00:00",
+   "missionend": "2022-11-02 03:59:59"
+  },
+  {
+   "id": 4,
+   "type": 2,
+   "itemid": 35003,
+   "itemnum": 30,
+   "missionstart": "2022-11-01 12:00:00",
+   "missionend": "2022-11-02 03:59:59"
+  },
+  {
+   "id": 5,
+   "type": 1,
+   "itemid": 35003,
+   "itemnum": 30,
+   "missionstart": "2022-11-02 04:00:00",
+   "missionend": "2022-11-03 03:59:59"
+  },
+  {
+   "id": 6,
+   "type": 2,
+   "itemid": 35003,
+   "itemnum": 30,
+   "missionstart": "2022-11-02 12:00:00",
+   "missionend": "2022-11-03 03:59:59"
+  },
+  {
+   "id": 7,
+   "type": 1,
+   "itemid": 35003,
+   "itemnum": 30,
+   "missionstart": "2022-11-03 04:00:00",
+   "missionend": "2022-11-04 03:59:59"
+  },
+  {
+   "id": 8,
+   "type": 2,
+   "itemid": 35003,
+   "itemnum": 30,
+   "missionstart": "2022-11-03 12:00:00",
+   "missionend": "2022-11-04 03:59:59"
+  },
+  {
+   "id": 9,
+   "type": 1,
+   "itemid": 35003,
+   "itemnum": 30,
+   "missionstart": "2022-11-04 04:00:00",
+   "missionend": "2022-11-05 03:59:59"
+  },
+  {
+   "id": 10,
+   "type": 2,
+   "itemid": 35003,
+   "itemnum": 30,
+   "missionstart": "2022-11-04 12:00:00",
+   "missionend": "2022-11-05 03:59:59"
+  },
+  {
+   "id": 11,
+   "type": 1,
+   "itemid": 35003,
+   "itemnum": 30,
+   "missionstart": "2022-11-05 04:00:00",
+   "missionend": "2022-11-06 03:59:59"
+  },
+  {
+   "id": 12,
+   "type": 2,
+   "itemid": 35003,
+   "itemnum": 30,
+   "missionstart": "2022-11-05 12:00:00",
+   "missionend": "2022-11-06 03:59:59"
+  },
+  {
+   "id": 13,
+   "type": 1,
+   "itemid": 35003,
+   "itemnum": 30,
+   "missionstart": "2022-11-06 04:00:00",
+   "missionend": "2022-11-07 03:59:59"
+  },
+  {
+   "id": 14,
+   "type": 2,
+   "itemid": 35003,
+   "itemnum": 30,
+   "missionstart": "2022-11-06 12:00:00",
+   "missionend": "2022-11-07 03:59:59"
+  },
+  {
+   "id": 15,
+   "type": 1,
+   "itemid": 35003,
+   "itemnum": 30,
+   "missionstart": "2022-11-07 04:00:00",
+   "missionend": "2022-11-08 03:59:59"
+  },
+  {
+   "id": 16,
+   "type": 2,
+   "itemid": 35003,
+   "itemnum": 30,
+   "missionstart": "2022-11-07 12:00:00",
+   "missionend": "2022-11-08 03:59:59"
+  },
+  {
+   "id": 17,
+   "type": 1,
+   "itemid": 35003,
+   "itemnum": 30,
+   "missionstart": "2022-11-08 04:00:00",
+   "missionend": "2022-11-09 03:59:59"
+  },
+  {
+   "id": 18,
+   "type": 2,
+   "itemid": 35003,
+   "itemnum": 30,
+   "missionstart": "2022-11-08 12:00:00",
+   "missionend": "2022-11-09 03:59:59"
+  },
+  {
+   "id": 19,
+   "type": 1,
+   "itemid": 35003,
+   "itemnum": 30,
+   "missionstart": "2022-11-09 04:00:00",
+   "missionend": "2022-11-10 03:59:59"
+  },
+  {
+   "id": 20,
+   "type": 2,
+   "itemid": 35003,
+   "itemnum": 30,
+   "missionstart": "2022-11-09 12:00:00",
+   "missionend": "2022-11-10 03:59:59"
+  },
+  {
+   "id": 21,
+   "type": 1,
+   "itemid": 35003,
+   "itemnum": 30,
+   "missionstart": "2022-11-10 04:00:00",
+   "missionend": "2022-11-11 03:59:59"
+  },
+  {
+   "id": 22,
+   "type": 2,
+   "itemid": 35003,
+   "itemnum": 30,
+   "missionstart": "2022-11-10 12:00:00",
+   "missionend": "2022-11-11 03:59:59"
+  },
+  {
+   "id": 23,
+   "type": 1,
+   "itemid": 35003,
+   "itemnum": 30,
+   "missionstart": "2022-11-11 04:00:00",
+   "missionend": "2022-11-12 03:59:59"
+  },
+  {
+   "id": 24,
+   "type": 2,
+   "itemid": 35003,
+   "itemnum": 30,
+   "missionstart": "2022-11-11 12:00:00",
+   "missionend": "2022-11-12 03:59:59"
+  },
+  {
+   "id": 25,
+   "type": 1,
+   "itemid": 35003,
+   "itemnum": 30,
+   "missionstart": "2022-11-12 04:00:00",
+   "missionend": "2022-11-13 03:59:59"
+  },
+  {
+   "id": 26,
+   "type": 2,
+   "itemid": 35003,
+   "itemnum": 30,
+   "missionstart": "2022-11-12 12:00:00",
+   "missionend": "2022-11-13 03:59:59"
+  },
+  {
+   "id": 27,
+   "type": 1,
+   "itemid": 35003,
+   "itemnum": 30,
+   "missionstart": "2022-11-13 04:00:00",
+   "missionend": "2022-11-14 03:59:59"
+  },
+  {
+   "id": 28,
+   "type": 2,
+   "itemid": 35003,
+   "itemnum": 30,
+   "missionstart": "2022-11-13 12:00:00",
+   "missionend": "2022-11-14 03:59:59"
+  }
+ ],
+ "bossBoost": [
+  {
+   "id": 40001417,
+   "maxStage": 7,
+   "bossbattleID": 11157
+  },
+  {
+   "id": 40001418,
+   "maxStage": 7,
+   "bossbattleID": 11158
+  }
+ ],
+ "drawTasks": [
+  {
+   "id": 180009,
+   "sortid": 1,
+   "missionnameTextID": 1001909,
+   "missiontype": 18,
+   "jumptype": 2,
+   "jumpvalue": [
+    0
+   ],
+   "UIjumpvalue": 16,
+   "descriptionTextID": 1001909,
+   "endevent": 9,
+   "progresspath": [
+    "9,1"
+   ],
+   "rewardid": 4334,
+   "rewarditem": [
+    35075
+   ],
+   "rewardquantity": [
+    10
+   ]
+  },
+  {
+   "id": 180010,
+   "sortid": 2,
+   "missionnameTextID": 1001910,
+   "missiontype": 18,
+   "jumptype": 2,
+   "jumpvalue": [
+    0
+   ],
+   "UIjumpvalue": 16,
+   "descriptionTextID": 1001910,
+   "endevent": 10,
+   "progresspath": [
+    "10,1"
+   ],
+   "rewardid": 4335,
+   "rewarditem": [
+    35075
+   ],
+   "rewardquantity": [
+    20
+   ]
+  },
+  {
+   "id": 180011,
+   "sortid": 3,
+   "missionnameTextID": 1001911,
+   "missiontype": 18,
+   "jumptype": 2,
+   "jumpvalue": [
+    0
+   ],
+   "UIjumpvalue": 16,
+   "descriptionTextID": 1001911,
+   "endevent": 11,
+   "progresspath": [
+    "11,1"
+   ],
+   "rewardid": 4336,
+   "rewarditem": [
+    35075
+   ],
+   "rewardquantity": [
+    30
+   ]
+  },
+  {
+   "id": 180014,
+   "sortid": 4,
+   "missionnameTextID": 1001906,
+   "missiontype": 18,
+   "jumptype": 2,
+   "jumpvalue": [
+    0
+   ],
+   "UIjumpvalue": 35,
+   "descriptionTextID": 1001906,
+   "endevent": 14,
+   "progresspath": [
+    "14,1"
+   ],
+   "rewardid": 4334,
+   "rewarditem": [
+    35075
+   ],
+   "rewardquantity": [
+    10
+   ]
+  },
+  {
+   "id": 180015,
+   "sortid": 7,
+   "missionnameTextID": 1001900,
+   "missiontype": 18,
+   "jumptype": 2,
+   "jumpvalue": [
+    0
+   ],
+   "UIjumpvalue": 35,
+   "descriptionTextID": 1001900,
+   "endevent": 15,
+   "progresspath": [
+    "15,1"
+   ],
+   "rewardid": 4335,
+   "rewarditem": [
+    35075
+   ],
+   "rewardquantity": [
+    20
+   ]
+  },
+  {
+   "id": 180016,
+   "sortid": 10,
+   "missionnameTextID": 1001903,
+   "missiontype": 18,
+   "jumptype": 2,
+   "jumpvalue": [
+    0
+   ],
+   "UIjumpvalue": 35,
+   "descriptionTextID": 1001903,
+   "endevent": 16,
+   "progresspath": [
+    "16,1"
+   ],
+   "rewardid": 4335,
+   "rewarditem": [
+    35075
+   ],
+   "rewardquantity": [
+    20
+   ]
+  },
+  {
+   "id": 180017,
+   "sortid": 5,
+   "missionnameTextID": 1001907,
+   "missiontype": 18,
+   "jumptype": 2,
+   "jumpvalue": [
+    0
+   ],
+   "UIjumpvalue": 35,
+   "descriptionTextID": 1001907,
+   "endevent": 17,
+   "progresspath": [
+    "17,1"
+   ],
+   "rewardid": 4335,
+   "rewarditem": [
+    35075
+   ],
+   "rewardquantity": [
+    20
+   ]
+  },
+  {
+   "id": 180018,
+   "sortid": 6,
+   "missionnameTextID": 1001908,
+   "missiontype": 18,
+   "jumptype": 2,
+   "jumpvalue": [
+    0
+   ],
+   "UIjumpvalue": 35,
+   "descriptionTextID": 1001908,
+   "endevent": 18,
+   "progresspath": [
+    "18,1"
+   ],
+   "rewardid": 4336,
+   "rewarditem": [
+    35075
+   ],
+   "rewardquantity": [
+    30
+   ]
+  },
+  {
+   "id": 180019,
+   "sortid": 8,
+   "missionnameTextID": 1001901,
+   "missiontype": 18,
+   "jumptype": 2,
+   "jumpvalue": [
+    0
+   ],
+   "UIjumpvalue": 35,
+   "descriptionTextID": 1001901,
+   "endevent": 19,
+   "progresspath": [
+    "19,1"
+   ],
+   "rewardid": 4336,
+   "rewarditem": [
+    35075
+   ],
+   "rewardquantity": [
+    30
+   ]
+  },
+  {
+   "id": 180020,
+   "sortid": 9,
+   "missionnameTextID": 1001902,
+   "missiontype": 18,
+   "jumptype": 2,
+   "jumpvalue": [
+    0
+   ],
+   "UIjumpvalue": 35,
+   "descriptionTextID": 1001902,
+   "endevent": 20,
+   "progresspath": [
+    "20,1"
+   ],
+   "rewardid": 4338,
+   "rewarditem": [
+    35075
+   ],
+   "rewardquantity": [
+    50
+   ]
+  },
+  {
+   "id": 180021,
+   "sortid": 11,
+   "missionnameTextID": 1001904,
+   "missiontype": 18,
+   "jumptype": 2,
+   "jumpvalue": [
+    0
+   ],
+   "UIjumpvalue": 35,
+   "descriptionTextID": 1001904,
+   "endevent": 21,
+   "progresspath": [
+    "21,1"
+   ],
+   "rewardid": 4336,
+   "rewarditem": [
+    35075
+   ],
+   "rewardquantity": [
+    30
+   ]
+  },
+  {
+   "id": 180022,
+   "sortid": 12,
+   "missionnameTextID": 1001905,
+   "missiontype": 18,
+   "jumptype": 2,
+   "jumpvalue": [
+    0
+   ],
+   "UIjumpvalue": 35,
+   "descriptionTextID": 1001905,
+   "endevent": 22,
+   "progresspath": [
+    "22,1"
+   ],
+   "rewardid": 4338,
+   "rewarditem": [
+    35075
+   ],
+   "rewardquantity": [
+    50
+   ]
+  }
+ ],
+ "drawAwards": [
+  {
+   "id": 1,
+   "rewardNum": 0,
+   "rewardItem": [],
+   "rewardQuantity": [],
+   "topShow": 0
+  },
+  {
+   "id": 2,
+   "rewardNum": 20,
+   "rewardItem": [
+    31380
+   ],
+   "rewardQuantity": [
+    10
+   ],
+   "topShow": 0
+  },
+  {
+   "id": 3,
+   "rewardNum": 50,
+   "rewardItem": [
+    74002
+   ],
+   "rewardQuantity": [
+    60
+   ],
+   "topShow": 0
+  },
+  {
+   "id": 4,
+   "rewardNum": 80,
+   "rewardItem": [
+    35008
+   ],
+   "rewardQuantity": [
+    200
+   ],
+   "topShow": 0
+  },
+  {
+   "id": 5,
+   "rewardNum": 120,
+   "rewardItem": [
+    80266
+   ],
+   "rewardQuantity": [
+    1
+   ],
+   "topShow": 0
+  },
+  {
+   "id": 6,
+   "rewardNum": 160,
+   "rewardItem": [
+    31038
+   ],
+   "rewardQuantity": [
+    2
+   ],
+   "topShow": 0
+  },
+  {
+   "id": 7,
+   "rewardNum": 200,
+   "rewardItem": [
+    31383
+   ],
+   "rewardQuantity": [
+    10
+   ],
+   "topShow": 0
+  },
+  {
+   "id": 8,
+   "rewardNum": 250,
+   "rewardItem": [
+    70003
+   ],
+   "rewardQuantity": [
+    1
+   ],
+   "topShow": 0
+  },
+  {
+   "id": 9,
+   "rewardNum": 300,
+   "rewardItem": [
+    80268
+   ],
+   "rewardQuantity": [
+    1
+   ],
+   "topShow": 1
+  }
+ ],
+ "boostRoles": [
+  {
+   "id": 1,
+   "roleid": 109,
+   "sort": 1,
+   "eventid": 40001,
+   "boostcoin": [
+    35071,
+    35072
+   ],
+   "boostpercentage": 20
+  },
+  {
+   "id": 2,
+   "roleid": 115,
+   "sort": 2,
+   "eventid": 40001,
+   "boostcoin": [
+    35071,
+    35072
+   ],
+   "boostpercentage": 20
+  },
+  {
+   "id": 3,
+   "roleid": 23,
+   "sort": 3,
+   "eventid": 40001,
+   "boostcoin": [
+    35071,
+    35072
+   ],
+   "boostpercentage": 20
+  },
+  {
+   "id": 4,
+   "roleid": 1,
+   "sort": 4,
+   "eventid": 40001,
+   "boostcoin": [
+    35071,
+    35072
+   ],
+   "boostpercentage": 10
+  }
+ ],
+ "shopEasy": [
+  {
+   "id": 1,
+   "Sort": 1,
+   "shopLevel": 1,
+   "Items": 35008,
+   "Nums": 100,
+   "Stock": 5,
+   "MoneyType": 35071,
+   "Price": 50,
+   "Discount": -1,
+   "DiscountPrice": 50,
+   "OpenTime": "2022-02-10 16:00:00",
+   "CloseTime": "2022-11-21 03:59:59"
+  },
+  {
+   "id": 2,
+   "Sort": 2,
+   "shopLevel": 1,
+   "Items": 30076,
+   "Nums": 1,
+   "Stock": 2,
+   "MoneyType": 35071,
+   "Price": 50,
+   "Discount": -1,
+   "DiscountPrice": 50,
+   "OpenTime": "2022-02-10 16:00:00",
+   "CloseTime": "2022-11-21 03:59:59"
+  },
+  {
+   "id": 3,
+   "Sort": 3,
+   "shopLevel": 1,
+   "Items": 75017,
+   "Nums": 1,
+   "Stock": 30,
+   "MoneyType": 35071,
+   "Price": 10,
+   "Discount": -1,
+   "DiscountPrice": 10,
+   "OpenTime": "2022-02-10 16:00:00",
+   "CloseTime": "2022-11-21 03:59:59"
+  },
+  {
+   "id": 4,
+   "Sort": 4,
+   "shopLevel": 1,
+   "Items": 75002,
+   "Nums": 1,
+   "Stock": 30,
+   "MoneyType": 35071,
+   "Price": 10,
+   "Discount": -1,
+   "DiscountPrice": 10,
+   "OpenTime": "2022-02-10 16:00:00",
+   "CloseTime": "2022-11-21 03:59:59"
+  },
+  {
+   "id": 5,
+   "Sort": 5,
+   "shopLevel": 1,
+   "Items": 75011,
+   "Nums": 1,
+   "Stock": 30,
+   "MoneyType": 35071,
+   "Price": 10,
+   "Discount": -1,
+   "DiscountPrice": 10,
+   "OpenTime": "2022-02-10 16:00:00",
+   "CloseTime": "2022-11-21 03:59:59"
+  },
+  {
+   "id": 6,
+   "Sort": 6,
+   "shopLevel": 1,
+   "Items": 75018,
+   "Nums": 1,
+   "Stock": 20,
+   "MoneyType": 35071,
+   "Price": 25,
+   "Discount": -1,
+   "DiscountPrice": 25,
+   "OpenTime": "2022-02-10 16:00:00",
+   "CloseTime": "2022-11-21 03:59:59"
+  },
+  {
+   "id": 7,
+   "Sort": 7,
+   "shopLevel": 1,
+   "Items": 75019,
+   "Nums": 1,
+   "Stock": 20,
+   "MoneyType": 35071,
+   "Price": 25,
+   "Discount": -1,
+   "DiscountPrice": 25,
+   "OpenTime": "2022-02-10 16:00:00",
+   "CloseTime": "2022-11-21 03:59:59"
+  },
+  {
+   "id": 8,
+   "Sort": 8,
+   "shopLevel": 1,
+   "Items": 35021,
+   "Nums": 100,
+   "Stock": 5,
+   "MoneyType": 35071,
+   "Price": 20,
+   "Discount": -1,
+   "DiscountPrice": 20,
+   "OpenTime": "2022-02-10 16:00:00",
+   "CloseTime": "2022-11-21 03:59:59"
+  },
+  {
+   "id": 9,
+   "Sort": 9,
+   "shopLevel": 1,
+   "Items": 31383,
+   "Nums": 3,
+   "Stock": 40,
+   "MoneyType": 35071,
+   "Price": 60,
+   "Discount": -1,
+   "DiscountPrice": 60,
+   "OpenTime": "2022-02-10 16:00:01",
+   "CloseTime": "2022-11-21 03:59:59"
+  },
+  {
+   "id": 10,
+   "Sort": 10,
+   "shopLevel": 1,
+   "Items": 31389,
+   "Nums": 3,
+   "Stock": 40,
+   "MoneyType": 35071,
+   "Price": 60,
+   "Discount": -1,
+   "DiscountPrice": 60,
+   "OpenTime": "2022-02-10 16:00:02",
+   "CloseTime": "2022-11-21 03:59:59"
+  },
+  {
+   "id": 11,
+   "Sort": 11,
+   "shopLevel": 1,
+   "Items": 35002,
+   "Nums": 200000,
+   "Stock": 40,
+   "MoneyType": 35071,
+   "Price": 20,
+   "Discount": -1,
+   "DiscountPrice": 20,
+   "OpenTime": "2022-02-10 16:00:03",
+   "CloseTime": "2022-11-21 03:59:59"
+  },
+  {
+   "id": 12,
+   "Sort": 12,
+   "shopLevel": 1,
+   "Items": 35002,
+   "Nums": 4000,
+   "Stock": -1,
+   "MoneyType": 35071,
+   "Price": 1,
+   "Discount": -1,
+   "DiscountPrice": 1,
+   "OpenTime": "2022-02-10 16:00:04",
+   "CloseTime": "2022-11-21 03:59:59"
+  }
+ ],
+ "shopHard": [
+  {
+   "id": 1,
+   "Sort": 1,
+   "shopLevel": 1,
+   "Items": 35008,
+   "Nums": 100,
+   "Stock": 5,
+   "MoneyType": 35072,
+   "Price": 50,
+   "Discount": -1,
+   "DiscountPrice": 50,
+   "OpenTime": "2022-02-10 16:00:00",
+   "CloseTime": "2022-11-21 03:59:59"
+  },
+  {
+   "id": 2,
+   "Sort": 2,
+   "shopLevel": 1,
+   "Items": 30076,
+   "Nums": 1,
+   "Stock": 3,
+   "MoneyType": 35072,
+   "Price": 50,
+   "Discount": -1,
+   "DiscountPrice": 50,
+   "OpenTime": "2022-02-10 16:00:00",
+   "CloseTime": "2022-11-21 03:59:59"
+  },
+  {
+   "id": 3,
+   "Sort": 3,
+   "shopLevel": 1,
+   "Items": 75005,
+   "Nums": 1,
+   "Stock": 30,
+   "MoneyType": 35072,
+   "Price": 10,
+   "Discount": -1,
+   "DiscountPrice": 10,
+   "OpenTime": "2022-02-10 16:00:00",
+   "CloseTime": "2022-11-21 03:59:59"
+  },
+  {
+   "id": 4,
+   "Sort": 4,
+   "shopLevel": 1,
+   "Items": 75008,
+   "Nums": 1,
+   "Stock": 30,
+   "MoneyType": 35072,
+   "Price": 10,
+   "Discount": -1,
+   "DiscountPrice": 10,
+   "OpenTime": "2022-02-10 16:00:00",
+   "CloseTime": "2022-11-21 03:59:59"
+  },
+  {
+   "id": 5,
+   "Sort": 5,
+   "shopLevel": 1,
+   "Items": 75014,
+   "Nums": 1,
+   "Stock": 30,
+   "MoneyType": 35072,
+   "Price": 10,
+   "Discount": -1,
+   "DiscountPrice": 10,
+   "OpenTime": "2022-02-10 16:00:00",
+   "CloseTime": "2022-11-21 03:59:59"
+  },
+  {
+   "id": 6,
+   "Sort": 6,
+   "shopLevel": 1,
+   "Items": 74004,
+   "Nums": 1,
+   "Stock": 20,
+   "MoneyType": 35072,
+   "Price": 25,
+   "Discount": -1,
+   "DiscountPrice": 25,
+   "OpenTime": "2022-02-10 16:00:00",
+   "CloseTime": "2022-11-21 03:59:59"
+  },
+  {
+   "id": 7,
+   "Sort": 7,
+   "shopLevel": 1,
+   "Items": 74005,
+   "Nums": 1,
+   "Stock": 20,
+   "MoneyType": 35072,
+   "Price": 25,
+   "Discount": -1,
+   "DiscountPrice": 25,
+   "OpenTime": "2022-02-10 16:00:00",
+   "CloseTime": "2022-11-21 03:59:59"
+  },
+  {
+   "id": 8,
+   "Sort": 8,
+   "shopLevel": 1,
+   "Items": 74002,
+   "Nums": 1,
+   "Stock": 30,
+   "MoneyType": 35072,
+   "Price": 10,
+   "Discount": -1,
+   "DiscountPrice": 10,
+   "OpenTime": "2022-02-10 16:00:00",
+   "CloseTime": "2022-11-21 03:59:59"
+  },
+  {
+   "id": 9,
+   "Sort": 9,
+   "shopLevel": 1,
+   "Items": 31380,
+   "Nums": 3,
+   "Stock": 40,
+   "MoneyType": 35072,
+   "Price": 60,
+   "Discount": -1,
+   "DiscountPrice": 60,
+   "OpenTime": "2022-02-10 16:00:01",
+   "CloseTime": "2022-11-21 03:59:59"
+  },
+  {
+   "id": 10,
+   "Sort": 10,
+   "shopLevel": 1,
+   "Items": 31386,
+   "Nums": 3,
+   "Stock": 40,
+   "MoneyType": 35072,
+   "Price": 60,
+   "Discount": -1,
+   "DiscountPrice": 60,
+   "OpenTime": "2022-02-10 16:00:02",
+   "CloseTime": "2022-11-21 03:59:59"
+  },
+  {
+   "id": 11,
+   "Sort": 11,
+   "shopLevel": 1,
+   "Items": 35002,
+   "Nums": 200000,
+   "Stock": 40,
+   "MoneyType": 35072,
+   "Price": 20,
+   "Discount": -1,
+   "DiscountPrice": 20,
+   "OpenTime": "2022-02-10 16:00:03",
+   "CloseTime": "2022-11-21 03:59:59"
+  },
+  {
+   "id": 12,
+   "Sort": 12,
+   "shopLevel": 1,
+   "Items": 35002,
+   "Nums": 8000,
+   "Stock": -1,
+   "MoneyType": 35072,
+   "Price": 1,
+   "Discount": -1,
+   "DiscountPrice": 1,
+   "OpenTime": "2022-02-10 16:00:04",
+   "CloseTime": "2022-11-21 03:59:59"
+  }
+ ]
+}

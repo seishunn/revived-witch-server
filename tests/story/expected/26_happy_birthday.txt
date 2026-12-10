@@ -1,0 +1,20 @@
+--- выключено: sbirthdayactivity | state 0 коробки [] max 120001 wish -1 share 0 конфеты нет | 2-2: объектов нет | конфет за бой []
+--- вход: sbirthdayactivity | state 1 коробки [] max 120001 wish -1 share 0 конфеты падают
+    задания: sactivitytasks | 1:5 2:5 3:5 4:5 5:5
+    2-2 до задания: объектов нет
+    взять 2-е раньше 1-го: sactivitytasks | 1:5 2:5 3:5 4:5 5:5
+    коробка 1 до задания: sbirthdayactivity
+--- день 1: max 1 | взять 1: srefreshactivitytask статус 4 | второе в тот же день: sactivitytasks | этаж: объект 45 состояние 3 | кнопка: sadditem sreqcoinnum srefreshactivitytask sdungeonoption ингредиент +1 | потом: объектов нет | коробка: sadditem sreqcoinnum sadditem sadditem sreceiveitems sreqcoinnum sopenbirthreward душ +80 торт 0
+--- день 2: max 2 | взять 2: srefreshactivitytask статус 4 | этаж: объект 46 состояние 3 | кнопка: sadditem sreqcoinnum srefreshactivitytask sdungeonoption ингредиент +1 | потом: объектов нет | коробка: sadditem sreqcoinnum sadditem sadditem sreceiveitems sreqcoinnum sopenbirthreward душ +80 торт 0
+--- день 3: max 3 | взять 3: srefreshactivitytask статус 4 | этаж: объект 47 состояние 3 | кнопка: sadditem sreqcoinnum srefreshactivitytask sdungeonoption ингредиент +1 | потом: объектов нет | коробка: sadditem sreqcoinnum sadditem sadditem sreceiveitems sreqcoinnum sopenbirthreward душ +80 торт 0
+--- день 4: max 4 | взять 4: srefreshactivitytask статус 4 | этаж: объект 48 состояние 3 | кнопка: sadditem sreqcoinnum srefreshactivitytask sdungeonoption ингредиент +1 | потом: объектов нет | коробка: sadditem sreqcoinnum sadditem sadditem sreceiveitems sreqcoinnum sopenbirthreward душ +80 торт 0
+--- день 5: max 5 | взять 5: srefreshactivitytask статус 4 | этаж: объект 49 состояние 3 | кнопка: sadditem sreqcoinnum srefreshactivitytask sdungeonoption ингредиент +1 | потом: объектов нет | коробка: sadditem sreqcoinnum sadditem sadditem sadditem sreceiveitems sreqcoinnum sopenbirthreward душ +80 торт 1
+    повтор кнопки: sdungeonoption | повтор коробки: sbirthdayactivity
+--- «Share» без пожелания: sbirthdayactivity
+    пожелание 4: sbirthdayactivity | пожелание 2: schangewish 2
+    «Share»: sadditem sreceiveitems sreqcoinnum sbirthshare | душ + 200 | повтор: sbirthdayactivity
+    итог: state 1 коробки [1,2,3,4,5] max 120005 wish 2 share 1 конфеты падают
+--- конфеты: 10101 [[35041,10]] | 40308 [[35041,30]] | в списке этапов 35041
+    последний день события: конфет за бой [] | срок 0
+--- магазин 31: 31257×1:100 74002×1:100 79002×1:70 70002×1:150 35002×10000:10 за 35041
+--- выключено: задания 0 | коробка sbirthdayactivity

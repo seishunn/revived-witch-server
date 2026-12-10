@@ -1,0 +1,18 @@
+node_modules
+.git
+build
+# сохранённые данные этого ПК — в контейнере свои (/data)
+src/data/Accounts.json
+src/data/Arena.json
+src/data/Guilds.json
+src/data/*.tmp
+settings/backup
+settings/deleted
+settings/cache/apk_ui.nekodata
+.env
+*.log
+settings/snapshots
+settings/player_sessions.json
+settings/cache/phone_*.json
+backups
+tools

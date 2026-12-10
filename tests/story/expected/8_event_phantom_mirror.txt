@@ -1,0 +1,55 @@
+--- время событий
+    пакеты: srefreshacttime srefreshacttime srefreshacttime srefreshacttime srefreshacttime
+--- вход в игру: этапы и накопительные награды обоих запусков, припасы повтора
+    пакеты: sgetactivitybattlelist sgetpointscollection sgetactivitybattlelist sgetpointscollection sactivitydailysupply
+    открыты 47001: 10032 | 6001: 10000
+    бой 10032 без сценки: false
+--- сценка до боя 10032
+    пакеты: supdateactivitybattlelist
+    статусы: 32:5
+--- бой 10032 выигран
+    пакеты: sbattlestart supdateactivitybattlelist sbattleend sgetpointscollection
+    статусы: 32:3 | энергия - 10 | монеты 35069 + 22 | собрано {"35069":22}
+--- сценка после боя 10032
+    пакеты: supdateactivitybattlelist
+    статусы: 32:4 | открыты: 10032,10033
+--- Easy 10033–10038 пройдены: открыты 10032,10033,10034,10035,10036,10037,10038,10039 | собрано {"35069":242}
+--- ежедневный босс 10039: поражение с уроном
+    пакеты: supdateactivitybattlelist sbattlestart supdateactivitybattlelist sbattleend
+    здоровье: 1
+--- босс 10039 повержен: здоровье 0 | ещё бой сегодня: false
+--- «повтор» босса 10047 ×2
+    пакеты: supdateactivitybattlelist sbattleend sbattlestart supdateactivitybattlelist sbattleend
+    ступень: 3 | рекорд: 2 | Hard открыт? false
+--- рейтинг босса 10047
+    пакеты: sactivitychallengeranking
+--- через 7 дней
+    пакеты: sgetactivitybattlelist
+    открыты: 10032,10033,10034,10035,10036,10037,10038,10039,10040,10041,10042,10043,10044,10045,10046,10047
+--- отряд 1: 17/121/13/8/76/1 | 10035: монеты + 44 (без бонуса 40)
+--- собрано: {"35069":396}
+--- накопительная награда 116 (200)
+    пакеты: srefreshpointstasks
+    74001: 9102 | получены: 116
+--- собрано 1300 (подставлено): забрать все
+    пакеты: srefreshpointstasks
+    получены: 116,117,118,119,120,121
+    122 (1500) рано — получены: 116,117,118,119,120,121
+--- взять припасы 1
+    пакеты: sactivitydailysupply
+    энергия + 30
+    второй раз: энергия + 30
+--- клиент просит припасы заново
+    пакеты: sactivitydailysupply
+--- магазин 54: товар 3 (30076 за 50)
+    пакеты: sbuyshopgood
+    монеты 396 -> 346 | 30076 19 -> 20 | собрано не уменьшилось: 1300
+    товар 2 (500) — не хватает: монеты 346 -> 346 | 78140 2 -> 2
+--- 6001: бой 10000 (battleType 0): true | ответ как тип 8
+--- бой 10000 выигран
+    пакеты: sbattlestart supdateactivitybattlelist sbattleend sgetpointscollection
+    статусы 6001: 00:3 | энергия - 10 | 35024: 26
+--- сценка после боя 10000
+    пакеты: supdateactivitybattlelist
+    статусы 6001: 00:4 | открыты: 10000,10001
+--- повтор выключен: бой 10033: false

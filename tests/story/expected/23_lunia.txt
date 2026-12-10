@@ -1,0 +1,31 @@
+--- выключено: сцена событие сейчас не идёт (панель → События) | —
+--- вход: sgetloveractivityinfo | firstEnter 1 | построек 31 | двери 0:501 1:201
+    второй вход: firstEnter 0
+--- сцена 201: ok | sadditem sadditem sreceiveitems sreqcoinnum supdateloverevent | душ + 50 маны + 1000 | изменения 5=[] 6=[101]
+    повтор сцены: событие 27001201 ещё закрыто | —
+    бой 401 (ещё закрыт): событие 27001401 ещё закрыто | —
+--- бой 101 отрядом 1: ok | sresspirit sbattlestart | выносливость 480
+    победа: supdateloverevent sbattleend | душ + 50 | изменения 1=[301] 6=[]+auto 7=[202] 24=[401]
+    двери: 0:301 0:501 2:202 10:401
+--- бой 401: выносливость 480 -> 470 -> после поражения 479 | окно поражения [[35003,9]] тип 0
+    автоисследование 401 (не пройден): false
+    следующий бой: окно очищено []
+    победа: монет города + 21 (первая 10 + 10) | изменения 24=[401/402]+auto | автоисследование true
+    бой 402 при 5 выносливости: ok | ssendmsgnotify | сообщение 100013
+--- магазины: 35 — 15 товаров за 35044 | 36 — 8 за 35045
+--- подарки: ok | sopenroleicon
+    кукол с историей у игрока 40 | открыто 0 | награды 1:0,2:0,3:0,4:0,5:0
+    без подарка: —
+    подарок кукле 2 : sadditem sreqcoinnum sunlcokroleicon sloverredpoint | открыто 1 | подарков 1
+    повтор: —
+    награда 1: sadditem sreceiveitems sreqcoinnum sgetloverreward | 1:1,2:0,3:0,4:0,5:0 | + 200
+    награда 2 (нужно 5): —
+--- Boutique до 203: —
+    ×10: sadditem sreqcoinnum sreceiveitems sadditem sreqcoinnum sdialoguebuy | монет − 200 шоколада + 30
+--- конкурс до 211: событие 27001601 ещё закрыто | —
+    после 211: ok | sopenflowerlist | [[1,0,150000,[]],[2,0,150000,[]]]
+    50 букетов влево: sadditem sreqcoinnum ssendflowers | счёт 50 | букетов 11
+    100 (нет столько): —
+    награда 101: sadditem sreceiveitems sreqcoinnum sreceiveflowerreward | награда 102 (9375): —
+    ×200: награда 102 sadditem sreceiveitems sreqcoinnum sreceiveflowerreward | красные точки: sloverredpoint
+--- выключено: бой событие сейчас не идёт (панель → События) | — | автоисследование false

@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>API панели — Revived Witch</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath d='M16 2l3.5 10.5L30 16l-10.5 3.5L16 30l-3.5-10.5L2 16l10.5-3.5z' fill='%23b48cff'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/swagger-ui/5.17.14/swagger-ui.min.css">
+<style>
+  body { margin: 0; background: #faf8fd; font-family: system-ui, "Segoe UI", sans-serif; }
+  .top { background: linear-gradient(135deg, #2a1f45, #1a1428); color: #fff; padding: 14px 24px; display: flex; align-items: center; gap: 14px; flex-wrap: wrap; }
+  .top b { font-size: 18px; }
+  .top span { color: #c9bfe0; font-size: 14px; }
+  .top a { margin-left: auto; color: #fff; text-decoration: none; font-weight: 600; font-size: 14px; border: 1px solid rgba(255,255,255,.25); padding: 6px 12px; border-radius: 9px; }
+  .top a:hover { background: rgba(255,255,255,.1); }
+  .swagger-ui .topbar { display: none; }
+  .swagger-ui .info { margin: 24px 0; }
+  .swagger-ui .opblock-tag { font-size: 20px; }
+  #offline { display: none; max-width: 760px; margin: 40px auto; padding: 20px; background: #fff; border-radius: 12px; border: 1px solid #e3ddef; }
+</style>
+</head>
+<body>
+<div class="top"><b>✦ Revived Witch — API</b><span>описание всех адресов панели · <a style="all:unset;cursor:pointer;text-decoration:underline" href="/admin/api/openapi.json" target="_blank">openapi.json</a></span><a href="/admin">← В панель</a></div>
+<div id="swagger"></div>
+<div id="offline">
+  <h2>Не удалось загрузить Swagger</h2>
+  <p>Страница берёт оформление Swagger из интернета (cdnjs). Проверьте подключение и обновите страницу.</p>
+  <p>Само описание API доступно и без интернета: <a href="/admin/api/openapi.json">/admin/api/openapi.json</a></p>
+</div>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/swagger-ui/5.17.14/swagger-ui-bundle.min.js"></script>
+<script>
+  if (window.SwaggerUIBundle) {
+    SwaggerUIBundle({
+      url: '/admin/api/openapi.json',
+      dom_id: '#swagger',
+      deepLinking: true,
+      docExpansion: 'list',
+      defaultModelsExpandDepth: 0,
+      tryItOutEnabled: false,
+      displayRequestDuration: true,
+    });
+  } else {
+    document.getElementById('offline').style.display = 'block';
+  }
+</script>
+</body>
+</html>

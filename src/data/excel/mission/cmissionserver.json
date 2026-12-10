@@ -1,0 +1,1516 @@
+{
+ "Comment": "Generated from client cmissionevent.lua + cmissioncondition.lua (gen_missions.js)",
+ "Data": [
+  {
+   "id": 200000,
+   "condition": 82,
+   "scene": 0,
+   "op": "and",
+   "triggers": []
+  },
+  {
+   "id": 200001,
+   "condition": 1,
+   "scene": 0,
+   "op": "and",
+   "triggers": [
+    {
+     "type": "counter",
+     "what": "item",
+     "id": 20001,
+     "count": 5
+    }
+   ]
+  },
+  {
+   "id": 200002,
+   "condition": 2,
+   "scene": 0,
+   "op": "and",
+   "triggers": [
+    {
+     "type": "pretask",
+     "task": 10001
+    }
+   ]
+  },
+  {
+   "id": 200003,
+   "condition": 3,
+   "scene": 0,
+   "op": "and",
+   "triggers": [
+    {
+     "type": "battleend",
+     "battle": 1127,
+     "expect": "Success"
+    }
+   ]
+  },
+  {
+   "id": 200004,
+   "condition": 4,
+   "scene": 0,
+   "op": "and",
+   "triggers": []
+  },
+  {
+   "id": 200005,
+   "condition": 5,
+   "scene": 0,
+   "op": "and",
+   "triggers": [
+    {
+     "type": "counter",
+     "what": "soulFix",
+     "id": 0,
+     "count": 1
+    }
+   ]
+  },
+  {
+   "id": 200006,
+   "condition": 6,
+   "scene": 0,
+   "op": "and",
+   "triggers": [
+    {
+     "type": "gridpos",
+     "cells": [
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": 200007,
+   "condition": 7,
+   "scene": 0,
+   "op": "and",
+   "triggers": []
+  },
+  {
+   "id": 200008,
+   "condition": 8,
+   "scene": 0,
+   "op": "and",
+   "triggers": [
+    {
+     "type": "pretask",
+     "task": 10004
+    }
+   ]
+  },
+  {
+   "id": 200009,
+   "condition": 9,
+   "scene": 0,
+   "op": "and",
+   "triggers": [
+    {
+     "type": "counter",
+     "what": "roleconvertskill",
+     "id": 0,
+     "count": 1
+    }
+   ]
+  },
+  {
+   "id": 200010,
+   "condition": 10,
+   "scene": 12002,
+   "op": "and",
+   "triggers": [
+    {
+     "type": "gridpos",
+     "cells": [
+      [
+       3,
+       32
+      ],
+      [
+       4,
+       32
+      ],
+      [
+       5,
+       32
+      ],
+      [
+       6,
+       32
+      ],
+      [
+       7,
+       32
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": 200011,
+   "condition": 11,
+   "scene": 12025,
+   "op": "and",
+   "triggers": [
+    {
+     "type": "battleend",
+     "battle": 1189,
+     "expect": "Success"
+    }
+   ]
+  },
+  {
+   "id": 200012,
+   "condition": 12,
+   "scene": 0,
+   "op": "and",
+   "triggers": [
+    {
+     "type": "pretask",
+     "task": 10004
+    }
+   ]
+  },
+  {
+   "id": 200013,
+   "condition": 13,
+   "scene": 0,
+   "op": "and",
+   "triggers": []
+  },
+  {
+   "id": 200014,
+   "condition": 14,
+   "scene": 12002,
+   "op": "and",
+   "triggers": [
+    {
+     "type": "pretask",
+     "task": 10002
+    },
+    {
+     "type": "gridpos",
+     "cells": [
+      [
+       23,
+       5
+      ],
+      [
+       23,
+       6
+      ],
+      [
+       23,
+       7
+      ],
+      [
+       23,
+       8
+      ],
+      [
+       23,
+       9
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": 200015,
+   "condition": 15,
+   "scene": 12002,
+   "op": "and",
+   "triggers": [
+    {
+     "type": "gridpos",
+     "cells": [
+      [
+       23,
+       5
+      ],
+      [
+       23,
+       6
+      ],
+      [
+       23,
+       7
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": 200016,
+   "condition": 16,
+   "scene": 0,
+   "op": "and",
+   "triggers": [
+    {
+     "type": "pretask",
+     "task": 10007
+    }
+   ]
+  },
+  {
+   "id": 200017,
+   "condition": 17,
+   "scene": 0,
+   "op": "and",
+   "triggers": []
+  },
+  {
+   "id": 200018,
+   "condition": 18,
+   "scene": 0,
+   "op": "and",
+   "triggers": [
+    {
+     "type": "pretask",
+     "task": 10009
+    }
+   ]
+  },
+  {
+   "id": 200019,
+   "condition": 19,
+   "scene": 0,
+   "op": "and",
+   "triggers": []
+  },
+  {
+   "id": 200020,
+   "condition": 20,
+   "scene": 12002,
+   "op": "and",
+   "triggers": [
+    {
+     "type": "pretask",
+     "task": 10008
+    }
+   ]
+  },
+  {
+   "id": 200021,
+   "condition": 21,
+   "scene": 12005,
+   "op": "and",
+   "triggers": [
+    {
+     "type": "counter",
+     "what": "item",
+     "id": 20005,
+     "count": 1
+    }
+   ]
+  },
+  {
+   "id": 200022,
+   "condition": 22,
+   "scene": 12005,
+   "op": "and",
+   "triggers": [
+    {
+     "type": "pretask",
+     "task": 10011
+    },
+    {
+     "type": "counter",
+     "what": "item",
+     "id": 20007,
+     "count": 1
+    }
+   ]
+  },
+  {
+   "id": 200023,
+   "condition": 23,
+   "scene": 0,
+   "op": "and",
+   "triggers": [
+    {
+     "type": "counter",
+     "what": "item",
+     "id": 20006,
+     "count": 1
+    }
+   ]
+  },
+  {
+   "id": 200024,
+   "condition": 24,
+   "scene": 12005,
+   "op": "and",
+   "triggers": [
+    {
+     "type": "pretask",
+     "task": 10011
+    },
+    {
+     "type": "counter",
+     "what": "item",
+     "id": 20007,
+     "count": 1
+    }
+   ]
+  },
+  {
+   "id": 200025,
+   "condition": 25,
+   "scene": 40002,
+   "op": "and",
+   "triggers": [
+    {
+     "type": "counter",
+     "what": "realm",
+     "id": 1,
+     "count": 1
+    }
+   ]
+  },
+  {
+   "id": 200026,
+   "condition": 26,
+   "scene": 0,
+   "op": "and",
+   "triggers": [
+    {
+     "type": "pretask",
+     "task": 10013
+    }
+   ]
+  },
+  {
+   "id": 200027,
+   "condition": 27,
+   "scene": 0,
+   "op": "and",
+   "triggers": [
+    {
+     "type": "counter",
+     "what": "equipstrengthen",
+     "id": null,
+     "count": 1
+    }
+   ]
+  },
+  {
+   "id": 200028,
+   "condition": 28,
+   "scene": 0,
+   "op": "and",
+   "triggers": [
+    {
+     "type": "pretask",
+     "task": 10014
+    }
+   ]
+  },
+  {
+   "id": 200029,
+   "condition": 29,
+   "scene": 0,
+   "op": "and",
+   "triggers": [
+    {
+     "type": "counter",
+     "what": "friend",
+     "id": 0,
+     "count": 1
+    }
+   ]
+  },
+  {
+   "id": 200030,
+   "condition": 30,
+   "scene": 0,
+   "op": "and",
+   "triggers": [
+    {
+     "type": "pretask",
+     "task": 10014
+    }
+   ]
+  },
+  {
+   "id": 200031,
+   "condition": 31,
+   "scene": 0,
+   "op": "and",
+   "triggers": [
+    {
+     "type": "counter",
+     "what": "buyitem",
+     "id": 0,
+     "count": 1
+    }
+   ]
+  },
+  {
+   "id": 200032,
+   "condition": 32,
+   "scene": 12003,
+   "op": "and",
+   "triggers": []
+  },
+  {
+   "id": 200033,
+   "condition": 33,
+   "scene": 12010,
+   "op": "and",
+   "triggers": []
+  },
+  {
+   "id": 200034,
+   "condition": 34,
+   "scene": 12022,
+   "op": "and",
+   "triggers": [
+    {
+     "type": "counter",
+     "what": "item",
+     "id": 20012,
+     "count": 1
+    }
+   ]
+  },
+  {
+   "id": 200035,
+   "condition": 35,
+   "scene": 12016,
+   "op": "and",
+   "triggers": [
+    {
+     "type": "battleend",
+     "battle": 1183,
+     "expect": "Success"
+    }
+   ]
+  },
+  {
+   "id": 200036,
+   "condition": 36,
+   "scene": 0,
+   "op": "and",
+   "triggers": [
+    {
+     "type": "pretask",
+     "task": 10012
+    }
+   ]
+  },
+  {
+   "id": 200037,
+   "condition": 37,
+   "scene": 12024,
+   "op": "and",
+   "triggers": []
+  },
+  {
+   "id": 200038,
+   "condition": 38,
+   "scene": 12007,
+   "op": "and",
+   "triggers": [
+    {
+     "type": "gridpos",
+     "cells": [
+      [
+       17,
+       9
+      ],
+      [
+       18,
+       9
+      ],
+      [
+       19,
+       9
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": 200039,
+   "condition": 39,
+   "scene": 12007,
+   "op": "and",
+   "triggers": [
+    {
+     "type": "gridpos",
+     "cells": [
+      [
+       17,
+       26
+      ],
+      [
+       17,
+       27
+      ],
+      [
+       17,
+       28
+      ],
+      [
+       18,
+       26
+      ],
+      [
+       18,
+       27
+      ],
+      [
+       18,
+       28
+      ],
+      [
+       19,
+       26
+      ],
+      [
+       19,
+       27
+      ],
+      [
+       19,
+       28
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": 200040,
+   "condition": 40,
+   "scene": 0,
+   "op": "and",
+   "triggers": []
+  },
+  {
+   "id": 200041,
+   "condition": 41,
+   "scene": 12014,
+   "op": "and",
+   "triggers": [
+    {
+     "type": "counter",
+     "what": "item",
+     "id": 20010,
+     "count": 1
+    }
+   ]
+  },
+  {
+   "id": 200042,
+   "condition": 42,
+   "scene": 0,
+   "op": "and",
+   "triggers": [
+    {
+     "type": "pretask",
+     "task": 20003
+    }
+   ]
+  },
+  {
+   "id": 200043,
+   "condition": 43,
+   "scene": 0,
+   "op": "and",
+   "triggers": []
+  },
+  {
+   "id": 200044,
+   "condition": 44,
+   "scene": 0,
+   "op": "and",
+   "triggers": [
+    {
+     "type": "pretask",
+     "task": 20005
+    }
+   ]
+  },
+  {
+   "id": 200045,
+   "condition": 45,
+   "scene": 0,
+   "op": "and",
+   "triggers": [
+    {
+     "type": "gridpos",
+     "cells": [
+      [
+       12,
+       8
+      ],
+      [
+       13,
+       8
+      ],
+      [
+       14,
+       8
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": 200046,
+   "condition": 46,
+   "scene": 0,
+   "op": "and",
+   "triggers": []
+  },
+  {
+   "id": 200047,
+   "condition": 47,
+   "scene": 0,
+   "op": "and",
+   "triggers": [
+    {
+     "type": "pretask",
+     "task": 20006
+    }
+   ]
+  },
+  {
+   "id": 200048,
+   "condition": 48,
+   "scene": 0,
+   "op": "and",
+   "triggers": [
+    {
+     "type": "pretask",
+     "task": 20001
+    }
+   ]
+  },
+  {
+   "id": 200049,
+   "condition": 49,
+   "scene": 12024,
+   "op": "or",
+   "triggers": [
+    {
+     "type": "gridpos",
+     "cells": [
+      [
+       19,
+       23
+      ],
+      [
+       19,
+       24
+      ],
+      [
+       19,
+       25
+      ],
+      [
+       19,
+       26
+      ],
+      [
+       19,
+       27
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": 200050,
+   "condition": 50,
+   "scene": 0,
+   "op": "and",
+   "triggers": [
+    {
+     "type": "pretask",
+     "task": 10009
+    }
+   ]
+  },
+  {
+   "id": 200051,
+   "condition": 51,
+   "scene": 0,
+   "op": "and",
+   "triggers": []
+  },
+  {
+   "id": 200052,
+   "condition": 52,
+   "scene": 0,
+   "op": "and",
+   "triggers": []
+  },
+  {
+   "id": 200053,
+   "condition": 53,
+   "scene": 13003,
+   "op": "and",
+   "triggers": [
+    {
+     "type": "gridpos",
+     "cells": [
+      [
+       11,
+       14
+      ],
+      [
+       12,
+       14
+      ],
+      [
+       13,
+       14
+      ],
+      [
+       14,
+       14
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": 200054,
+   "condition": 54,
+   "scene": 13001,
+   "op": "and",
+   "triggers": []
+  },
+  {
+   "id": 200055,
+   "condition": 55,
+   "scene": 13004,
+   "op": "and",
+   "triggers": [
+    {
+     "type": "counter",
+     "what": "item",
+     "id": 20029,
+     "count": 1
+    },
+    {
+     "type": "pretask",
+     "task": 20010
+    }
+   ]
+  },
+  {
+   "id": 200056,
+   "condition": 56,
+   "scene": 13104,
+   "op": "and",
+   "triggers": [
+    {
+     "type": "counter",
+     "what": "item",
+     "id": 20018,
+     "count": 1
+    }
+   ]
+  },
+  {
+   "id": 200057,
+   "condition": 57,
+   "scene": 13104,
+   "op": "and",
+   "triggers": [
+    {
+     "type": "counter",
+     "what": "item",
+     "id": 20014,
+     "count": 1
+    }
+   ]
+  },
+  {
+   "id": 200058,
+   "condition": 58,
+   "scene": 0,
+   "op": "and",
+   "triggers": [
+    {
+     "type": "counter",
+     "what": "item",
+     "id": 20020,
+     "count": 1
+    }
+   ]
+  },
+  {
+   "id": 200059,
+   "condition": 59,
+   "scene": 10014,
+   "op": "and",
+   "triggers": [
+    {
+     "type": "counter",
+     "what": "item",
+     "id": 20030,
+     "count": 1
+    }
+   ]
+  },
+  {
+   "id": 200060,
+   "condition": 60,
+   "scene": 0,
+   "op": "and",
+   "triggers": [
+    {
+     "type": "pretask",
+     "task": 10019
+    }
+   ]
+  },
+  {
+   "id": 200061,
+   "condition": 61,
+   "scene": 13001,
+   "op": "and",
+   "triggers": [
+    {
+     "type": "gridpos",
+     "cells": [
+      [
+       15,
+       16
+      ],
+      [
+       15,
+       17
+      ],
+      [
+       15,
+       18
+      ],
+      [
+       15,
+       19
+      ],
+      [
+       16,
+       16
+      ],
+      [
+       16,
+       17
+      ],
+      [
+       16,
+       18
+      ],
+      [
+       16,
+       19
+      ],
+      [
+       17,
+       16
+      ],
+      [
+       17,
+       17
+      ],
+      [
+       17,
+       18
+      ],
+      [
+       17,
+       19
+      ],
+      [
+       18,
+       16
+      ],
+      [
+       18,
+       17
+      ],
+      [
+       18,
+       18
+      ],
+      [
+       18,
+       19
+      ],
+      [
+       19,
+       16
+      ],
+      [
+       19,
+       17
+      ],
+      [
+       19,
+       18
+      ],
+      [
+       19,
+       19
+      ],
+      [
+       20,
+       16
+      ],
+      [
+       20,
+       17
+      ],
+      [
+       20,
+       18
+      ],
+      [
+       20,
+       19
+      ],
+      [
+       21,
+       16
+      ],
+      [
+       21,
+       17
+      ],
+      [
+       21,
+       18
+      ],
+      [
+       21,
+       19
+      ],
+      [
+       22,
+       16
+      ],
+      [
+       22,
+       17
+      ],
+      [
+       22,
+       18
+      ],
+      [
+       22,
+       19
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": 200062,
+   "condition": 62,
+   "scene": 0,
+   "op": "and",
+   "triggers": [
+    {
+     "type": "pretask",
+     "task": 10020
+    }
+   ]
+  },
+  {
+   "id": 200063,
+   "condition": 63,
+   "scene": 13101,
+   "op": "and",
+   "triggers": [
+    {
+     "type": "gridpos",
+     "cells": [
+      [
+       5,
+       4
+      ],
+      [
+       5,
+       5
+      ],
+      [
+       5,
+       6
+      ],
+      [
+       6,
+       4
+      ],
+      [
+       6,
+       5
+      ],
+      [
+       6,
+       6
+      ],
+      [
+       7,
+       4
+      ],
+      [
+       7,
+       5
+      ],
+      [
+       7,
+       6
+      ],
+      [
+       8,
+       4
+      ],
+      [
+       8,
+       5
+      ],
+      [
+       8,
+       6
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": 200064,
+   "condition": 64,
+   "scene": 13101,
+   "op": "and",
+   "triggers": [
+    {
+     "type": "pretask",
+     "task": 10021
+    }
+   ]
+  },
+  {
+   "id": 200065,
+   "condition": 65,
+   "scene": 13033,
+   "op": "and",
+   "triggers": [
+    {
+     "type": "gridpos",
+     "cells": [
+      [
+       14,
+       3
+      ],
+      [
+       14,
+       4
+      ],
+      [
+       14,
+       5
+      ],
+      [
+       14,
+       6
+      ],
+      [
+       14,
+       7
+      ],
+      [
+       14,
+       8
+      ],
+      [
+       14,
+       9
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": 200066,
+   "condition": 66,
+   "scene": 0,
+   "op": "and",
+   "triggers": [
+    {
+     "type": "pretask",
+     "task": 10022
+    }
+   ]
+  },
+  {
+   "id": 200067,
+   "condition": 67,
+   "scene": 0,
+   "op": "and",
+   "triggers": [
+    {
+     "type": "battleend",
+     "battle": 1295,
+     "expect": "Success"
+    }
+   ]
+  },
+  {
+   "id": 200068,
+   "condition": 68,
+   "scene": 13008,
+   "op": "and",
+   "triggers": [
+    {
+     "type": "pretask",
+     "task": 10024
+    },
+    {
+     "type": "gridpos",
+     "cells": [
+      [
+       19,
+       10
+      ],
+      [
+       19,
+       11
+      ],
+      [
+       19,
+       12
+      ],
+      [
+       19,
+       13
+      ],
+      [
+       20,
+       10
+      ],
+      [
+       20,
+       11
+      ],
+      [
+       20,
+       12
+      ],
+      [
+       20,
+       13
+      ],
+      [
+       21,
+       10
+      ],
+      [
+       21,
+       11
+      ],
+      [
+       21,
+       12
+      ],
+      [
+       21,
+       13
+      ],
+      [
+       22,
+       10
+      ],
+      [
+       22,
+       11
+      ],
+      [
+       22,
+       12
+      ],
+      [
+       22,
+       13
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": 200069,
+   "condition": 69,
+   "scene": 13012,
+   "op": "and",
+   "triggers": [
+    {
+     "type": "counter",
+     "what": "item",
+     "id": 20034,
+     "count": 1
+    }
+   ]
+  },
+  {
+   "id": 200070,
+   "condition": 70,
+   "scene": 0,
+   "op": "and",
+   "triggers": [
+    {
+     "type": "counter",
+     "what": "item",
+     "id": 20021,
+     "count": 1
+    }
+   ]
+  },
+  {
+   "id": 200071,
+   "condition": 71,
+   "scene": 0,
+   "op": "and",
+   "triggers": [
+    {
+     "type": "counter",
+     "what": "item",
+     "id": 20022,
+     "count": 1
+    }
+   ]
+  },
+  {
+   "id": 200072,
+   "condition": 72,
+   "scene": 0,
+   "op": "and",
+   "triggers": [
+    {
+     "type": "counter",
+     "what": "item",
+     "id": 20023,
+     "count": 1
+    },
+    {
+     "type": "pretask",
+     "task": 10026
+    }
+   ]
+  },
+  {
+   "id": 200073,
+   "condition": 73,
+   "scene": 0,
+   "op": "and",
+   "triggers": [
+    {
+     "type": "counter",
+     "what": "item",
+     "id": 20024,
+     "count": 1
+    }
+   ]
+  },
+  {
+   "id": 200074,
+   "condition": 74,
+   "scene": 0,
+   "op": "and",
+   "triggers": [
+    {
+     "type": "counter",
+     "what": "item",
+     "id": 20019,
+     "count": 1
+    }
+   ]
+  },
+  {
+   "id": 200075,
+   "condition": 75,
+   "scene": 0,
+   "op": "and",
+   "triggers": [
+    {
+     "type": "counter",
+     "what": "item",
+     "id": 20025,
+     "count": 1
+    }
+   ]
+  },
+  {
+   "id": 200076,
+   "condition": 76,
+   "scene": 0,
+   "op": "and",
+   "triggers": [
+    {
+     "type": "counter",
+     "what": "item",
+     "id": 20026,
+     "count": 1
+    }
+   ]
+  },
+  {
+   "id": 200077,
+   "condition": 77,
+   "scene": 0,
+   "op": "and",
+   "triggers": [
+    {
+     "type": "counter",
+     "what": "item",
+     "id": 20027,
+     "count": 1
+    }
+   ]
+  },
+  {
+   "id": 200078,
+   "condition": 78,
+   "scene": 0,
+   "op": "and",
+   "triggers": [
+    {
+     "type": "pretask",
+     "task": 20013
+    }
+   ]
+  },
+  {
+   "id": 200079,
+   "condition": 79,
+   "scene": 0,
+   "op": "and",
+   "triggers": [
+    {
+     "type": "counter",
+     "what": "item",
+     "id": 20028,
+     "count": 1
+    }
+   ]
+  },
+  {
+   "id": 200080,
+   "condition": 80,
+   "scene": 0,
+   "op": "and",
+   "triggers": [
+    {
+     "type": "counter",
+     "what": "item",
+     "id": 20031,
+     "count": 1
+    }
+   ]
+  },
+  {
+   "id": 200081,
+   "condition": 81,
+   "scene": 0,
+   "op": "and",
+   "triggers": [
+    {
+     "type": "counter",
+     "what": "item",
+     "id": 20032,
+     "count": 1
+    }
+   ]
+  },
+  {
+   "id": 200083,
+   "condition": 83,
+   "scene": 0,
+   "op": "and",
+   "triggers": [
+    {
+     "type": "counter",
+     "what": "item",
+     "id": 20038,
+     "count": 1
+    }
+   ]
+  },
+  {
+   "id": 200084,
+   "condition": 84,
+   "scene": 0,
+   "op": "and",
+   "triggers": [
+    {
+     "type": "counter",
+     "what": "item",
+     "id": 20036,
+     "count": 1
+    }
+   ]
+  },
+  {
+   "id": 200085,
+   "condition": 85,
+   "scene": 0,
+   "op": "and",
+   "triggers": [
+    {
+     "type": "counter",
+     "what": "card",
+     "id": 3,
+     "count": 10
+    }
+   ]
+  },
+  {
+   "id": 200086,
+   "condition": 86,
+   "scene": 0,
+   "op": "and",
+   "triggers": []
+  },
+  {
+   "id": 200087,
+   "condition": 87,
+   "scene": 0,
+   "op": "and",
+   "triggers": [
+    {
+     "type": "battleend",
+     "battle": 1122,
+     "expect": "Either"
+    }
+   ]
+  },
+  {
+   "id": 200088,
+   "condition": 88,
+   "scene": 0,
+   "op": "and",
+   "triggers": [
+    {
+     "type": "pretask",
+     "task": 10066
+    }
+   ]
+  },
+  {
+   "id": 200089,
+   "condition": 89,
+   "scene": 0,
+   "op": "and",
+   "triggers": []
+  }
+ ]
+}

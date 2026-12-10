@@ -1,0 +1,31 @@
+--- выключено: вход ssendbeatclownactivity ssendfoolsshopactivity sopenfoolsdayactivity srefreshfoolsdayroles | state 0 closeOthers 1
+    сундук: — | клоун: ssendbeatclownactivity
+--- вход: ssendbeatclownactivity ssendfoolsshopactivity ssendfoolsredpoint sopenfoolsdayactivity srefreshfoolsdayroles | этаж 1 состояние 0 открыто [] resetConfigId 1 | герои 1:ур1/ор1 46/92
+--- клоун: награда 2 раньше 1: ssendbeatclownactivity | получено 0
+    награда 1: sadditem sreceiveitems sadditem sreqcoinnum sreceivebeatclownreward | Mana Coin + 50
+    награда 2: sadditem sadditem sreceiveitems sreqcoinnum sreceivebeatclownreward | третья: ssendbeatclownactivity
+--- башня: «Advance» до сюжета: — | этаж 1/0
+    чужой этаж: —
+    этаж 1 (сюжет): scompletefloor | этаж 1/1
+    повтор: —
+    вперёд: senternextfloor | этаж 2/0
+    этаж 2 (бой): sendfoolsdaybattle scompletefloor sadditem sreqcoinnum sreceiveactivtyitem | итог 1 | предметы 35049×50 | этаж 2/1
+    этаж 3 (сундук): scompletefloor sadditem sreqcoinnum sreceiveactivtyitem | предметы 35052×30,35053×30,35054×30 | этаж 3/1
+    этаж 5 (сюжет 2 — Phrygia): этаж 5/1 | герои 1:ур1/ор1 46/92 2:ур1/ор1 22/144
+--- этаж 40 героями 1 уровня: sendfoolsdaybattle | итог 0 | этаж 40/0
+--- оружие ведьмы без талонов (есть 30 из 100): srefreshfoolsdaysinglerole | 1:ур1/ор1 46/92 2:ур1/ор1 22/144 | неизвестный герой: —
+    уровень ведьмы: sadditem sreqcoinnum srefreshfoolsdaysinglerole | Mana Coin − 100 | {"Id":1,"roleLv":2,"weaponLv":1,"attack":92,"blood":184}
+    оружие Phrygia: sadditem sreqcoinnum srefreshfoolsdaysinglerole | талонов − 100 | 1:ур2/ор1 92/184 2:ур1/ор2 24/168
+--- этажи 6–15: 10: scompletefloor sunlockfoolsdaysfunction ; проигрыш 12 ; 15: sendfoolsdaybattle scompletefloor sadditem sreqcoinnum sreceiveactivtyitem sunlockfoolsdaysfunction sunlockfoolsdaysfunction | этаж 16/0 | открыто [1,2,3]
+--- подземелье: sopenfoolscopybattle | 1:5[1,2,3] 2:5[1,2,3] 3:5[1,2,3]
+    Red Clown, Basic: sendfoolsdaybattle srefreshbattlestimes | итог 0 | попыток 4 | Red Clown Coin + 0
+    Red Clown, Advanced: sendfoolsdaybattle srefreshbattlestimes | итог 0 | попыток 3
+    шестая попытка: —
+    сброс полных попыток (Mana): srefreshbattlestimes | left 5
+    сброс Red: sadditem sreqcoinnum srefreshbattlestimes | алмазов − 1 | {"bossId":2,"resetConfigId":2,"leftTimes":5}
+--- магазины: 39 — 8 товаров за 35050 | 40 — 8 за 35051
+    38: sgetshopinfo | бесплатный [67,1] | наборы 38100:$0.99:1 38200:$19.99:1
+    бесплатный: sadditem sadditem sreceiveitems sreqcoinnum sbuyshopgood scancelloading | повтор: sbuyshopgood scancelloading | result 0
+    Deluxe: sadditem sadditem sadditem sadditem sadditem sadditem sreceiveitems sreqcoinnum sbuydiamondgood scancelloading | Large Soul Cryolite + 1 | повтор result 0
+--- новый день: клоун 0 | попытки {} resets 0 | бесплатный 0 Deluxe 1 | вход: ssendbeatclownactivity ssendfoolsshopactivity ssendfoolsredpoint sopenfoolsdayactivity srefreshfoolsdayroles
+--- выключено: бой — | подземелье — | магазин 38 0

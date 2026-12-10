@@ -1,0 +1,512 @@
+{
+ "28": [
+  {
+   "goodId": 1,
+   "sort": 1,
+   "itemId": 78166,
+   "itemSum": 1,
+   "moneyType": 35040,
+   "price": 200,
+   "limit": 2
+  },
+  {
+   "goodId": 2,
+   "sort": 2,
+   "itemId": 35008,
+   "itemSum": 200,
+   "moneyType": 35040,
+   "price": 50,
+   "limit": 3
+  },
+  {
+   "goodId": 3,
+   "sort": 3,
+   "itemId": 75011,
+   "itemSum": 2,
+   "moneyType": 35040,
+   "price": 6,
+   "limit": 15
+  },
+  {
+   "goodId": 4,
+   "sort": 4,
+   "itemId": 75005,
+   "itemSum": 2,
+   "moneyType": 35040,
+   "price": 6,
+   "limit": 15
+  },
+  {
+   "goodId": 5,
+   "sort": 5,
+   "itemId": 31383,
+   "itemSum": 1,
+   "moneyType": 35040,
+   "price": 10,
+   "limit": 100
+  },
+  {
+   "goodId": 6,
+   "sort": 6,
+   "itemId": 74004,
+   "itemSum": 1,
+   "moneyType": 35040,
+   "price": 15,
+   "limit": 20
+  },
+  {
+   "goodId": 7,
+   "sort": 7,
+   "itemId": 74005,
+   "itemSum": 1,
+   "moneyType": 35040,
+   "price": 15,
+   "limit": 20
+  },
+  {
+   "goodId": 8,
+   "sort": 8,
+   "itemId": 74002,
+   "itemSum": 5,
+   "moneyType": 35040,
+   "price": 30,
+   "limit": 30
+  },
+  {
+   "goodId": 9,
+   "sort": 9,
+   "itemId": 35011,
+   "itemSum": 5,
+   "moneyType": 35040,
+   "price": 10,
+   "limit": 30
+  },
+  {
+   "goodId": 10,
+   "sort": 10,
+   "itemId": 35002,
+   "itemSum": 200000,
+   "moneyType": 35040,
+   "price": 20,
+   "limit": 30
+  },
+  {
+   "goodId": 11,
+   "sort": 11,
+   "itemId": 80202,
+   "itemSum": 1,
+   "moneyType": 35040,
+   "price": 20,
+   "limit": 1
+  },
+  {
+   "goodId": 12,
+   "sort": 12,
+   "itemId": 80200,
+   "itemSum": 1,
+   "moneyType": 35040,
+   "price": 20,
+   "limit": 1
+  },
+  {
+   "goodId": 13,
+   "sort": 13,
+   "itemId": 80201,
+   "itemSum": 1,
+   "moneyType": 35040,
+   "price": 20,
+   "limit": 1
+  },
+  {
+   "goodId": 14,
+   "sort": 14,
+   "itemId": 80194,
+   "itemSum": 1,
+   "moneyType": 35040,
+   "price": 15,
+   "limit": 1
+  },
+  {
+   "goodId": 15,
+   "sort": 15,
+   "itemId": 80192,
+   "itemSum": 1,
+   "moneyType": 35040,
+   "price": 15,
+   "limit": 1
+  },
+  {
+   "goodId": 16,
+   "sort": 16,
+   "itemId": 80201,
+   "itemSum": 1,
+   "moneyType": 35040,
+   "price": 20,
+   "limit": 1
+  },
+  {
+   "goodId": 17,
+   "sort": 17,
+   "itemId": 80196,
+   "itemSum": 1,
+   "moneyType": 35040,
+   "price": 15,
+   "limit": 1
+  },
+  {
+   "goodId": 18,
+   "sort": 18,
+   "itemId": 35002,
+   "itemSum": 6000,
+   "moneyType": 35040,
+   "price": 1,
+   "limit": -1
+  }
+ ],
+ "29": [
+  {
+   "goodId": 1,
+   "sort": 1,
+   "itemId": 40067,
+   "itemSum": 1,
+   "moneyType": 35038,
+   "price": 600,
+   "limit": 1
+  },
+  {
+   "goodId": 2,
+   "sort": 2,
+   "itemId": 78166,
+   "itemSum": 1,
+   "moneyType": 35038,
+   "price": 200,
+   "limit": 2
+  },
+  {
+   "goodId": 3,
+   "sort": 3,
+   "itemId": 35008,
+   "itemSum": 200,
+   "moneyType": 35038,
+   "price": 50,
+   "limit": 3
+  },
+  {
+   "goodId": 4,
+   "sort": 4,
+   "itemId": 75017,
+   "itemSum": 2,
+   "moneyType": 35038,
+   "price": 6,
+   "limit": 15
+  },
+  {
+   "goodId": 5,
+   "sort": 5,
+   "itemId": 75002,
+   "itemSum": 2,
+   "moneyType": 35038,
+   "price": 6,
+   "limit": 15
+  },
+  {
+   "goodId": 6,
+   "sort": 6,
+   "itemId": 31380,
+   "itemSum": 1,
+   "moneyType": 35038,
+   "price": 10,
+   "limit": 100
+  },
+  {
+   "goodId": 7,
+   "sort": 7,
+   "itemId": 31386,
+   "itemSum": 1,
+   "moneyType": 35038,
+   "price": 10,
+   "limit": 100
+  },
+  {
+   "goodId": 8,
+   "sort": 8,
+   "itemId": 75018,
+   "itemSum": 1,
+   "moneyType": 35038,
+   "price": 15,
+   "limit": 20
+  },
+  {
+   "goodId": 9,
+   "sort": 9,
+   "itemId": 75019,
+   "itemSum": 1,
+   "moneyType": 35038,
+   "price": 15,
+   "limit": 20
+  },
+  {
+   "goodId": 10,
+   "sort": 10,
+   "itemId": 70002,
+   "itemSum": 1,
+   "moneyType": 35038,
+   "price": 30,
+   "limit": 20
+  },
+  {
+   "goodId": 11,
+   "sort": 11,
+   "itemId": 35002,
+   "itemSum": 200000,
+   "moneyType": 35038,
+   "price": 10,
+   "limit": 30
+  },
+  {
+   "goodId": 12,
+   "sort": 12,
+   "itemId": 80187,
+   "itemSum": 1,
+   "moneyType": 35038,
+   "price": 10,
+   "limit": 1
+  },
+  {
+   "goodId": 13,
+   "sort": 13,
+   "itemId": 80188,
+   "itemSum": 1,
+   "moneyType": 35038,
+   "price": 10,
+   "limit": 1
+  },
+  {
+   "goodId": 14,
+   "sort": 14,
+   "itemId": 80201,
+   "itemSum": 1,
+   "moneyType": 35038,
+   "price": 20,
+   "limit": 1
+  },
+  {
+   "goodId": 15,
+   "sort": 15,
+   "itemId": 80190,
+   "itemSum": 1,
+   "moneyType": 35038,
+   "price": 20,
+   "limit": 1
+  },
+  {
+   "goodId": 16,
+   "sort": 16,
+   "itemId": 80193,
+   "itemSum": 1,
+   "moneyType": 35038,
+   "price": 15,
+   "limit": 2
+  },
+  {
+   "goodId": 17,
+   "sort": 17,
+   "itemId": 35002,
+   "itemSum": 6000,
+   "moneyType": 35038,
+   "price": 1,
+   "limit": -1
+  }
+ ],
+ "30": [
+  {
+   "goodId": 1,
+   "sort": 1,
+   "itemId": 78166,
+   "itemSum": 1,
+   "moneyType": 35039,
+   "price": 200,
+   "limit": 2
+  },
+  {
+   "goodId": 2,
+   "sort": 2,
+   "itemId": 35008,
+   "itemSum": 200,
+   "moneyType": 35039,
+   "price": 50,
+   "limit": 3
+  },
+  {
+   "goodId": 3,
+   "sort": 3,
+   "itemId": 75008,
+   "itemSum": 2,
+   "moneyType": 35039,
+   "price": 6,
+   "limit": 15
+  },
+  {
+   "goodId": 4,
+   "sort": 4,
+   "itemId": 75014,
+   "itemSum": 2,
+   "moneyType": 35039,
+   "price": 6,
+   "limit": 15
+  },
+  {
+   "goodId": 5,
+   "sort": 5,
+   "itemId": 70003,
+   "itemSum": 1,
+   "moneyType": 35039,
+   "price": 150,
+   "limit": 5
+  },
+  {
+   "goodId": 6,
+   "sort": 6,
+   "itemId": 31389,
+   "itemSum": 1,
+   "moneyType": 35039,
+   "price": 10,
+   "limit": 100
+  },
+  {
+   "goodId": 7,
+   "sort": 7,
+   "itemId": 49901,
+   "itemSum": 1,
+   "moneyType": 35039,
+   "price": 150,
+   "limit": 3
+  },
+  {
+   "goodId": 8,
+   "sort": 8,
+   "itemId": 49902,
+   "itemSum": 1,
+   "moneyType": 35039,
+   "price": 50,
+   "limit": 3
+  },
+  {
+   "goodId": 9,
+   "sort": 9,
+   "itemId": 79001,
+   "itemSum": 20,
+   "moneyType": 35039,
+   "price": 20,
+   "limit": 5
+  },
+  {
+   "goodId": 10,
+   "sort": 10,
+   "itemId": 79002,
+   "itemSum": 5,
+   "moneyType": 35039,
+   "price": 50,
+   "limit": 5
+  },
+  {
+   "goodId": 11,
+   "sort": 11,
+   "itemId": 35002,
+   "itemSum": 200000,
+   "moneyType": 35039,
+   "price": 10,
+   "limit": 30
+  },
+  {
+   "goodId": 12,
+   "sort": 12,
+   "itemId": 80199,
+   "itemSum": 1,
+   "moneyType": 35039,
+   "price": 15,
+   "limit": 1
+  },
+  {
+   "goodId": 13,
+   "sort": 13,
+   "itemId": 80195,
+   "itemSum": 1,
+   "moneyType": 35039,
+   "price": 15,
+   "limit": 1
+  },
+  {
+   "goodId": 14,
+   "sort": 14,
+   "itemId": 80201,
+   "itemSum": 1,
+   "moneyType": 35039,
+   "price": 20,
+   "limit": 1
+  },
+  {
+   "goodId": 15,
+   "sort": 15,
+   "itemId": 80202,
+   "itemSum": 1,
+   "moneyType": 35039,
+   "price": 20,
+   "limit": 1
+  },
+  {
+   "goodId": 16,
+   "sort": 16,
+   "itemId": 80197,
+   "itemSum": 1,
+   "moneyType": 35039,
+   "price": 20,
+   "limit": 1
+  },
+  {
+   "goodId": 17,
+   "sort": 17,
+   "itemId": 80198,
+   "itemSum": 1,
+   "moneyType": 35039,
+   "price": 20,
+   "limit": 1
+  },
+  {
+   "goodId": 18,
+   "sort": 18,
+   "itemId": 80191,
+   "itemSum": 1,
+   "moneyType": 35039,
+   "price": 15,
+   "limit": 2
+  },
+  {
+   "goodId": 19,
+   "sort": 19,
+   "itemId": 35002,
+   "itemSum": 4000,
+   "moneyType": 35039,
+   "price": 1,
+   "limit": -1
+  },
+  {
+   "goodId": 20,
+   "sort": 20,
+   "itemId": 31281,
+   "itemSum": 1,
+   "moneyType": 35068,
+   "price": 1,
+   "limit": 1
+  },
+  {
+   "goodId": 21,
+   "sort": 21,
+   "itemId": 35002,
+   "itemSum": 1000000,
+   "moneyType": 35068,
+   "price": 1,
+   "limit": 1
+  }
+ ]
+}

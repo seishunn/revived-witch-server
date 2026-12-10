@@ -1,0 +1,22 @@
+--- части: 1 hp 53200000, 2 hp 59200000, 3 hp 47300000, 4(Nian) hp 71000000
+--- выключено: пакетов 0
+--- включено: пакеты sspringactivity sspringredpacketactivity sspringspirit sspringbossstate sspringbossrewardredpoint
+    Fortune 3 | части 1:1 2:0 3:0 4:0
+    конверт в 1-й день: sspringredpacketactivity
+--- бой 1 (урон 120000): ступень 1, очков 120, награды [[35002,100000]] | Fortune 2 | очки 120
+    бой 2 (урон 3000): ступень 1, очков 3, награды [[35002,100000]] | Fortune 1
+    бой 3 (урон 1000): ступень 1, очков 1, награды [[35002,100000]] | Fortune 0
+    бой 4 без Fortune: отклонён
+    закрытая часть 2 : отклонён | Nian: отклонён
+--- пельмень: sadditem sreqcoinnum sspringspirit | Fortune 3 | пельменей 1
+    чужой предмет: sspringspirit | Fortune 3
+    часть повержена: части 1:2 2:0 3:0 4:0 | бой с ней: отклонён
+    награда: sadditem sadditem sadditem sadditem sreceiveitems sreqcoinnum sreceivespringbossreward | ещё раз: sspringbossstate sspringbossrewardredpoint
+--- 12-й день, три Spook повержены: части 1:3 2:2 3:2 4:1 | Nian: ступень 1, очков 50, награды [[35002,100000]]
+--- конверт за вход: sadditem sreceiveitems sreqcoinnum sgetspringredpacket | ещё раз: sspringredpacketactivity | за активность: sspringredpacketactivity
+--- рейтинг: я 1 место, 159874 очков
+--- магазин 34: 34100 $29.99 x1, 34200 $9.99 x1
+    Best Deal: sadditem sadditem sreceiveitems sreqcoinnum sbuydiamondgood scancelloading | алмазов + 680 | ещё раз: result 0
+    Doll Pack без выбора: result 0 | с куклой 40108: sroleconverttoavatar sadditem sreceiveitems sreqcoinnum srolelist srolelist slineupinfo sbuydiamondgood scancelloading result 1 | куклы 40108 + 0
+--- после события: пакеты sroleconverttoavatar ssendnewmail sadditem sreqcoinnum ssendnewmail | аватар 102 true | пельменей 0 | писем Budding [] [[31038,7]]
+    повторный вход: пакетов 0

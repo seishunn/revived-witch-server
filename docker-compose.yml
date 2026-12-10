@@ -1,0 +1,18 @@
+services:
+  witch:
+    build: .
+    image: witch-server
+    container_name: witch-server
+    restart: unless-stopped
+    ports:
+      - "5000:5000"     # HTTP: вход, список серверов, новости, панель /admin
+      - "50000:50000"   # сама игра (TCP)
+    environment:
+      PUBLIC_IP: ${PUBLIC_IP:-}                 # адрес этого ПК, на который настроена игра (.env)
+      ADMIN_PASSWORD: ${ADMIN_PASSWORD:-witch}  # пароль панели http://localhost:5000/admin, логин admin
+      TZ: ${TZ:-Europe/Moscow}                  # игровой день начинается в 4:00 по этому времени
+    volumes:
+      - witch-data:/data                        # аккаунты, гильдии, арена, настройки панели
+
+volumes:
+  witch-data:

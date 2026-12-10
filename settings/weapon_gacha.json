@@ -1,0 +1,23 @@
+{
+  "money": 35001,
+  "priceOne": 150,
+  "priceTen": 1500,
+  "rates": {
+    "unique": 500,
+    "legendary": 300,
+    "gold": 4200,
+    "material": 5000
+  },
+  "pity": 80,
+  "upChance": 0.5,
+  "materials": {
+    "35026": 50,
+    "70002": 2,
+    "70003": 1,
+    "79001": 10,
+    "79002": 3
+  },
+  "poolIds": [
+    300068
+  ]
+}

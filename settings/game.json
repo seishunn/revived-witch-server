@@ -1,0 +1,6 @@
+{
+  "monsters": true,
+  "spiritRegenSec": 1,
+  "runSpeed": 100,
+  "immortal": false
+}

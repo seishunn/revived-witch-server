@@ -1,0 +1,4111 @@
+{
+ "cstairlevelcfg": [
+  {
+   "id": 101,
+   "name": 1900770,
+   "apCost": 30,
+   "startPoint": 101,
+   "battleScene": 20007,
+   "typeID": 1,
+   "EventList": [
+    1
+   ],
+   "BlessingPoolid": 0,
+   "world": 1,
+   "bgm": 130,
+   "objectAsset": 1101,
+   "roadAssetList": [
+    1101,
+    1102
+   ],
+   "startAsset": 3101,
+   "continueAsset": 4101,
+   "BackAsset": 101
+  },
+  {
+   "id": 102,
+   "name": 1900771,
+   "apCost": 0,
+   "startPoint": 101,
+   "battleScene": 20007,
+   "typeID": 2,
+   "EventList": [
+    8,
+    3
+   ],
+   "BlessingPoolid": 0,
+   "world": 1,
+   "bgm": 130,
+   "objectAsset": 1101,
+   "roadAssetList": [
+    1101,
+    1102
+   ],
+   "startAsset": 3101,
+   "continueAsset": 4101,
+   "BackAsset": 101
+  },
+  {
+   "id": 103,
+   "name": 1900772,
+   "apCost": 0,
+   "startPoint": 101,
+   "battleScene": 20007,
+   "typeID": 1,
+   "EventList": [
+    1
+   ],
+   "BlessingPoolid": 0,
+   "world": 1,
+   "bgm": 130,
+   "objectAsset": 1101,
+   "roadAssetList": [
+    1101,
+    1102
+   ],
+   "startAsset": 3101,
+   "continueAsset": 4101,
+   "BackAsset": 101
+  },
+  {
+   "id": 104,
+   "name": 1900773,
+   "apCost": 0,
+   "startPoint": 101,
+   "battleScene": 20007,
+   "typeID": 1,
+   "EventList": [
+    2
+   ],
+   "BlessingPoolid": 1,
+   "world": 1,
+   "bgm": 130,
+   "objectAsset": 1101,
+   "roadAssetList": [
+    1101,
+    1102
+   ],
+   "startAsset": 3101,
+   "continueAsset": 4101,
+   "BackAsset": 101
+  },
+  {
+   "id": 105,
+   "name": 1900774,
+   "apCost": 0,
+   "startPoint": 101,
+   "battleScene": 20007,
+   "typeID": 2,
+   "EventList": [
+    6,
+    3
+   ],
+   "BlessingPoolid": 0,
+   "world": 1,
+   "bgm": 130,
+   "objectAsset": 1101,
+   "roadAssetList": [
+    1101,
+    1102
+   ],
+   "startAsset": 3101,
+   "continueAsset": 4101,
+   "BackAsset": 101
+  },
+  {
+   "id": 106,
+   "name": 1900775,
+   "apCost": 0,
+   "startPoint": 101,
+   "battleScene": 20007,
+   "typeID": 1,
+   "EventList": [
+    1
+   ],
+   "BlessingPoolid": 0,
+   "world": 1,
+   "bgm": 130,
+   "objectAsset": 1101,
+   "roadAssetList": [
+    1101,
+    1102
+   ],
+   "startAsset": 3101,
+   "continueAsset": 4101,
+   "BackAsset": 101
+  },
+  {
+   "id": 107,
+   "name": 1900776,
+   "apCost": 0,
+   "startPoint": 101,
+   "battleScene": 20007,
+   "typeID": 1,
+   "EventList": [
+    1
+   ],
+   "BlessingPoolid": 0,
+   "world": 1,
+   "bgm": 130,
+   "objectAsset": 1101,
+   "roadAssetList": [
+    1101,
+    1102
+   ],
+   "startAsset": 3101,
+   "continueAsset": 4101,
+   "BackAsset": 101
+  },
+  {
+   "id": 108,
+   "name": 1900777,
+   "apCost": 0,
+   "startPoint": 101,
+   "battleScene": 20007,
+   "typeID": 2,
+   "EventList": [
+    8,
+    3
+   ],
+   "BlessingPoolid": 0,
+   "world": 1,
+   "bgm": 130,
+   "objectAsset": 1101,
+   "roadAssetList": [
+    1101,
+    1102
+   ],
+   "startAsset": 3101,
+   "continueAsset": 4101,
+   "BackAsset": 101
+  },
+  {
+   "id": 109,
+   "name": 1900778,
+   "apCost": 30,
+   "startPoint": 101,
+   "battleScene": 20007,
+   "typeID": 4,
+   "EventList": [
+    6117
+   ],
+   "BlessingPoolid": 2,
+   "world": 1,
+   "bgm": 130,
+   "objectAsset": 2101,
+   "roadAssetList": [
+    1101,
+    1102
+   ],
+   "startAsset": 3101,
+   "continueAsset": 4101,
+   "BackAsset": 101
+  },
+  {
+   "id": 201,
+   "name": 1900779,
+   "apCost": 30,
+   "startPoint": 101,
+   "battleScene": 20007,
+   "typeID": 2,
+   "EventList": [
+    1,
+    3
+   ],
+   "BlessingPoolid": 0,
+   "world": 1,
+   "bgm": 130,
+   "objectAsset": 1101,
+   "roadAssetList": [
+    1101,
+    1102
+   ],
+   "startAsset": 3101,
+   "continueAsset": 4101,
+   "BackAsset": 101
+  },
+  {
+   "id": 202,
+   "name": 1900780,
+   "apCost": 0,
+   "startPoint": 101,
+   "battleScene": 20007,
+   "typeID": 1,
+   "EventList": [
+    1
+   ],
+   "BlessingPoolid": 0,
+   "world": 1,
+   "bgm": 130,
+   "objectAsset": 1101,
+   "roadAssetList": [
+    1101,
+    1102
+   ],
+   "startAsset": 3101,
+   "continueAsset": 4101,
+   "BackAsset": 101
+  },
+  {
+   "id": 203,
+   "name": 1900781,
+   "apCost": 0,
+   "startPoint": 101,
+   "battleScene": 20007,
+   "typeID": 2,
+   "EventList": [
+    3,
+    1
+   ],
+   "BlessingPoolid": 0,
+   "world": 1,
+   "bgm": 130,
+   "objectAsset": 1101,
+   "roadAssetList": [
+    1101,
+    1102
+   ],
+   "startAsset": 3101,
+   "continueAsset": 4101,
+   "BackAsset": 101
+  },
+  {
+   "id": 204,
+   "name": 1900782,
+   "apCost": 0,
+   "startPoint": 101,
+   "battleScene": 20007,
+   "typeID": 2,
+   "EventList": [
+    2,
+    5
+   ],
+   "BlessingPoolid": 1,
+   "world": 1,
+   "bgm": 130,
+   "objectAsset": 1101,
+   "roadAssetList": [
+    1101,
+    1102
+   ],
+   "startAsset": 3101,
+   "continueAsset": 4101,
+   "BackAsset": 101
+  },
+  {
+   "id": 205,
+   "name": 1900783,
+   "apCost": 0,
+   "startPoint": 101,
+   "battleScene": 20007,
+   "typeID": 1,
+   "EventList": [
+    6
+   ],
+   "BlessingPoolid": 0,
+   "world": 1,
+   "bgm": 130,
+   "objectAsset": 1101,
+   "roadAssetList": [
+    1101,
+    1102
+   ],
+   "startAsset": 3101,
+   "continueAsset": 4101,
+   "BackAsset": 101
+  },
+  {
+   "id": 206,
+   "name": 1900784,
+   "apCost": 0,
+   "startPoint": 101,
+   "battleScene": 20007,
+   "typeID": 2,
+   "EventList": [
+    3,
+    1
+   ],
+   "BlessingPoolid": 0,
+   "world": 1,
+   "bgm": 130,
+   "objectAsset": 1101,
+   "roadAssetList": [
+    1101,
+    1102
+   ],
+   "startAsset": 3101,
+   "continueAsset": 4101,
+   "BackAsset": 101
+  },
+  {
+   "id": 207,
+   "name": 1900785,
+   "apCost": 0,
+   "startPoint": 101,
+   "battleScene": 20007,
+   "typeID": 1,
+   "EventList": [
+    1
+   ],
+   "BlessingPoolid": 0,
+   "world": 1,
+   "bgm": 130,
+   "objectAsset": 1101,
+   "roadAssetList": [
+    1101,
+    1102
+   ],
+   "startAsset": 3101,
+   "continueAsset": 4101,
+   "BackAsset": 101
+  },
+  {
+   "id": 208,
+   "name": 1900786,
+   "apCost": 0,
+   "startPoint": 101,
+   "battleScene": 20007,
+   "typeID": 3,
+   "EventList": [
+    3,
+    8,
+    1
+   ],
+   "BlessingPoolid": 0,
+   "world": 1,
+   "bgm": 130,
+   "objectAsset": 1101,
+   "roadAssetList": [
+    1101,
+    1102
+   ],
+   "startAsset": 3101,
+   "continueAsset": 4101,
+   "BackAsset": 101
+  },
+  {
+   "id": 209,
+   "name": 1900787,
+   "apCost": 30,
+   "startPoint": 101,
+   "battleScene": 20007,
+   "typeID": 4,
+   "EventList": [
+    6286
+   ],
+   "BlessingPoolid": 2,
+   "world": 1,
+   "bgm": 130,
+   "objectAsset": 2101,
+   "roadAssetList": [
+    1101,
+    1102
+   ],
+   "startAsset": 3101,
+   "continueAsset": 4101,
+   "BackAsset": 101
+  },
+  {
+   "id": 301,
+   "name": 1900788,
+   "apCost": 30,
+   "startPoint": 101,
+   "battleScene": 20007,
+   "typeID": 2,
+   "EventList": [
+    1,
+    3
+   ],
+   "BlessingPoolid": 0,
+   "world": 1,
+   "bgm": 130,
+   "objectAsset": 1101,
+   "roadAssetList": [
+    1101,
+    1102
+   ],
+   "startAsset": 3101,
+   "continueAsset": 4101,
+   "BackAsset": 101
+  },
+  {
+   "id": 302,
+   "name": 1900789,
+   "apCost": 0,
+   "startPoint": 101,
+   "battleScene": 20007,
+   "typeID": 1,
+   "EventList": [
+    1
+   ],
+   "BlessingPoolid": 0,
+   "world": 1,
+   "bgm": 130,
+   "objectAsset": 1101,
+   "roadAssetList": [
+    1101,
+    1102
+   ],
+   "startAsset": 3101,
+   "continueAsset": 4101,
+   "BackAsset": 101
+  },
+  {
+   "id": 303,
+   "name": 1900790,
+   "apCost": 0,
+   "startPoint": 101,
+   "battleScene": 20007,
+   "typeID": 2,
+   "EventList": [
+    2,
+    5
+   ],
+   "BlessingPoolid": 1,
+   "world": 1,
+   "bgm": 130,
+   "objectAsset": 1101,
+   "roadAssetList": [
+    1101,
+    1102
+   ],
+   "startAsset": 3101,
+   "continueAsset": 4101,
+   "BackAsset": 101
+  },
+  {
+   "id": 304,
+   "name": 1900791,
+   "apCost": 0,
+   "startPoint": 101,
+   "battleScene": 20007,
+   "typeID": 1,
+   "EventList": [
+    6
+   ],
+   "BlessingPoolid": 0,
+   "world": 1,
+   "bgm": 130,
+   "objectAsset": 1101,
+   "roadAssetList": [
+    1101,
+    1102
+   ],
+   "startAsset": 3101,
+   "continueAsset": 4101,
+   "BackAsset": 101
+  },
+  {
+   "id": 305,
+   "name": 1900792,
+   "apCost": 0,
+   "startPoint": 101,
+   "battleScene": 20007,
+   "typeID": 1,
+   "EventList": [
+    1
+   ],
+   "BlessingPoolid": 0,
+   "world": 1,
+   "bgm": 130,
+   "objectAsset": 1101,
+   "roadAssetList": [
+    1101,
+    1102
+   ],
+   "startAsset": 3101,
+   "continueAsset": 4101,
+   "BackAsset": 101
+  },
+  {
+   "id": 306,
+   "name": 1900793,
+   "apCost": 0,
+   "startPoint": 101,
+   "battleScene": 20007,
+   "typeID": 3,
+   "EventList": [
+    6,
+    3,
+    1
+   ],
+   "BlessingPoolid": 0,
+   "world": 1,
+   "bgm": 130,
+   "objectAsset": 1101,
+   "roadAssetList": [
+    1101,
+    1102
+   ],
+   "startAsset": 3101,
+   "continueAsset": 4101,
+   "BackAsset": 101
+  },
+  {
+   "id": 307,
+   "name": 1900794,
+   "apCost": 0,
+   "startPoint": 101,
+   "battleScene": 20007,
+   "typeID": 1,
+   "EventList": [
+    1
+   ],
+   "BlessingPoolid": 0,
+   "world": 1,
+   "bgm": 130,
+   "objectAsset": 1101,
+   "roadAssetList": [
+    1101,
+    1102
+   ],
+   "startAsset": 3101,
+   "continueAsset": 4101,
+   "BackAsset": 101
+  },
+  {
+   "id": 308,
+   "name": 1900795,
+   "apCost": 0,
+   "startPoint": 101,
+   "battleScene": 20007,
+   "typeID": 2,
+   "EventList": [
+    6,
+    1
+   ],
+   "BlessingPoolid": 0,
+   "world": 1,
+   "bgm": 130,
+   "objectAsset": 1101,
+   "roadAssetList": [
+    1101,
+    1102
+   ],
+   "startAsset": 3101,
+   "continueAsset": 4101,
+   "BackAsset": 101
+  },
+  {
+   "id": 309,
+   "name": 1900796,
+   "apCost": 30,
+   "startPoint": 101,
+   "battleScene": 20007,
+   "typeID": 4,
+   "EventList": [
+    6117
+   ],
+   "BlessingPoolid": 2,
+   "world": 1,
+   "bgm": 130,
+   "objectAsset": 2101,
+   "roadAssetList": [
+    1101,
+    1102
+   ],
+   "startAsset": 3101,
+   "continueAsset": 4101,
+   "BackAsset": 101
+  },
+  {
+   "id": 401,
+   "name": 1900797,
+   "apCost": 30,
+   "startPoint": 101,
+   "battleScene": 20007,
+   "typeID": 2,
+   "EventList": [
+    3,
+    1
+   ],
+   "BlessingPoolid": 0,
+   "world": 1,
+   "bgm": 130,
+   "objectAsset": 1101,
+   "roadAssetList": [
+    1101,
+    1102
+   ],
+   "startAsset": 3101,
+   "continueAsset": 4101,
+   "BackAsset": 101
+  },
+  {
+   "id": 402,
+   "name": 1900798,
+   "apCost": 0,
+   "startPoint": 101,
+   "battleScene": 20007,
+   "typeID": 1,
+   "EventList": [
+    1
+   ],
+   "BlessingPoolid": 0,
+   "world": 1,
+   "bgm": 130,
+   "objectAsset": 1101,
+   "roadAssetList": [
+    1101,
+    1102
+   ],
+   "startAsset": 3101,
+   "continueAsset": 4101,
+   "BackAsset": 101
+  },
+  {
+   "id": 403,
+   "name": 1900799,
+   "apCost": 0,
+   "startPoint": 101,
+   "battleScene": 20007,
+   "typeID": 2,
+   "EventList": [
+    2,
+    5
+   ],
+   "BlessingPoolid": 1,
+   "world": 1,
+   "bgm": 130,
+   "objectAsset": 1101,
+   "roadAssetList": [
+    1101,
+    1102
+   ],
+   "startAsset": 3101,
+   "continueAsset": 4101,
+   "BackAsset": 101
+  },
+  {
+   "id": 404,
+   "name": 1900800,
+   "apCost": 0,
+   "startPoint": 101,
+   "battleScene": 20007,
+   "typeID": 2,
+   "EventList": [
+    3,
+    1
+   ],
+   "BlessingPoolid": 0,
+   "world": 1,
+   "bgm": 130,
+   "objectAsset": 1101,
+   "roadAssetList": [
+    1101,
+    1102
+   ],
+   "startAsset": 3101,
+   "continueAsset": 4101,
+   "BackAsset": 101
+  },
+  {
+   "id": 405,
+   "name": 1900801,
+   "apCost": 0,
+   "startPoint": 101,
+   "battleScene": 20007,
+   "typeID": 1,
+   "EventList": [
+    8
+   ],
+   "BlessingPoolid": 0,
+   "world": 1,
+   "bgm": 130,
+   "objectAsset": 1101,
+   "roadAssetList": [
+    1101,
+    1102
+   ],
+   "startAsset": 3101,
+   "continueAsset": 4101,
+   "BackAsset": 101
+  },
+  {
+   "id": 406,
+   "name": 1900802,
+   "apCost": 0,
+   "startPoint": 101,
+   "battleScene": 20007,
+   "typeID": 1,
+   "EventList": [
+    1
+   ],
+   "BlessingPoolid": 0,
+   "world": 1,
+   "bgm": 130,
+   "objectAsset": 1101,
+   "roadAssetList": [
+    1101,
+    1102
+   ],
+   "startAsset": 3101,
+   "continueAsset": 4101,
+   "BackAsset": 101
+  },
+  {
+   "id": 407,
+   "name": 1900803,
+   "apCost": 0,
+   "startPoint": 101,
+   "battleScene": 20007,
+   "typeID": 2,
+   "EventList": [
+    1,
+    3
+   ],
+   "BlessingPoolid": 0,
+   "world": 1,
+   "bgm": 130,
+   "objectAsset": 1101,
+   "roadAssetList": [
+    1101,
+    1102
+   ],
+   "startAsset": 3101,
+   "continueAsset": 4101,
+   "BackAsset": 101
+  },
+  {
+   "id": 408,
+   "name": 1900804,
+   "apCost": 0,
+   "startPoint": 101,
+   "battleScene": 20007,
+   "typeID": 3,
+   "EventList": [
+    3,
+    1,
+    6
+   ],
+   "BlessingPoolid": 0,
+   "world": 1,
+   "bgm": 130,
+   "objectAsset": 1101,
+   "roadAssetList": [
+    1101,
+    1102
+   ],
+   "startAsset": 3101,
+   "continueAsset": 4101,
+   "BackAsset": 101
+  },
+  {
+   "id": 409,
+   "name": 1900805,
+   "apCost": 45,
+   "startPoint": 101,
+   "battleScene": 20007,
+   "typeID": 4,
+   "EventList": [
+    6286
+   ],
+   "BlessingPoolid": 2,
+   "world": 1,
+   "bgm": 130,
+   "objectAsset": 2101,
+   "roadAssetList": [
+    1101,
+    1102
+   ],
+   "startAsset": 3101,
+   "continueAsset": 4101,
+   "BackAsset": 101
+  },
+  {
+   "id": 501,
+   "name": 1900806,
+   "apCost": 45,
+   "startPoint": 201,
+   "battleScene": 20010,
+   "typeID": 1,
+   "EventList": [
+    1
+   ],
+   "BlessingPoolid": 0,
+   "world": 2,
+   "bgm": 135,
+   "objectAsset": 1201,
+   "roadAssetList": [
+    1201,
+    1202
+   ],
+   "startAsset": 3201,
+   "continueAsset": 4201,
+   "BackAsset": 201
+  },
+  {
+   "id": 502,
+   "name": 1900807,
+   "apCost": 0,
+   "startPoint": 201,
+   "battleScene": 20010,
+   "typeID": 2,
+   "EventList": [
+    6,
+    1
+   ],
+   "BlessingPoolid": 0,
+   "world": 2,
+   "bgm": 135,
+   "objectAsset": 1201,
+   "roadAssetList": [
+    1201,
+    1202
+   ],
+   "startAsset": 3201,
+   "continueAsset": 4201,
+   "BackAsset": 201
+  },
+  {
+   "id": 503,
+   "name": 1900808,
+   "apCost": 0,
+   "startPoint": 201,
+   "battleScene": 20010,
+   "typeID": 1,
+   "EventList": [
+    1
+   ],
+   "BlessingPoolid": 0,
+   "world": 2,
+   "bgm": 135,
+   "objectAsset": 1201,
+   "roadAssetList": [
+    1201,
+    1202
+   ],
+   "startAsset": 3201,
+   "continueAsset": 4201,
+   "BackAsset": 201
+  },
+  {
+   "id": 504,
+   "name": 1900809,
+   "apCost": 0,
+   "startPoint": 201,
+   "battleScene": 20010,
+   "typeID": 2,
+   "EventList": [
+    3,
+    1
+   ],
+   "BlessingPoolid": 0,
+   "world": 2,
+   "bgm": 135,
+   "objectAsset": 1201,
+   "roadAssetList": [
+    1201,
+    1202
+   ],
+   "startAsset": 3201,
+   "continueAsset": 4201,
+   "BackAsset": 201
+  },
+  {
+   "id": 505,
+   "name": 1900810,
+   "apCost": 0,
+   "startPoint": 201,
+   "battleScene": 20010,
+   "typeID": 1,
+   "EventList": [
+    1
+   ],
+   "BlessingPoolid": 0,
+   "world": 2,
+   "bgm": 135,
+   "objectAsset": 1201,
+   "roadAssetList": [
+    1201,
+    1202
+   ],
+   "startAsset": 3201,
+   "continueAsset": 4201,
+   "BackAsset": 201
+  },
+  {
+   "id": 506,
+   "name": 1900811,
+   "apCost": 0,
+   "startPoint": 201,
+   "battleScene": 20010,
+   "typeID": 2,
+   "EventList": [
+    2,
+    5
+   ],
+   "BlessingPoolid": 3,
+   "world": 2,
+   "bgm": 135,
+   "objectAsset": 1201,
+   "roadAssetList": [
+    1201,
+    1202
+   ],
+   "startAsset": 3201,
+   "continueAsset": 4201,
+   "BackAsset": 201
+  },
+  {
+   "id": 507,
+   "name": 1900812,
+   "apCost": 0,
+   "startPoint": 201,
+   "battleScene": 20010,
+   "typeID": 1,
+   "EventList": [
+    3
+   ],
+   "BlessingPoolid": 0,
+   "world": 2,
+   "bgm": 135,
+   "objectAsset": 1201,
+   "roadAssetList": [
+    1201,
+    1202
+   ],
+   "startAsset": 3201,
+   "continueAsset": 4201,
+   "BackAsset": 201
+  },
+  {
+   "id": 508,
+   "name": 1900813,
+   "apCost": 0,
+   "startPoint": 201,
+   "battleScene": 20010,
+   "typeID": 3,
+   "EventList": [
+    8,
+    3,
+    1
+   ],
+   "BlessingPoolid": 0,
+   "world": 2,
+   "bgm": 135,
+   "objectAsset": 1201,
+   "roadAssetList": [
+    1201,
+    1202
+   ],
+   "startAsset": 3201,
+   "continueAsset": 4201,
+   "BackAsset": 201
+  },
+  {
+   "id": 509,
+   "name": 1900814,
+   "apCost": 45,
+   "startPoint": 201,
+   "battleScene": 20010,
+   "typeID": 4,
+   "EventList": [
+    6120
+   ],
+   "BlessingPoolid": 4,
+   "world": 2,
+   "bgm": 135,
+   "objectAsset": 2201,
+   "roadAssetList": [
+    1201,
+    1202
+   ],
+   "startAsset": 3201,
+   "continueAsset": 4201,
+   "BackAsset": 201
+  },
+  {
+   "id": 601,
+   "name": 1900815,
+   "apCost": 45,
+   "startPoint": 301,
+   "battleScene": 20010,
+   "typeID": 2,
+   "EventList": [
+    8,
+    1
+   ],
+   "BlessingPoolid": 0,
+   "world": 2,
+   "bgm": 135,
+   "objectAsset": 1201,
+   "roadAssetList": [
+    1201,
+    1202
+   ],
+   "startAsset": 3201,
+   "continueAsset": 4201,
+   "BackAsset": 201
+  },
+  {
+   "id": 602,
+   "name": 1900816,
+   "apCost": 0,
+   "startPoint": 301,
+   "battleScene": 20010,
+   "typeID": 1,
+   "EventList": [
+    2
+   ],
+   "BlessingPoolid": 3,
+   "world": 2,
+   "bgm": 135,
+   "objectAsset": 1201,
+   "roadAssetList": [
+    1201,
+    1202
+   ],
+   "startAsset": 3201,
+   "continueAsset": 4201,
+   "BackAsset": 201
+  },
+  {
+   "id": 603,
+   "name": 1900817,
+   "apCost": 0,
+   "startPoint": 301,
+   "battleScene": 20010,
+   "typeID": 2,
+   "EventList": [
+    1,
+    3
+   ],
+   "BlessingPoolid": 0,
+   "world": 2,
+   "bgm": 135,
+   "objectAsset": 1201,
+   "roadAssetList": [
+    1201,
+    1202
+   ],
+   "startAsset": 3201,
+   "continueAsset": 4201,
+   "BackAsset": 201
+  },
+  {
+   "id": 604,
+   "name": 1900818,
+   "apCost": 0,
+   "startPoint": 301,
+   "battleScene": 20010,
+   "typeID": 1,
+   "EventList": [
+    1
+   ],
+   "BlessingPoolid": 0,
+   "world": 2,
+   "bgm": 135,
+   "objectAsset": 1201,
+   "roadAssetList": [
+    1201,
+    1202
+   ],
+   "startAsset": 3201,
+   "continueAsset": 4201,
+   "BackAsset": 201
+  },
+  {
+   "id": 605,
+   "name": 1900819,
+   "apCost": 0,
+   "startPoint": 301,
+   "battleScene": 20010,
+   "typeID": 1,
+   "EventList": [
+    1
+   ],
+   "BlessingPoolid": 0,
+   "world": 2,
+   "bgm": 135,
+   "objectAsset": 1201,
+   "roadAssetList": [
+    1201,
+    1202
+   ],
+   "startAsset": 3201,
+   "continueAsset": 4201,
+   "BackAsset": 201
+  },
+  {
+   "id": 606,
+   "name": 1900820,
+   "apCost": 0,
+   "startPoint": 301,
+   "battleScene": 20010,
+   "typeID": 2,
+   "EventList": [
+    6,
+    3
+   ],
+   "BlessingPoolid": 0,
+   "world": 2,
+   "bgm": 135,
+   "objectAsset": 1201,
+   "roadAssetList": [
+    1201,
+    1202
+   ],
+   "startAsset": 3201,
+   "continueAsset": 4201,
+   "BackAsset": 201
+  },
+  {
+   "id": 607,
+   "name": 1900821,
+   "apCost": 0,
+   "startPoint": 301,
+   "battleScene": 20010,
+   "typeID": 1,
+   "EventList": [
+    1
+   ],
+   "BlessingPoolid": 0,
+   "world": 2,
+   "bgm": 135,
+   "objectAsset": 1201,
+   "roadAssetList": [
+    1201,
+    1202
+   ],
+   "startAsset": 3201,
+   "continueAsset": 4201,
+   "BackAsset": 201
+  },
+  {
+   "id": 608,
+   "name": 1900822,
+   "apCost": 0,
+   "startPoint": 301,
+   "battleScene": 20010,
+   "typeID": 3,
+   "EventList": [
+    8,
+    6,
+    3
+   ],
+   "BlessingPoolid": 0,
+   "world": 2,
+   "bgm": 135,
+   "objectAsset": 1201,
+   "roadAssetList": [
+    1201,
+    1202
+   ],
+   "startAsset": 3201,
+   "continueAsset": 4201,
+   "BackAsset": 201
+  },
+  {
+   "id": 609,
+   "name": 1900823,
+   "apCost": 45,
+   "startPoint": 301,
+   "battleScene": 20010,
+   "typeID": 4,
+   "EventList": [
+    6120
+   ],
+   "BlessingPoolid": 4,
+   "world": 2,
+   "bgm": 135,
+   "objectAsset": 2201,
+   "roadAssetList": [
+    1201,
+    1202
+   ],
+   "startAsset": 3201,
+   "continueAsset": 4201,
+   "BackAsset": 201
+  },
+  {
+   "id": 701,
+   "name": 1900824,
+   "apCost": 45,
+   "startPoint": 401,
+   "battleScene": 20010,
+   "typeID": 1,
+   "EventList": [
+    1
+   ],
+   "BlessingPoolid": 0,
+   "world": 2,
+   "bgm": 135,
+   "objectAsset": 1201,
+   "roadAssetList": [
+    1201,
+    1202
+   ],
+   "startAsset": 3201,
+   "continueAsset": 4201,
+   "BackAsset": 201
+  },
+  {
+   "id": 702,
+   "name": 1900825,
+   "apCost": 0,
+   "startPoint": 401,
+   "battleScene": 20010,
+   "typeID": 1,
+   "EventList": [
+    1
+   ],
+   "BlessingPoolid": 0,
+   "world": 2,
+   "bgm": 135,
+   "objectAsset": 1201,
+   "roadAssetList": [
+    1201,
+    1202
+   ],
+   "startAsset": 3201,
+   "continueAsset": 4201,
+   "BackAsset": 201
+  },
+  {
+   "id": 703,
+   "name": 1900826,
+   "apCost": 0,
+   "startPoint": 401,
+   "battleScene": 20010,
+   "typeID": 3,
+   "EventList": [
+    3,
+    1,
+    6
+   ],
+   "BlessingPoolid": 0,
+   "world": 2,
+   "bgm": 135,
+   "objectAsset": 1201,
+   "roadAssetList": [
+    1201,
+    1202
+   ],
+   "startAsset": 3201,
+   "continueAsset": 4201,
+   "BackAsset": 201
+  },
+  {
+   "id": 704,
+   "name": 1900827,
+   "apCost": 0,
+   "startPoint": 401,
+   "battleScene": 20010,
+   "typeID": 1,
+   "EventList": [
+    1
+   ],
+   "BlessingPoolid": 0,
+   "world": 2,
+   "bgm": 135,
+   "objectAsset": 1201,
+   "roadAssetList": [
+    1201,
+    1202
+   ],
+   "startAsset": 3201,
+   "continueAsset": 4201,
+   "BackAsset": 201
+  },
+  {
+   "id": 705,
+   "name": 1900828,
+   "apCost": 0,
+   "startPoint": 401,
+   "battleScene": 20010,
+   "typeID": 2,
+   "EventList": [
+    5,
+    2
+   ],
+   "BlessingPoolid": 3,
+   "world": 2,
+   "bgm": 135,
+   "objectAsset": 1201,
+   "roadAssetList": [
+    1201,
+    1202
+   ],
+   "startAsset": 3201,
+   "continueAsset": 4201,
+   "BackAsset": 201
+  },
+  {
+   "id": 706,
+   "name": 1900829,
+   "apCost": 0,
+   "startPoint": 401,
+   "battleScene": 20010,
+   "typeID": 1,
+   "EventList": [
+    1
+   ],
+   "BlessingPoolid": 0,
+   "world": 2,
+   "bgm": 135,
+   "objectAsset": 1201,
+   "roadAssetList": [
+    1201,
+    1202
+   ],
+   "startAsset": 3201,
+   "continueAsset": 4201,
+   "BackAsset": 201
+  },
+  {
+   "id": 707,
+   "name": 1900830,
+   "apCost": 0,
+   "startPoint": 401,
+   "battleScene": 20010,
+   "typeID": 1,
+   "EventList": [
+    3
+   ],
+   "BlessingPoolid": 0,
+   "world": 2,
+   "bgm": 135,
+   "objectAsset": 1201,
+   "roadAssetList": [
+    1201,
+    1202
+   ],
+   "startAsset": 3201,
+   "continueAsset": 4201,
+   "BackAsset": 201
+  },
+  {
+   "id": 708,
+   "name": 1900831,
+   "apCost": 0,
+   "startPoint": 401,
+   "battleScene": 20010,
+   "typeID": 2,
+   "EventList": [
+    3,
+    1
+   ],
+   "BlessingPoolid": 0,
+   "world": 2,
+   "bgm": 135,
+   "objectAsset": 1201,
+   "roadAssetList": [
+    1201,
+    1202
+   ],
+   "startAsset": 3201,
+   "continueAsset": 4201,
+   "BackAsset": 201
+  },
+  {
+   "id": 709,
+   "name": 1900832,
+   "apCost": 45,
+   "startPoint": 401,
+   "battleScene": 20010,
+   "typeID": 4,
+   "EventList": [
+    6143
+   ],
+   "BlessingPoolid": 4,
+   "world": 2,
+   "bgm": 135,
+   "objectAsset": 2201,
+   "roadAssetList": [
+    1201,
+    1202
+   ],
+   "startAsset": 3201,
+   "continueAsset": 4201,
+   "BackAsset": 201
+  },
+  {
+   "id": 801,
+   "name": 1900833,
+   "apCost": 45,
+   "startPoint": 501,
+   "battleScene": 20010,
+   "typeID": 2,
+   "EventList": [
+    6,
+    1
+   ],
+   "BlessingPoolid": 0,
+   "world": 2,
+   "bgm": 135,
+   "objectAsset": 1201,
+   "roadAssetList": [
+    1201,
+    1202
+   ],
+   "startAsset": 3201,
+   "continueAsset": 4201,
+   "BackAsset": 201
+  },
+  {
+   "id": 802,
+   "name": 1900834,
+   "apCost": 0,
+   "startPoint": 501,
+   "battleScene": 20010,
+   "typeID": 1,
+   "EventList": [
+    1
+   ],
+   "BlessingPoolid": 0,
+   "world": 2,
+   "bgm": 135,
+   "objectAsset": 1201,
+   "roadAssetList": [
+    1201,
+    1202
+   ],
+   "startAsset": 3201,
+   "continueAsset": 4201,
+   "BackAsset": 201
+  },
+  {
+   "id": 803,
+   "name": 1900835,
+   "apCost": 0,
+   "startPoint": 501,
+   "battleScene": 20010,
+   "typeID": 1,
+   "EventList": [
+    1
+   ],
+   "BlessingPoolid": 0,
+   "world": 2,
+   "bgm": 135,
+   "objectAsset": 1201,
+   "roadAssetList": [
+    1201,
+    1202
+   ],
+   "startAsset": 3201,
+   "continueAsset": 4201,
+   "BackAsset": 201
+  },
+  {
+   "id": 804,
+   "name": 1900836,
+   "apCost": 0,
+   "startPoint": 501,
+   "battleScene": 20010,
+   "typeID": 2,
+   "EventList": [
+    5,
+    3
+   ],
+   "BlessingPoolid": 0,
+   "world": 2,
+   "bgm": 135,
+   "objectAsset": 1201,
+   "roadAssetList": [
+    1201,
+    1202
+   ],
+   "startAsset": 3201,
+   "continueAsset": 4201,
+   "BackAsset": 201
+  },
+  {
+   "id": 805,
+   "name": 1900837,
+   "apCost": 0,
+   "startPoint": 501,
+   "battleScene": 20010,
+   "typeID": 1,
+   "EventList": [
+    1
+   ],
+   "BlessingPoolid": 0,
+   "world": 2,
+   "bgm": 135,
+   "objectAsset": 1201,
+   "roadAssetList": [
+    1201,
+    1202
+   ],
+   "startAsset": 3201,
+   "continueAsset": 4201,
+   "BackAsset": 201
+  },
+  {
+   "id": 806,
+   "name": 1900838,
+   "apCost": 0,
+   "startPoint": 501,
+   "battleScene": 20010,
+   "typeID": 1,
+   "EventList": [
+    6
+   ],
+   "BlessingPoolid": 0,
+   "world": 2,
+   "bgm": 135,
+   "objectAsset": 1201,
+   "roadAssetList": [
+    1201,
+    1202
+   ],
+   "startAsset": 3201,
+   "continueAsset": 4201,
+   "BackAsset": 201
+  },
+  {
+   "id": 807,
+   "name": 1900839,
+   "apCost": 0,
+   "startPoint": 501,
+   "battleScene": 20010,
+   "typeID": 1,
+   "EventList": [
+    2
+   ],
+   "BlessingPoolid": 3,
+   "world": 2,
+   "bgm": 135,
+   "objectAsset": 1201,
+   "roadAssetList": [
+    1201,
+    1202
+   ],
+   "startAsset": 3201,
+   "continueAsset": 4201,
+   "BackAsset": 201
+  },
+  {
+   "id": 808,
+   "name": 1900840,
+   "apCost": 0,
+   "startPoint": 501,
+   "battleScene": 20010,
+   "typeID": 3,
+   "EventList": [
+    8,
+    3,
+    1
+   ],
+   "BlessingPoolid": 0,
+   "world": 2,
+   "bgm": 135,
+   "objectAsset": 1201,
+   "roadAssetList": [
+    1201,
+    1202
+   ],
+   "startAsset": 3201,
+   "continueAsset": 4201,
+   "BackAsset": 201
+  },
+  {
+   "id": 809,
+   "name": 1900841,
+   "apCost": 60,
+   "startPoint": 501,
+   "battleScene": 20010,
+   "typeID": 4,
+   "EventList": [
+    6143
+   ],
+   "BlessingPoolid": 4,
+   "world": 2,
+   "bgm": 135,
+   "objectAsset": 2201,
+   "roadAssetList": [
+    1201,
+    1202
+   ],
+   "startAsset": 3201,
+   "continueAsset": 4201,
+   "BackAsset": 201
+  },
+  {
+   "id": 901,
+   "name": 1900842,
+   "apCost": 60,
+   "startPoint": 601,
+   "battleScene": 20015,
+   "typeID": 1,
+   "EventList": [
+    1
+   ],
+   "BlessingPoolid": 0,
+   "world": 3,
+   "bgm": 234,
+   "objectAsset": 1301,
+   "roadAssetList": [
+    1301,
+    1302
+   ],
+   "startAsset": 3301,
+   "continueAsset": 4301,
+   "BackAsset": 301
+  },
+  {
+   "id": 902,
+   "name": 1900843,
+   "apCost": 0,
+   "startPoint": 601,
+   "battleScene": 20015,
+   "typeID": 1,
+   "EventList": [
+    1
+   ],
+   "BlessingPoolid": 0,
+   "world": 3,
+   "bgm": 234,
+   "objectAsset": 1301,
+   "roadAssetList": [
+    1301,
+    1302
+   ],
+   "startAsset": 3301,
+   "continueAsset": 4301,
+   "BackAsset": 301
+  },
+  {
+   "id": 903,
+   "name": 1900844,
+   "apCost": 0,
+   "startPoint": 601,
+   "battleScene": 20015,
+   "typeID": 3,
+   "EventList": [
+    3,
+    6,
+    1
+   ],
+   "BlessingPoolid": 0,
+   "world": 3,
+   "bgm": 234,
+   "objectAsset": 1301,
+   "roadAssetList": [
+    1301,
+    1302
+   ],
+   "startAsset": 3301,
+   "continueAsset": 4301,
+   "BackAsset": 301
+  },
+  {
+   "id": 904,
+   "name": 1900845,
+   "apCost": 0,
+   "startPoint": 601,
+   "battleScene": 20015,
+   "typeID": 1,
+   "EventList": [
+    1
+   ],
+   "BlessingPoolid": 0,
+   "world": 3,
+   "bgm": 234,
+   "objectAsset": 1301,
+   "roadAssetList": [
+    1301,
+    1302
+   ],
+   "startAsset": 3301,
+   "continueAsset": 4301,
+   "BackAsset": 301
+  },
+  {
+   "id": 905,
+   "name": 1900846,
+   "apCost": 0,
+   "startPoint": 601,
+   "battleScene": 20015,
+   "typeID": 2,
+   "EventList": [
+    1,
+    3
+   ],
+   "BlessingPoolid": 0,
+   "world": 3,
+   "bgm": 234,
+   "objectAsset": 1301,
+   "roadAssetList": [
+    1301,
+    1302
+   ],
+   "startAsset": 3301,
+   "continueAsset": 4301,
+   "BackAsset": 301
+  },
+  {
+   "id": 906,
+   "name": 1900847,
+   "apCost": 0,
+   "startPoint": 601,
+   "battleScene": 20015,
+   "typeID": 1,
+   "EventList": [
+    2
+   ],
+   "BlessingPoolid": 5,
+   "world": 3,
+   "bgm": 234,
+   "objectAsset": 1301,
+   "roadAssetList": [
+    1301,
+    1302
+   ],
+   "startAsset": 3301,
+   "continueAsset": 4301,
+   "BackAsset": 301
+  },
+  {
+   "id": 907,
+   "name": 1900848,
+   "apCost": 0,
+   "startPoint": 601,
+   "battleScene": 20015,
+   "typeID": 1,
+   "EventList": [
+    1
+   ],
+   "BlessingPoolid": 0,
+   "world": 3,
+   "bgm": 234,
+   "objectAsset": 1301,
+   "roadAssetList": [
+    1301,
+    1302
+   ],
+   "startAsset": 3301,
+   "continueAsset": 4301,
+   "BackAsset": 301
+  },
+  {
+   "id": 908,
+   "name": 1900849,
+   "apCost": 0,
+   "startPoint": 601,
+   "battleScene": 20015,
+   "typeID": 2,
+   "EventList": [
+    8,
+    3
+   ],
+   "BlessingPoolid": 0,
+   "world": 3,
+   "bgm": 234,
+   "objectAsset": 1301,
+   "roadAssetList": [
+    1301,
+    1302
+   ],
+   "startAsset": 3301,
+   "continueAsset": 4301,
+   "BackAsset": 301
+  },
+  {
+   "id": 909,
+   "name": 1900850,
+   "apCost": 60,
+   "startPoint": 601,
+   "battleScene": 20015,
+   "typeID": 4,
+   "EventList": [
+    6238
+   ],
+   "BlessingPoolid": 6,
+   "world": 3,
+   "bgm": 234,
+   "objectAsset": 2301,
+   "roadAssetList": [
+    1301,
+    1302
+   ],
+   "startAsset": 3301,
+   "continueAsset": 4301,
+   "BackAsset": 301
+  },
+  {
+   "id": 1001,
+   "name": 1900851,
+   "apCost": 60,
+   "startPoint": 701,
+   "battleScene": 20015,
+   "typeID": 2,
+   "EventList": [
+    3,
+    1
+   ],
+   "BlessingPoolid": 0,
+   "world": 3,
+   "bgm": 234,
+   "objectAsset": 1301,
+   "roadAssetList": [
+    1301,
+    1302
+   ],
+   "startAsset": 3301,
+   "continueAsset": 4301,
+   "BackAsset": 301
+  },
+  {
+   "id": 1002,
+   "name": 1900852,
+   "apCost": 0,
+   "startPoint": 701,
+   "battleScene": 20015,
+   "typeID": 1,
+   "EventList": [
+    1
+   ],
+   "BlessingPoolid": 0,
+   "world": 3,
+   "bgm": 234,
+   "objectAsset": 1301,
+   "roadAssetList": [
+    1301,
+    1302
+   ],
+   "startAsset": 3301,
+   "continueAsset": 4301,
+   "BackAsset": 301
+  },
+  {
+   "id": 1003,
+   "name": 1900853,
+   "apCost": 0,
+   "startPoint": 701,
+   "battleScene": 20015,
+   "typeID": 2,
+   "EventList": [
+    2,
+    5
+   ],
+   "BlessingPoolid": 0,
+   "world": 3,
+   "bgm": 234,
+   "objectAsset": 1301,
+   "roadAssetList": [
+    1301,
+    1302
+   ],
+   "startAsset": 3301,
+   "continueAsset": 4301,
+   "BackAsset": 301
+  },
+  {
+   "id": 1004,
+   "name": 1900854,
+   "apCost": 0,
+   "startPoint": 701,
+   "battleScene": 20015,
+   "typeID": 1,
+   "EventList": [
+    1
+   ],
+   "BlessingPoolid": 0,
+   "world": 3,
+   "bgm": 234,
+   "objectAsset": 1301,
+   "roadAssetList": [
+    1301,
+    1302
+   ],
+   "startAsset": 3301,
+   "continueAsset": 4301,
+   "BackAsset": 301
+  },
+  {
+   "id": 1005,
+   "name": 1900855,
+   "apCost": 0,
+   "startPoint": 701,
+   "battleScene": 20015,
+   "typeID": 1,
+   "EventList": [
+    1
+   ],
+   "BlessingPoolid": 0,
+   "world": 3,
+   "bgm": 234,
+   "objectAsset": 1301,
+   "roadAssetList": [
+    1301,
+    1302
+   ],
+   "startAsset": 3301,
+   "continueAsset": 4301,
+   "BackAsset": 301
+  },
+  {
+   "id": 1006,
+   "name": 1900856,
+   "apCost": 0,
+   "startPoint": 701,
+   "battleScene": 20015,
+   "typeID": 3,
+   "EventList": [
+    3,
+    1,
+    6
+   ],
+   "BlessingPoolid": 5,
+   "world": 3,
+   "bgm": 234,
+   "objectAsset": 1301,
+   "roadAssetList": [
+    1301,
+    1302
+   ],
+   "startAsset": 3301,
+   "continueAsset": 4301,
+   "BackAsset": 301
+  },
+  {
+   "id": 1007,
+   "name": 1900857,
+   "apCost": 0,
+   "startPoint": 701,
+   "battleScene": 20015,
+   "typeID": 1,
+   "EventList": [
+    1
+   ],
+   "BlessingPoolid": 0,
+   "world": 3,
+   "bgm": 234,
+   "objectAsset": 1301,
+   "roadAssetList": [
+    1301,
+    1302
+   ],
+   "startAsset": 3301,
+   "continueAsset": 4301,
+   "BackAsset": 301
+  },
+  {
+   "id": 1008,
+   "name": 1900858,
+   "apCost": 0,
+   "startPoint": 701,
+   "battleScene": 20015,
+   "typeID": 3,
+   "EventList": [
+    8,
+    1,
+    3
+   ],
+   "BlessingPoolid": 0,
+   "world": 3,
+   "bgm": 234,
+   "objectAsset": 1301,
+   "roadAssetList": [
+    1301,
+    1302
+   ],
+   "startAsset": 3301,
+   "continueAsset": 4301,
+   "BackAsset": 301
+  },
+  {
+   "id": 1009,
+   "name": 1900859,
+   "apCost": 60,
+   "startPoint": 701,
+   "battleScene": 20015,
+   "typeID": 4,
+   "EventList": [
+    6238
+   ],
+   "BlessingPoolid": 6,
+   "world": 3,
+   "bgm": 234,
+   "objectAsset": 2301,
+   "roadAssetList": [
+    1301,
+    1302
+   ],
+   "startAsset": 3301,
+   "continueAsset": 4301,
+   "BackAsset": 301
+  },
+  {
+   "id": 1101,
+   "name": 1900860,
+   "apCost": 60,
+   "startPoint": 801,
+   "battleScene": 20015,
+   "typeID": 1,
+   "EventList": [
+    1
+   ],
+   "BlessingPoolid": 0,
+   "world": 3,
+   "bgm": 234,
+   "objectAsset": 1301,
+   "roadAssetList": [
+    1301,
+    1302
+   ],
+   "startAsset": 3301,
+   "continueAsset": 4301,
+   "BackAsset": 301
+  },
+  {
+   "id": 1102,
+   "name": 1900861,
+   "apCost": 0,
+   "startPoint": 801,
+   "battleScene": 20015,
+   "typeID": 2,
+   "EventList": [
+    1,
+    3
+   ],
+   "BlessingPoolid": 0,
+   "world": 3,
+   "bgm": 234,
+   "objectAsset": 1301,
+   "roadAssetList": [
+    1301,
+    1302
+   ],
+   "startAsset": 3301,
+   "continueAsset": 4301,
+   "BackAsset": 301
+  },
+  {
+   "id": 1103,
+   "name": 1900862,
+   "apCost": 0,
+   "startPoint": 801,
+   "battleScene": 20015,
+   "typeID": 1,
+   "EventList": [
+    3
+   ],
+   "BlessingPoolid": 0,
+   "world": 3,
+   "bgm": 234,
+   "objectAsset": 1301,
+   "roadAssetList": [
+    1301,
+    1302
+   ],
+   "startAsset": 3301,
+   "continueAsset": 4301,
+   "BackAsset": 301
+  },
+  {
+   "id": 1104,
+   "name": 1900863,
+   "apCost": 0,
+   "startPoint": 801,
+   "battleScene": 20015,
+   "typeID": 1,
+   "EventList": [
+    2
+   ],
+   "BlessingPoolid": 5,
+   "world": 3,
+   "bgm": 234,
+   "objectAsset": 1301,
+   "roadAssetList": [
+    1301,
+    1302
+   ],
+   "startAsset": 3301,
+   "continueAsset": 4301,
+   "BackAsset": 301
+  },
+  {
+   "id": 1105,
+   "name": 1900864,
+   "apCost": 0,
+   "startPoint": 801,
+   "battleScene": 20015,
+   "typeID": 2,
+   "EventList": [
+    3,
+    1
+   ],
+   "BlessingPoolid": 0,
+   "world": 3,
+   "bgm": 234,
+   "objectAsset": 1301,
+   "roadAssetList": [
+    1301,
+    1302
+   ],
+   "startAsset": 3301,
+   "continueAsset": 4301,
+   "BackAsset": 301
+  },
+  {
+   "id": 1106,
+   "name": 1900865,
+   "apCost": 0,
+   "startPoint": 801,
+   "battleScene": 20015,
+   "typeID": 1,
+   "EventList": [
+    1
+   ],
+   "BlessingPoolid": 0,
+   "world": 3,
+   "bgm": 234,
+   "objectAsset": 1301,
+   "roadAssetList": [
+    1301,
+    1302
+   ],
+   "startAsset": 3301,
+   "continueAsset": 4301,
+   "BackAsset": 301
+  },
+  {
+   "id": 1107,
+   "name": 1900866,
+   "apCost": 0,
+   "startPoint": 801,
+   "battleScene": 20015,
+   "typeID": 1,
+   "EventList": [
+    3
+   ],
+   "BlessingPoolid": 0,
+   "world": 3,
+   "bgm": 234,
+   "objectAsset": 1301,
+   "roadAssetList": [
+    1301,
+    1302
+   ],
+   "startAsset": 3301,
+   "continueAsset": 4301,
+   "BackAsset": 301
+  },
+  {
+   "id": 1108,
+   "name": 1900867,
+   "apCost": 0,
+   "startPoint": 801,
+   "battleScene": 20015,
+   "typeID": 2,
+   "EventList": [
+    1,
+    3
+   ],
+   "BlessingPoolid": 0,
+   "world": 3,
+   "bgm": 234,
+   "objectAsset": 1301,
+   "roadAssetList": [
+    1301,
+    1302
+   ],
+   "startAsset": 3301,
+   "continueAsset": 4301,
+   "BackAsset": 301
+  },
+  {
+   "id": 1109,
+   "name": 1900868,
+   "apCost": 60,
+   "startPoint": 801,
+   "battleScene": 20015,
+   "typeID": 4,
+   "EventList": [
+    6146
+   ],
+   "BlessingPoolid": 6,
+   "world": 3,
+   "bgm": 234,
+   "objectAsset": 2301,
+   "roadAssetList": [
+    1301,
+    1302
+   ],
+   "startAsset": 3301,
+   "continueAsset": 4301,
+   "BackAsset": 301
+  },
+  {
+   "id": 1201,
+   "name": 1900869,
+   "apCost": 60,
+   "startPoint": 901,
+   "battleScene": 20015,
+   "typeID": 2,
+   "EventList": [
+    3,
+    1
+   ],
+   "BlessingPoolid": 0,
+   "world": 3,
+   "bgm": 234,
+   "objectAsset": 1301,
+   "roadAssetList": [
+    1301,
+    1302
+   ],
+   "startAsset": 3301,
+   "continueAsset": 4301,
+   "BackAsset": 301
+  },
+  {
+   "id": 1202,
+   "name": 1900870,
+   "apCost": 0,
+   "startPoint": 901,
+   "battleScene": 20015,
+   "typeID": 1,
+   "EventList": [
+    1
+   ],
+   "BlessingPoolid": 0,
+   "world": 3,
+   "bgm": 234,
+   "objectAsset": 1301,
+   "roadAssetList": [
+    1301,
+    1302
+   ],
+   "startAsset": 3301,
+   "continueAsset": 4301,
+   "BackAsset": 301
+  },
+  {
+   "id": 1203,
+   "name": 1900871,
+   "apCost": 0,
+   "startPoint": 901,
+   "battleScene": 20015,
+   "typeID": 1,
+   "EventList": [
+    2
+   ],
+   "BlessingPoolid": 5,
+   "world": 3,
+   "bgm": 234,
+   "objectAsset": 1301,
+   "roadAssetList": [
+    1301,
+    1302
+   ],
+   "startAsset": 3301,
+   "continueAsset": 4301,
+   "BackAsset": 301
+  },
+  {
+   "id": 1204,
+   "name": 1900872,
+   "apCost": 0,
+   "startPoint": 901,
+   "battleScene": 20015,
+   "typeID": 2,
+   "EventList": [
+    1,
+    6
+   ],
+   "BlessingPoolid": 0,
+   "world": 3,
+   "bgm": 234,
+   "objectAsset": 1301,
+   "roadAssetList": [
+    1301,
+    1302
+   ],
+   "startAsset": 3301,
+   "continueAsset": 4301,
+   "BackAsset": 301
+  },
+  {
+   "id": 1205,
+   "name": 1900873,
+   "apCost": 0,
+   "startPoint": 901,
+   "battleScene": 20015,
+   "typeID": 1,
+   "EventList": [
+    1
+   ],
+   "BlessingPoolid": 0,
+   "world": 3,
+   "bgm": 234,
+   "objectAsset": 1301,
+   "roadAssetList": [
+    1301,
+    1302
+   ],
+   "startAsset": 3301,
+   "continueAsset": 4301,
+   "BackAsset": 301
+  },
+  {
+   "id": 1206,
+   "name": 1900874,
+   "apCost": 0,
+   "startPoint": 901,
+   "battleScene": 20015,
+   "typeID": 1,
+   "EventList": [
+    1
+   ],
+   "BlessingPoolid": 0,
+   "world": 3,
+   "bgm": 234,
+   "objectAsset": 1301,
+   "roadAssetList": [
+    1301,
+    1302
+   ],
+   "startAsset": 3301,
+   "continueAsset": 4301,
+   "BackAsset": 301
+  },
+  {
+   "id": 1207,
+   "name": 1900875,
+   "apCost": 0,
+   "startPoint": 901,
+   "battleScene": 20015,
+   "typeID": 2,
+   "EventList": [
+    1,
+    3
+   ],
+   "BlessingPoolid": 0,
+   "world": 3,
+   "bgm": 234,
+   "objectAsset": 1301,
+   "roadAssetList": [
+    1301,
+    1302
+   ],
+   "startAsset": 3301,
+   "continueAsset": 4301,
+   "BackAsset": 301
+  },
+  {
+   "id": 1208,
+   "name": 1900876,
+   "apCost": 0,
+   "startPoint": 901,
+   "battleScene": 20015,
+   "typeID": 3,
+   "EventList": [
+    8,
+    5,
+    1
+   ],
+   "BlessingPoolid": 0,
+   "world": 3,
+   "bgm": 234,
+   "objectAsset": 1301,
+   "roadAssetList": [
+    1301,
+    1302
+   ],
+   "startAsset": 3301,
+   "continueAsset": 4301,
+   "BackAsset": 301
+  },
+  {
+   "id": 1209,
+   "name": 1900877,
+   "apCost": 60,
+   "startPoint": 901,
+   "battleScene": 20015,
+   "typeID": 4,
+   "EventList": [
+    6192
+   ],
+   "BlessingPoolid": 6,
+   "world": 3,
+   "bgm": 234,
+   "objectAsset": 2301,
+   "roadAssetList": [
+    1301,
+    1302
+   ],
+   "startAsset": 3301,
+   "continueAsset": 4301,
+   "BackAsset": 301
+  }
+ ],
+ "cstaireventtype": [
+  {
+   "id": 1,
+   "eventName": "普通怪物",
+   "assetBundle": "sceneobjects/tower.prefabs.assetbundle",
+   "assetName": "tower_battle_01"
+  },
+  {
+   "id": 2,
+   "eventName": "精英怪物",
+   "assetBundle": "sceneobjects/tower.prefabs.assetbundle",
+   "assetName": "tower_battle_02"
+  },
+  {
+   "id": 3,
+   "eventName": "普通宝箱",
+   "assetBundle": "sceneobjects/tower.prefabs.assetbundle",
+   "assetName": "tower_chest_02"
+  },
+  {
+   "id": 5,
+   "eventName": "极品宝箱",
+   "assetBundle": "sceneobjects/tower.prefabs.assetbundle",
+   "assetName": "tower_chest_03"
+  },
+  {
+   "id": 6,
+   "eventName": "故事",
+   "assetBundle": "sceneobjects/tower.prefabs.assetbundle",
+   "assetName": "tower_event_01"
+  },
+  {
+   "id": 7,
+   "eventName": "BOSS",
+   "assetBundle": "sceneobjects/tower.prefabs.assetbundle",
+   "assetName": "tower_battle_03"
+  },
+  {
+   "id": 8,
+   "eventName": "圣坛",
+   "assetBundle": "sceneobjects/tower.prefabs.assetbundle",
+   "assetName": "tower_hp_01"
+  }
+ ],
+ "cstairvarcfg": [
+  {
+   "id": 1,
+   "value": "2"
+  },
+  {
+   "id": 2,
+   "value": "3101"
+  },
+  {
+   "id": 3,
+   "value": "3"
+  },
+  {
+   "id": 4,
+   "value": "0.3"
+  },
+  {
+   "id": 5,
+   "value": "15"
+  },
+  {
+   "id": 6,
+   "value": "10"
+  },
+  {
+   "id": 7,
+   "value": "(-1,-0.5,0)"
+  },
+  {
+   "id": 8,
+   "value": "50"
+  },
+  {
+   "id": 9,
+   "value": "209"
+  },
+  {
+   "id": 10,
+   "value": "301"
+  }
+ ],
+ "cstairweekaward": [
+  {
+   "id": 1,
+   "passedPoints": 9,
+   "awardID": 3227,
+   "showItem": 35026,
+   "ItemNum": 50
+  },
+  {
+   "id": 2,
+   "passedPoints": 18,
+   "awardID": 3227,
+   "showItem": 35026,
+   "ItemNum": 50
+  },
+  {
+   "id": 3,
+   "passedPoints": 27,
+   "awardID": 3227,
+   "showItem": 35026,
+   "ItemNum": 50
+  },
+  {
+   "id": 4,
+   "passedPoints": 36,
+   "awardID": 3227,
+   "showItem": 35026,
+   "ItemNum": 50
+  },
+  {
+   "id": 5,
+   "passedPoints": 45,
+   "awardID": 3228,
+   "showItem": 35026,
+   "ItemNum": 80
+  },
+  {
+   "id": 6,
+   "passedPoints": 54,
+   "awardID": 3228,
+   "showItem": 35026,
+   "ItemNum": 80
+  },
+  {
+   "id": 7,
+   "passedPoints": 63,
+   "awardID": 3228,
+   "showItem": 35026,
+   "ItemNum": 80
+  },
+  {
+   "id": 8,
+   "passedPoints": 72,
+   "awardID": 3228,
+   "showItem": 35026,
+   "ItemNum": 80
+  },
+  {
+   "id": 9,
+   "passedPoints": 81,
+   "awardID": 3229,
+   "showItem": 35026,
+   "ItemNum": 120
+  },
+  {
+   "id": 10,
+   "passedPoints": 90,
+   "awardID": 3229,
+   "showItem": 35026,
+   "ItemNum": 120
+  },
+  {
+   "id": 11,
+   "passedPoints": 99,
+   "awardID": 3229,
+   "showItem": 35026,
+   "ItemNum": 120
+  },
+  {
+   "id": 12,
+   "passedPoints": 108,
+   "awardID": 3229,
+   "showItem": 35026,
+   "ItemNum": 120
+  }
+ ],
+ "cstairblessingdeploy": [
+  {
+   "id": 1,
+   "Blessingname": 1900686,
+   "QualityTyp": 1,
+   "BlessingTyp": 1,
+   "Qualityintensity": 1,
+   "Buffid": 21157,
+   "Qualityname": 302936,
+   "Qualitytextid": 1900717,
+   "Iconpath": 12824,
+   "Basepath": "",
+   "BuffDescribe": "蓝",
+   "MaxBuffCard": 3
+  },
+  {
+   "id": 2,
+   "Blessingname": 1900687,
+   "QualityTyp": 1,
+   "BlessingTyp": 1,
+   "Qualityintensity": 2,
+   "Buffid": 21158,
+   "Qualityname": 302936,
+   "Qualitytextid": 1900718,
+   "Iconpath": 12824,
+   "Basepath": "",
+   "BuffDescribe": "蓝",
+   "MaxBuffCard": 2
+  },
+  {
+   "id": 3,
+   "Blessingname": 1900688,
+   "QualityTyp": 1,
+   "BlessingTyp": 1,
+   "Qualityintensity": 1,
+   "Buffid": 21159,
+   "Qualityname": 302936,
+   "Qualitytextid": 1900719,
+   "Iconpath": 12818,
+   "Basepath": "",
+   "BuffDescribe": "蓝",
+   "MaxBuffCard": 2
+  },
+  {
+   "id": 4,
+   "Blessingname": 1900689,
+   "QualityTyp": 1,
+   "BlessingTyp": 1,
+   "Qualityintensity": 2,
+   "Buffid": 21160,
+   "Qualityname": 302936,
+   "Qualitytextid": 1900720,
+   "Iconpath": 12818,
+   "Basepath": "",
+   "BuffDescribe": "蓝",
+   "MaxBuffCard": 1
+  },
+  {
+   "id": 5,
+   "Blessingname": 1900690,
+   "QualityTyp": 1,
+   "BlessingTyp": 1,
+   "Qualityintensity": 2,
+   "Buffid": 21161,
+   "Qualityname": 302936,
+   "Qualitytextid": 1900721,
+   "Iconpath": 12821,
+   "Basepath": "",
+   "BuffDescribe": "蓝",
+   "MaxBuffCard": 2
+  },
+  {
+   "id": 6,
+   "Blessingname": 1900691,
+   "QualityTyp": 2,
+   "BlessingTyp": 1,
+   "Qualityintensity": 3,
+   "Buffid": 21162,
+   "Qualityname": 302937,
+   "Qualitytextid": 1900722,
+   "Iconpath": 12820,
+   "Basepath": "",
+   "BuffDescribe": "紫",
+   "MaxBuffCard": 2
+  },
+  {
+   "id": 7,
+   "Blessingname": 1900692,
+   "QualityTyp": 2,
+   "BlessingTyp": 2,
+   "Qualityintensity": 3,
+   "Buffid": 21163,
+   "Qualityname": 302937,
+   "Qualitytextid": 1900723,
+   "Iconpath": 12833,
+   "Basepath": "",
+   "BuffDescribe": "紫",
+   "MaxBuffCard": 1
+  },
+  {
+   "id": 8,
+   "Blessingname": 1900693,
+   "QualityTyp": 2,
+   "BlessingTyp": 2,
+   "Qualityintensity": 3,
+   "Buffid": 21164,
+   "Qualityname": 302937,
+   "Qualitytextid": 1900724,
+   "Iconpath": 12952,
+   "Basepath": "",
+   "BuffDescribe": "紫",
+   "MaxBuffCard": 1
+  },
+  {
+   "id": 9,
+   "Blessingname": 1900694,
+   "QualityTyp": 1,
+   "BlessingTyp": 2,
+   "Qualityintensity": 3,
+   "Buffid": 21165,
+   "Qualityname": 302936,
+   "Qualitytextid": 1900725,
+   "Iconpath": 12829,
+   "Basepath": "",
+   "BuffDescribe": "蓝",
+   "MaxBuffCard": 1
+  },
+  {
+   "id": 10,
+   "Blessingname": 1900695,
+   "QualityTyp": 2,
+   "BlessingTyp": 1,
+   "Qualityintensity": 3,
+   "Buffid": 21166,
+   "Qualityname": 302937,
+   "Qualitytextid": 1900727,
+   "Iconpath": 13082,
+   "Basepath": "",
+   "BuffDescribe": "蓝",
+   "MaxBuffCard": 1
+  },
+  {
+   "id": 11,
+   "Blessingname": 1900696,
+   "QualityTyp": 2,
+   "BlessingTyp": 1,
+   "Qualityintensity": 3,
+   "Buffid": 21167,
+   "Qualityname": 302937,
+   "Qualitytextid": 1900726,
+   "Iconpath": 13080,
+   "Basepath": "",
+   "BuffDescribe": "蓝",
+   "MaxBuffCard": 1
+  },
+  {
+   "id": 12,
+   "Blessingname": 1900697,
+   "QualityTyp": 2,
+   "BlessingTyp": 2,
+   "Qualityintensity": 4,
+   "Buffid": 21168,
+   "Qualityname": 302937,
+   "Qualitytextid": 1900728,
+   "Iconpath": 12830,
+   "Basepath": "",
+   "BuffDescribe": "紫",
+   "MaxBuffCard": 1
+  },
+  {
+   "id": 13,
+   "Blessingname": 1900698,
+   "QualityTyp": 2,
+   "BlessingTyp": 2,
+   "Qualityintensity": 4,
+   "Buffid": 21169,
+   "Qualityname": 302937,
+   "Qualitytextid": 1900729,
+   "Iconpath": 12832,
+   "Basepath": "",
+   "BuffDescribe": "紫",
+   "MaxBuffCard": 1
+  },
+  {
+   "id": 14,
+   "Blessingname": 1900699,
+   "QualityTyp": 1,
+   "BlessingTyp": 3,
+   "Qualityintensity": 1,
+   "Buffid": 21170,
+   "Qualityname": 302936,
+   "Qualitytextid": 1900730,
+   "Iconpath": 12835,
+   "Basepath": "",
+   "BuffDescribe": "蓝",
+   "MaxBuffCard": 3
+  },
+  {
+   "id": 15,
+   "Blessingname": 1900700,
+   "QualityTyp": 2,
+   "BlessingTyp": 3,
+   "Qualityintensity": 2,
+   "Buffid": 21171,
+   "Qualityname": 302937,
+   "Qualitytextid": 1900731,
+   "Iconpath": 12836,
+   "Basepath": "",
+   "BuffDescribe": "紫",
+   "MaxBuffCard": 2
+  },
+  {
+   "id": 16,
+   "Blessingname": 1900701,
+   "QualityTyp": 1,
+   "BlessingTyp": 3,
+   "Qualityintensity": 1,
+   "Buffid": 21172,
+   "Qualityname": 302936,
+   "Qualitytextid": 1900732,
+   "Iconpath": 12898,
+   "Basepath": "",
+   "BuffDescribe": "蓝",
+   "MaxBuffCard": 2
+  },
+  {
+   "id": 17,
+   "Blessingname": 1900702,
+   "QualityTyp": 2,
+   "BlessingTyp": 3,
+   "Qualityintensity": 2,
+   "Buffid": 21173,
+   "Qualityname": 302937,
+   "Qualitytextid": 1900733,
+   "Iconpath": 12840,
+   "Basepath": "",
+   "BuffDescribe": "紫",
+   "MaxBuffCard": 1
+  },
+  {
+   "id": 18,
+   "Blessingname": 1900703,
+   "QualityTyp": 1,
+   "BlessingTyp": 3,
+   "Qualityintensity": 1,
+   "Buffid": 21174,
+   "Qualityname": 302936,
+   "Qualitytextid": 1900734,
+   "Iconpath": 12950,
+   "Basepath": "",
+   "BuffDescribe": "蓝",
+   "MaxBuffCard": 1
+  },
+  {
+   "id": 19,
+   "Blessingname": 1900704,
+   "QualityTyp": 2,
+   "BlessingTyp": 3,
+   "Qualityintensity": 2,
+   "Buffid": 21175,
+   "Qualityname": 302937,
+   "Qualitytextid": 1900735,
+   "Iconpath": 12953,
+   "Basepath": "",
+   "BuffDescribe": "紫",
+   "MaxBuffCard": 1
+  },
+  {
+   "id": 20,
+   "Blessingname": 1900705,
+   "QualityTyp": 2,
+   "BlessingTyp": 3,
+   "Qualityintensity": 3,
+   "Buffid": 21176,
+   "Qualityname": 302937,
+   "Qualitytextid": 1900736,
+   "Iconpath": 12826,
+   "Basepath": "",
+   "BuffDescribe": "紫",
+   "MaxBuffCard": 1
+  },
+  {
+   "id": 21,
+   "Blessingname": 1900706,
+   "QualityTyp": 2,
+   "BlessingTyp": 3,
+   "Qualityintensity": 4,
+   "Buffid": 21177,
+   "Qualityname": 302937,
+   "Qualitytextid": 1900737,
+   "Iconpath": 13079,
+   "Basepath": "",
+   "BuffDescribe": "紫",
+   "MaxBuffCard": 1
+  },
+  {
+   "id": 22,
+   "Blessingname": 1900707,
+   "QualityTyp": 1,
+   "BlessingTyp": 4,
+   "Qualityintensity": 1,
+   "Buffid": 21178,
+   "Qualityname": 302936,
+   "Qualitytextid": 1900738,
+   "Iconpath": 12838,
+   "Basepath": "",
+   "BuffDescribe": "蓝",
+   "MaxBuffCard": 3
+  },
+  {
+   "id": 23,
+   "Blessingname": 1900708,
+   "QualityTyp": 2,
+   "BlessingTyp": 4,
+   "Qualityintensity": 2,
+   "Buffid": 21179,
+   "Qualityname": 302937,
+   "Qualitytextid": 1900739,
+   "Iconpath": 12839,
+   "Basepath": "",
+   "BuffDescribe": "紫",
+   "MaxBuffCard": 2
+  },
+  {
+   "id": 24,
+   "Blessingname": 1900709,
+   "QualityTyp": 1,
+   "BlessingTyp": 4,
+   "Qualityintensity": 1,
+   "Buffid": 21180,
+   "Qualityname": 302936,
+   "Qualitytextid": 1900740,
+   "Iconpath": 12827,
+   "Basepath": "",
+   "BuffDescribe": "蓝",
+   "MaxBuffCard": 3
+  },
+  {
+   "id": 25,
+   "Blessingname": 1900710,
+   "QualityTyp": 2,
+   "BlessingTyp": 4,
+   "Qualityintensity": 2,
+   "Buffid": 21181,
+   "Qualityname": 302937,
+   "Qualitytextid": 1900741,
+   "Iconpath": 12828,
+   "Basepath": "",
+   "BuffDescribe": "紫",
+   "MaxBuffCard": 2
+  },
+  {
+   "id": 26,
+   "Blessingname": 1900711,
+   "QualityTyp": 1,
+   "BlessingTyp": 4,
+   "Qualityintensity": 2,
+   "Buffid": 21182,
+   "Qualityname": 302936,
+   "Qualitytextid": 1900742,
+   "Iconpath": 12822,
+   "Basepath": "",
+   "BuffDescribe": "蓝",
+   "MaxBuffCard": 1
+  },
+  {
+   "id": 27,
+   "Blessingname": 1900712,
+   "QualityTyp": 1,
+   "BlessingTyp": 4,
+   "Qualityintensity": 2,
+   "Buffid": 21183,
+   "Qualityname": 302936,
+   "Qualitytextid": 1900743,
+   "Iconpath": 12837,
+   "Basepath": "",
+   "BuffDescribe": "蓝",
+   "MaxBuffCard": 1
+  },
+  {
+   "id": 28,
+   "Blessingname": 1900713,
+   "QualityTyp": 1,
+   "BlessingTyp": 4,
+   "Qualityintensity": 2,
+   "Buffid": 21184,
+   "Qualityname": 302936,
+   "Qualitytextid": 1900744,
+   "Iconpath": 12951,
+   "Basepath": "",
+   "BuffDescribe": "蓝",
+   "MaxBuffCard": 1
+  },
+  {
+   "id": 29,
+   "Blessingname": 1900714,
+   "QualityTyp": 1,
+   "BlessingTyp": 4,
+   "Qualityintensity": 2,
+   "Buffid": 21185,
+   "Qualityname": 302936,
+   "Qualitytextid": 1900745,
+   "Iconpath": 12948,
+   "Basepath": "",
+   "BuffDescribe": "蓝",
+   "MaxBuffCard": 1
+  },
+  {
+   "id": 30,
+   "Blessingname": 1900715,
+   "QualityTyp": 2,
+   "BlessingTyp": 1,
+   "Qualityintensity": 3,
+   "Buffid": 21186,
+   "Qualityname": 302937,
+   "Qualitytextid": 1900746,
+   "Iconpath": 12841,
+   "Basepath": "",
+   "BuffDescribe": "紫",
+   "MaxBuffCard": 1
+  },
+  {
+   "id": 31,
+   "Blessingname": 1900716,
+   "QualityTyp": 2,
+   "BlessingTyp": 4,
+   "Qualityintensity": 4,
+   "Buffid": 21187,
+   "Qualityname": 302937,
+   "Qualitytextid": 1900747,
+   "Iconpath": 13081,
+   "Basepath": "",
+   "BuffDescribe": "紫",
+   "MaxBuffCard": 1
+  },
+  {
+   "id": 32,
+   "Blessingname": 1900883,
+   "QualityTyp": 1,
+   "BlessingTyp": 2,
+   "Qualityintensity": 2,
+   "Buffid": 21193,
+   "Qualityname": 302936,
+   "Qualitytextid": 1900748,
+   "Iconpath": 12831,
+   "Basepath": "",
+   "BuffDescribe": "蓝",
+   "MaxBuffCard": 3
+  },
+  {
+   "id": 33,
+   "Blessingname": 1901005,
+   "QualityTyp": 1,
+   "BlessingTyp": 2,
+   "Qualityintensity": 2,
+   "Buffid": 21194,
+   "Qualityname": 302936,
+   "Qualitytextid": 1900749,
+   "Iconpath": 12831,
+   "Basepath": "",
+   "BuffDescribe": "蓝",
+   "MaxBuffCard": 2
+  }
+ ],
+ "cstairstorycfg": [
+  {
+   "id": 10001,
+   "storyName": "好心的树人",
+   "storyNameTextID": 1900963,
+   "storyContent": "路边树人叫住了你：“路过的旅人啊，您仍然可以保持人形，一定是受到祝福之人。请接受我的心意吧”",
+   "storyContentTextID": 1900908,
+   "optionOne": "接过苹果",
+   "optionOneTextID": 1900916,
+   "optionTwo": "婉言谢绝",
+   "optionTwoTextID": 1900924,
+   "optionOneImg1": 10001,
+   "optionTwoImg2": 10002
+  },
+  {
+   "id": 10002,
+   "storyName": "向日葵歌唱家",
+   "storyNameTextID": 1900964,
+   "storyContent": "向日葵歌唱家在路边放声歌唱",
+   "storyContentTextID": 1900909,
+   "optionOne": "唱得真好",
+   "optionOneTextID": 1900917,
+   "optionTwo": "堵住耳朵",
+   "optionTwoTextID": 1900925,
+   "optionOneImg1": 10001,
+   "optionTwoImg2": 10002
+  },
+  {
+   "id": 10003,
+   "storyName": "雪原狼群",
+   "storyNameTextID": 1900150,
+   "storyContent": "远处的雪原上传来了狼的叫声，声音越来越近……",
+   "storyContentTextID": 1900156,
+   "optionOne": "不予理会",
+   "optionOneTextID": 1900162,
+   "optionTwo": "隐藏气息",
+   "optionTwoTextID": 1900168,
+   "optionOneImg1": 10001,
+   "optionTwoImg2": 10002
+  },
+  {
+   "id": 10004,
+   "storyName": "受伤的佣兵",
+   "storyNameTextID": 1900965,
+   "storyContent": "在探索的过程中，你发现了一位奄奄一息的雇佣兵……",
+   "storyContentTextID": 1900910,
+   "optionOne": "给予帮助",
+   "optionOneTextID": 1900918,
+   "optionTwo": "离开",
+   "optionTwoTextID": 1900169,
+   "optionOneImg1": 10001,
+   "optionTwoImg2": 10002
+  },
+  {
+   "id": 10005,
+   "storyName": "雪中小屋",
+   "storyNameTextID": 1900152,
+   "storyContent": "在猛烈的暴风雪中，你四处寻找可以躲避的场所。这时你发现远处有一座破旧的木屋",
+   "storyContentTextID": 1900158,
+   "optionOne": "进入小屋",
+   "optionOneTextID": 1900164,
+   "optionTwo": "继续前进",
+   "optionTwoTextID": 1900170,
+   "optionOneImg1": 10001,
+   "optionTwoImg2": 10002
+  },
+  {
+   "id": 10006,
+   "storyName": "神秘仪式",
+   "storyNameTextID": 1900153,
+   "storyContent": "在房间内，一群人正在进行着某种神秘的仪式。你心中掠过一丝不安……",
+   "storyContentTextID": 1900159,
+   "optionOne": "阻止他们",
+   "optionOneTextID": 1900165,
+   "optionTwo": "暗中观察",
+   "optionTwoTextID": 1900171,
+   "optionOneImg1": 10001,
+   "optionTwoImg2": 10002
+  },
+  {
+   "id": 10007,
+   "storyName": "神秘门",
+   "storyNameTextID": 1900274,
+   "storyContent": "在角落，你发现了一道神秘的门",
+   "storyContentTextID": 1900280,
+   "optionOne": "打开隐藏门",
+   "optionOneTextID": 1900286,
+   "optionTwo": "离开",
+   "optionTwoTextID": 1900292,
+   "optionOneImg1": 10001,
+   "optionTwoImg2": 10002
+  },
+  {
+   "id": 10008,
+   "storyName": "奇怪的雕像",
+   "storyNameTextID": 1900966,
+   "storyContent": "眼前出现了一座造型奇特的雕像",
+   "storyContentTextID": 1900911,
+   "optionOne": "摧毁雕像",
+   "optionOneTextID": 1900919,
+   "optionTwo": "向雕像祈祷",
+   "optionTwoTextID": 1900927,
+   "optionOneImg1": 10001,
+   "optionTwoImg2": 10002
+  },
+  {
+   "id": 10009,
+   "storyName": "树上的松鼠",
+   "storyNameTextID": 1900967,
+   "storyContent": "你发现一只怪异的松鼠，它一边盯着树下的蛇，似乎要做些什么",
+   "storyContentTextID": 1900912,
+   "optionOne": "赶跑松鼠",
+   "optionOneTextID": 1900920,
+   "optionTwo": "置之不理",
+   "optionTwoTextID": 1900928,
+   "optionOneImg1": 10001,
+   "optionTwoImg2": 10002
+  },
+  {
+   "id": 10010,
+   "storyName": "秘密洞穴",
+   "storyNameTextID": 1900277,
+   "storyContent": "在森林深处，你发现了一个隐秘的洞穴，地面上残留着脚印，直觉告诉你，这里似乎隐藏着秘密……",
+   "storyContentTextID": 1900283,
+   "optionOne": "探索洞穴",
+   "optionOneTextID": 1900923,
+   "optionTwo": "离开",
+   "optionTwoTextID": 1900931,
+   "optionOneImg1": 10001,
+   "optionTwoImg2": 10002
+  },
+  {
+   "id": 10011,
+   "storyName": "传送迷宫",
+   "storyNameTextID": 1900278,
+   "storyContent": "你失足踏入了传送迷宫，暂时迷失了方向……",
+   "storyContentTextID": 1900913,
+   "optionOne": "直接踏入魔法阵",
+   "optionOneTextID": 1900921,
+   "optionTwo": "细心检查传送阵的指向",
+   "optionTwoTextID": 1900929,
+   "optionOneImg1": 10001,
+   "optionTwoImg2": 10002
+  },
+  {
+   "id": 10012,
+   "storyName": "帮助村民",
+   "storyNameTextID": 1900279,
+   "storyContent": "在躲避风雪的洞窟中，村民们被冻得瑟瑟发抖……",
+   "storyContentTextID": 1900914,
+   "optionOne": "升起火堆",
+   "optionOneTextID": 1900922,
+   "optionTwo": "继续前进",
+   "optionTwoTextID": 1900930,
+   "optionOneImg1": 10001,
+   "optionTwoImg2": 10002
+  }
+ ],
+ "cstairstoryoptioncfg": [
+  {
+   "id": 10001,
+   "optionResultDescribe": "你的无心之举帮助了变身成蛇的神灵，异界的神灵为了表达感谢之情，给予你祝福",
+   "optionResultDescribeTextID": 1900936,
+   "effectDescribe": "随机一位人偶复活",
+   "effectDescribeTextID": 1900209
+  },
+  {
+   "id": 10002,
+   "optionResultDescribe": "松鼠露出怨毒的眼神，趁你不备，狠狠地咬了你一口",
+   "optionResultDescribeTextID": 1900944,
+   "effectDescribe": "队伍内人偶的生命值降低20%",
+   "effectDescribeTextID": 1900204
+  },
+  {
+   "id": 10003,
+   "optionResultDescribe": "你假装什么都没有看到，但暗地里，一场阴谋正在悄悄谋划",
+   "optionResultDescribeTextID": 1900952,
+   "effectDescribe": "什么事也没有发生",
+   "effectDescribeTextID": 1900205
+  },
+  {
+   "id": 10004,
+   "optionResultDescribe": "在你走过时，毒蛇忽然跃起，狠狠咬了你一口",
+   "optionResultDescribeTextID": 1900960,
+   "effectDescribe": "队伍内人偶的生命值降低20%",
+   "effectDescribeTextID": 1900206
+  },
+  {
+   "id": 10005,
+   "optionResultDescribe": "",
+   "optionResultDescribeTextID": 1900181,
+   "effectDescribe": "",
+   "effectDescribeTextID": 1900206
+  },
+  {
+   "id": 10006,
+   "optionResultDescribe": "受到鼓励的歌唱家为你献上了祝福之曲",
+   "optionResultDescribeTextID": 1900949,
+   "effectDescribe": "队伍内人偶的生命值恢复10%",
+   "effectDescribeTextID": 1900208
+  },
+  {
+   "id": 10007,
+   "optionResultDescribe": "向日葵歌唱家的精神忽然变得很不稳定，并发狂地攻击了你",
+   "optionResultDescribeTextID": 1900941,
+   "effectDescribe": "队伍内人偶的生命值降低20%",
+   "effectDescribeTextID": 1900206
+  },
+  {
+   "id": 10008,
+   "optionResultDescribe": "“那是当然”，向日葵歌唱家骄傲地回答道",
+   "optionResultDescribeTextID": 1900957,
+   "effectDescribe": "什么事也没有发生",
+   "effectDescribeTextID": 1900205
+  },
+  {
+   "id": 10009,
+   "optionResultDescribe": "你继续踏上旅程",
+   "optionResultDescribeTextID": 1900186,
+   "effectDescribe": "什么事也没有发生",
+   "effectDescribeTextID": 1900205
+  },
+  {
+   "id": 10010,
+   "optionResultDescribe": "似乎只有一只狼，它并没有攻击你，而是悄悄地离开了",
+   "optionResultDescribeTextID": 1900187,
+   "effectDescribe": "什么事也没有发生",
+   "effectDescribeTextID": 1900205
+  },
+  {
+   "id": 10011,
+   "optionResultDescribe": "被狼群包围，尽管击退了它们，你也因此受伤",
+   "optionResultDescribeTextID": 1900188,
+   "effectDescribe": "队伍内人偶的生命值降低20%",
+   "effectDescribeTextID": 1900204
+  },
+  {
+   "id": 10012,
+   "optionResultDescribe": "发现商人团正在被狼群围攻，你用魔法击退了狼群，商人团将部分货物送给你表示感谢",
+   "optionResultDescribeTextID": 1900189,
+   "effectDescribe": " ",
+   "effectDescribeTextID": 1900208
+  },
+  {
+   "id": 10013,
+   "optionResultDescribe": "狼群从你身边经过，并没有发现你",
+   "optionResultDescribeTextID": 1900190,
+   "effectDescribe": "什么事也没有发生",
+   "effectDescribeTextID": 1900205
+  },
+  {
+   "id": 10014,
+   "optionResultDescribe": "你用魔法救助了这个佣兵，佣兵为了表示感谢，将一部分战利品送给你",
+   "optionResultDescribeTextID": 1900934,
+   "effectDescribe": " ",
+   "effectDescribeTextID": 1900208
+  },
+  {
+   "id": 10015,
+   "optionResultDescribe": "原来这个狡猾的佣兵假装受伤，在你试图治疗他时偷袭了你",
+   "optionResultDescribeTextID": 1900942,
+   "effectDescribe": "队伍内人偶的生命值降低20%",
+   "effectDescribeTextID": 1900204
+  },
+  {
+   "id": 10016,
+   "optionResultDescribe": "你快步离开，佣兵的幻影逐渐消散",
+   "optionResultDescribeTextID": 1900950,
+   "effectDescribe": "什么事也没有发生",
+   "effectDescribeTextID": 1900205
+  },
+  {
+   "id": 10017,
+   "optionResultDescribe": "你继续踏上旅程",
+   "optionResultDescribeTextID": 1900958,
+   "effectDescribe": "什么事也没有发生",
+   "effectDescribeTextID": 1900205
+  },
+  {
+   "id": 10018,
+   "optionResultDescribe": "在小屋中你总算能够安心地休息，直到暴风雪逐渐平息",
+   "optionResultDescribeTextID": 1900195,
+   "effectDescribe": "队伍内人偶的生命值恢复10%",
+   "effectDescribeTextID": 1900203
+  },
+  {
+   "id": 10019,
+   "optionResultDescribe": "小屋十分破旧，狂风从木板的缝隙中灌入屋内，你在寒冷之中等待着风雪的平息",
+   "optionResultDescribeTextID": 1900196,
+   "effectDescribe": "什么事也没有发生",
+   "effectDescribeTextID": 1900205
+  },
+  {
+   "id": 10020,
+   "optionResultDescribe": "你坚信暴风雪很快就会消散，并没有停下前进的步伐，事实也是如此",
+   "optionResultDescribeTextID": 1900197,
+   "effectDescribe": "什么事也没有发生",
+   "effectDescribeTextID": 1900205
+  },
+  {
+   "id": 10021,
+   "optionResultDescribe": "刺骨的严寒麻痹了你的知觉，手脚都被严重冻伤",
+   "optionResultDescribeTextID": 1900198,
+   "effectDescribe": "队伍内人偶的生命值降低20%",
+   "effectDescribeTextID": 1900206
+  },
+  {
+   "id": 10022,
+   "optionResultDescribe": "成功阻止了邪恶的仪式",
+   "optionResultDescribeTextID": 1900199,
+   "effectDescribe": " ",
+   "effectDescribeTextID": 1900208
+  },
+  {
+   "id": 10023,
+   "optionResultDescribe": "仪式中召唤出远古的怪物，你拼尽全力击败了怪物",
+   "optionResultDescribeTextID": 1900200,
+   "effectDescribe": "队伍内人偶的生命值降低20%",
+   "effectDescribeTextID": 1900204
+  },
+  {
+   "id": 10024,
+   "optionResultDescribe": "原来他们在膜拜祖先，于是你悄悄离开了",
+   "optionResultDescribeTextID": 1900201,
+   "effectDescribe": "什么事也没有发生",
+   "effectDescribeTextID": 1900205
+  },
+  {
+   "id": 10025,
+   "optionResultDescribe": "他们觉察到你的气息并袭击了你，负伤的你不得不迅速离开",
+   "optionResultDescribeTextID": 1900202,
+   "effectDescribe": "队伍内人偶的生命值降低20%",
+   "effectDescribeTextID": 1900206
+  },
+  {
+   "id": 10026,
+   "optionResultDescribe": "打开神秘门时触发了隐藏的陷阱，你因此受伤",
+   "optionResultDescribeTextID": 1900298,
+   "effectDescribe": "队伍内人偶的生命值降低20%",
+   "effectDescribeTextID": 1900204
+  },
+  {
+   "id": 10027,
+   "optionResultDescribe": "门后什么都没有，你失望地离开",
+   "optionResultDescribeTextID": 1900299,
+   "effectDescribe": "什么事也没有发生",
+   "effectDescribeTextID": 1900205
+  },
+  {
+   "id": 10028,
+   "optionResultDescribe": "正当你要离开时，门自动打开，门后是闪闪发亮的金色宝箱",
+   "optionResultDescribeTextID": 1900300,
+   "effectDescribe": " ",
+   "effectDescribeTextID": 1900208
+  },
+  {
+   "id": 10029,
+   "optionResultDescribe": "你继续踏上旅程",
+   "optionResultDescribeTextID": 1900301,
+   "effectDescribe": "什么事也没有发生",
+   "effectDescribeTextID": 1900205
+  },
+  {
+   "id": 10030,
+   "optionResultDescribe": "雕像并没有任何回应",
+   "optionResultDescribeTextID": 1900935,
+   "effectDescribe": "什么事也没有发生",
+   "effectDescribeTextID": 1900205
+  },
+  {
+   "id": 10031,
+   "optionResultDescribe": "释放的魔法被雕像反弹，你反而受到了伤害",
+   "optionResultDescribeTextID": 1900943,
+   "effectDescribe": "队伍内人偶的生命值降低20%",
+   "effectDescribeTextID": 1900204
+  },
+  {
+   "id": 10032,
+   "optionResultDescribe": "雕像回应了你的祈祷，你的疲劳瞬间缓解",
+   "optionResultDescribeTextID": 1900951,
+   "effectDescribe": "全部人偶的生命值恢复10%",
+   "effectDescribeTextID": 1900207
+  },
+  {
+   "id": 10033,
+   "optionResultDescribe": "摧毁雕像后，你受到了它的诅咒",
+   "optionResultDescribeTextID": 1900959,
+   "effectDescribe": "队伍内人偶的生命值降低20%",
+   "effectDescribeTextID": 1900206
+  },
+  {
+   "id": 10034,
+   "optionResultDescribe": "咬了一口，苹果是如此鲜美多汁。$B$向树人道谢后，继续踏上旅程    ",
+   "optionResultDescribeTextID": 1900932,
+   "effectDescribe": "队伍内人偶的生命值恢复10%",
+   "effectDescribeTextID": 1900203
+  },
+  {
+   "id": 10035,
+   "optionResultDescribe": "苹果上有毒，$B$原来树人心生怨毒，专门毒害路过的旅人",
+   "optionResultDescribeTextID": 1900940,
+   "effectDescribe": "队伍内人偶的生命值降低20%",
+   "effectDescribeTextID": 1900204
+  },
+  {
+   "id": 10036,
+   "optionResultDescribe": "“愿你一帆风顺”，带着树人的祈福，你继续踏上旅程",
+   "optionResultDescribeTextID": 1900962,
+   "effectDescribe": "什么事也没有发生",
+   "effectDescribeTextID": 1900205
+  },
+  {
+   "id": 10037,
+   "optionResultDescribe": "树人嫉妒你仍然保持人形，它恶毒地诅咒你",
+   "optionResultDescribeTextID": 1900956,
+   "effectDescribe": "队伍内人偶的生命值降低20%",
+   "effectDescribeTextID": 1900208
+  },
+  {
+   "id": 10038,
+   "optionResultDescribe": "",
+   "optionResultDescribeTextID": 1900310,
+   "effectDescribe": "",
+   "effectDescribeTextID": 1900205
+  },
+  {
+   "id": 10039,
+   "optionResultDescribe": "里面空无一物，看来被其他人探索过了",
+   "optionResultDescribeTextID": 1900939,
+   "effectDescribe": "什么事也没有发生",
+   "effectDescribeTextID": 1900205
+  },
+  {
+   "id": 10040,
+   "optionResultDescribe": "洞穴中弥漫着有毒的气体，你不得不迅速走出洞穴",
+   "optionResultDescribeTextID": 1900947,
+   "effectDescribe": "队伍内人偶的生命值降低20%",
+   "effectDescribeTextID": 1900204
+  },
+  {
+   "id": 10041,
+   "optionResultDescribe": "洞穴里居然有不知是谁留下的宝藏，这真是意外的收获",
+   "optionResultDescribeTextID": 1900955,
+   "effectDescribe": " ",
+   "effectDescribeTextID": 1900208
+  },
+  {
+   "id": 10042,
+   "optionResultDescribe": "触发了洞穴里的机关陷阱，你因此受伤",
+   "optionResultDescribeTextID": 1900961,
+   "effectDescribe": "队伍内人偶的生命值降低20%",
+   "effectDescribeTextID": 1900204
+  },
+  {
+   "id": 10043,
+   "optionResultDescribe": "你彻底迷失了方向，在力气耗尽后，你被神秘的力量送出了传送迷宫",
+   "optionResultDescribeTextID": 1900937,
+   "effectDescribe": "什么事也没有发生",
+   "effectDescribeTextID": 1900205
+  },
+  {
+   "id": 10044,
+   "optionResultDescribe": "经过细心的检查终于到达出口，并找到了一个温泉",
+   "optionResultDescribeTextID": 1900953,
+   "effectDescribe": "全部人偶的生命值恢复10%",
+   "effectDescribeTextID": 1900207
+  },
+  {
+   "id": 10045,
+   "optionResultDescribe": "你被传送到冰窟上方，跌落冰窟使你受了严重的外伤",
+   "optionResultDescribeTextID": 1900945,
+   "effectDescribe": "队伍内人偶的生命值降低20%",
+   "effectDescribeTextID": 1900204
+  },
+  {
+   "id": 10046,
+   "optionResultDescribe": "村民感谢你的帮助，并送上真挚的祝福",
+   "optionResultDescribeTextID": 1900938,
+   "effectDescribe": "什么事也没有发生",
+   "effectDescribeTextID": 1900205
+  },
+  {
+   "id": 10047,
+   "optionResultDescribe": "年幼的孩童也因为你的帮助，得以存活。村民在分别时留下了一份谢礼",
+   "optionResultDescribeTextID": 1900946,
+   "effectDescribe": " ",
+   "effectDescribeTextID": 1900208
+  },
+  {
+   "id": 10048,
+   "optionResultDescribe": "你无视村民继续赶路，但风雪越来越大，你的四肢渐渐失去知觉",
+   "optionResultDescribeTextID": 1900954,
+   "effectDescribe": "队伍内人偶的生命值降低20%",
+   "effectDescribeTextID": 1900204
+  }
+ ],
+ "cstairweekblessingaward": [
+  {
+   "id": 1,
+   "passedPoints": 9,
+   "BlessingValue": 0,
+   "BlessingPooltype": [
+    "1@10",
+    "2@10",
+    "3@10"
+   ],
+   "RareProbability": 98,
+   "EpicProbability": 2
+  },
+  {
+   "id": 2,
+   "passedPoints": 18,
+   "BlessingValue": 0,
+   "BlessingPooltype": [
+    "1@10",
+    "2@10",
+    "3@10"
+   ],
+   "RareProbability": 98,
+   "EpicProbability": 2
+  },
+  {
+   "id": 3,
+   "passedPoints": 27,
+   "BlessingValue": 0,
+   "BlessingPooltype": [
+    "1@10",
+    "2@10",
+    "3@10"
+   ],
+   "RareProbability": 98,
+   "EpicProbability": 2
+  },
+  {
+   "id": 4,
+   "passedPoints": 36,
+   "BlessingValue": 0,
+   "BlessingPooltype": [
+    "1@10",
+    "2@10",
+    "3@10"
+   ],
+   "RareProbability": 98,
+   "EpicProbability": 2
+  },
+  {
+   "id": 5,
+   "passedPoints": 45,
+   "BlessingValue": 2,
+   "BlessingPooltype": [
+    "1@10",
+    "2@10",
+    "3@10"
+   ],
+   "RareProbability": 95,
+   "EpicProbability": 5
+  },
+  {
+   "id": 6,
+   "passedPoints": 54,
+   "BlessingValue": 4,
+   "BlessingPooltype": [
+    "1@10",
+    "2@10",
+    "3@10"
+   ],
+   "RareProbability": 95,
+   "EpicProbability": 5
+  },
+  {
+   "id": 7,
+   "passedPoints": 63,
+   "BlessingValue": 6,
+   "BlessingPooltype": [
+    "1@10",
+    "2@10",
+    "3@10"
+   ],
+   "RareProbability": 95,
+   "EpicProbability": 5
+  },
+  {
+   "id": 8,
+   "passedPoints": 72,
+   "BlessingValue": 8,
+   "BlessingPooltype": [
+    "1@10",
+    "2@10",
+    "3@10"
+   ],
+   "RareProbability": 95,
+   "EpicProbability": 5
+  },
+  {
+   "id": 9,
+   "passedPoints": 81,
+   "BlessingValue": 10,
+   "BlessingPooltype": [
+    "1@10",
+    "2@10",
+    "3@10"
+   ],
+   "RareProbability": 90,
+   "EpicProbability": 10
+  },
+  {
+   "id": 10,
+   "passedPoints": 90,
+   "BlessingValue": 12,
+   "BlessingPooltype": [
+    "1@10",
+    "2@10",
+    "3@10"
+   ],
+   "RareProbability": 90,
+   "EpicProbability": 10
+  },
+  {
+   "id": 11,
+   "passedPoints": 99,
+   "BlessingValue": 14,
+   "BlessingPooltype": [
+    "1@10",
+    "2@10",
+    "3@10"
+   ],
+   "RareProbability": 90,
+   "EpicProbability": 10
+  },
+  {
+   "id": 12,
+   "passedPoints": 108,
+   "BlessingValue": 16,
+   "BlessingPooltype": [
+    "1@10",
+    "2@10",
+    "3@10"
+   ],
+   "RareProbability": 90,
+   "EpicProbability": 10
+  }
+ ],
+ "cstairopenconfig": [
+  {
+   "id": 1,
+   "opentime": "2022-02-15 04:00:00",
+   "levellimit": 28,
+   "limitid": 13028,
+   "closeTime": "2022-02-22 04:00:00"
+  },
+  {
+   "id": 2,
+   "opentime": "2022-03-15 04:00:00",
+   "levellimit": 28,
+   "limitid": 13028,
+   "closeTime": "2022-03-22 03:59:59"
+  },
+  {
+   "id": 3,
+   "opentime": "2022-04-12 04:00:00",
+   "levellimit": 28,
+   "limitid": 13028,
+   "closeTime": "2022-04-19 03:59:59"
+  },
+  {
+   "id": 4,
+   "opentime": "2022-05-10 04:00:00",
+   "levellimit": 28,
+   "limitid": 13028,
+   "closeTime": "2022-05-17 03:59:59"
+  },
+  {
+   "id": 5,
+   "opentime": "2022-06-07 04:00:00",
+   "levellimit": 28,
+   "limitid": 13028,
+   "closeTime": "2022-06-14 03:59:59"
+  },
+  {
+   "id": 6,
+   "opentime": "2022-07-05 04:00:00",
+   "levellimit": 28,
+   "limitid": 13028,
+   "closeTime": "2022-07-12 03:59:59"
+  },
+  {
+   "id": 7,
+   "opentime": "2022-08-02 04:00:00",
+   "levellimit": 28,
+   "limitid": 13028,
+   "closeTime": "2022-08-09 03:59:59"
+  },
+  {
+   "id": 8,
+   "opentime": "2022-08-30 04:00:00",
+   "levellimit": 28,
+   "limitid": 13028,
+   "closeTime": "2022-09-06 03:59:59"
+  },
+  {
+   "id": 9,
+   "opentime": "2022-09-27 04:00:00",
+   "levellimit": 28,
+   "limitid": 13028,
+   "closeTime": "2022-10-04 03:59:59"
+  },
+  {
+   "id": 10,
+   "opentime": "2022-10-25 04:00:00",
+   "levellimit": 28,
+   "limitid": 13028,
+   "closeTime": "2022-11-01 03:59:59"
+  },
+  {
+   "id": 11,
+   "opentime": "2022-11-22 04:00:00",
+   "levellimit": 28,
+   "limitid": 13028,
+   "closeTime": "2022-11-29 03:59:59"
+  },
+  {
+   "id": 12,
+   "opentime": "2022-12-20 04:00:00",
+   "levellimit": 28,
+   "limitid": 13028,
+   "closeTime": "2022-12-27 03:59:59"
+  },
+  {
+   "id": 13,
+   "opentime": "2023-01-17 04:00:00",
+   "levellimit": 28,
+   "limitid": 13028,
+   "closeTime": "2023-01-24 03:59:59"
+  },
+  {
+   "id": 14,
+   "opentime": "2023-02-14 04:00:00",
+   "levellimit": 28,
+   "limitid": 13028,
+   "closeTime": "2023-02-21 03:59:59"
+  },
+  {
+   "id": 15,
+   "opentime": "2023-03-14 04:00:00",
+   "levellimit": 28,
+   "limitid": 13028,
+   "closeTime": "2023-03-21 03:59:59"
+  },
+  {
+   "id": 16,
+   "opentime": "2023-04-11 04:00:00",
+   "levellimit": 28,
+   "limitid": 13028,
+   "closeTime": "2023-04-18 03:59:59"
+  }
+ ],
+ "cstairbackconfig": [
+  {
+   "id": 101,
+   "assetbundle": "scenes/tower.assetbundle",
+   "assetname": "Map_base"
+  },
+  {
+   "id": 201,
+   "assetbundle": "scenes/tower.assetbundle",
+   "assetname": "Map_grass"
+  },
+  {
+   "id": 301,
+   "assetbundle": "scenes/tower.assetbundle",
+   "assetname": "Map_snow"
+  }
+ ],
+ "cstairislandtype": [
+  {
+   "id": 1,
+   "eventName": "普通怪物",
+   "assetBundle": "sceneobjects/tower.prefabs.assetbundle",
+   "assetName": "tower_battle_01"
+  },
+  {
+   "id": 2,
+   "eventName": "精英怪物",
+   "assetBundle": "sceneobjects/tower.prefabs.assetbundle",
+   "assetName": "tower_battle_02"
+  },
+  {
+   "id": 3,
+   "eventName": "普通宝箱",
+   "assetBundle": "sceneobjects/tower.prefabs.assetbundle",
+   "assetName": "tower_chest_02"
+  },
+  {
+   "id": 5,
+   "eventName": "极品宝箱",
+   "assetBundle": "sceneobjects/tower.prefabs.assetbundle",
+   "assetName": "tower_chest_03"
+  },
+  {
+   "id": 6,
+   "eventName": "故事",
+   "assetBundle": "sceneobjects/tower.prefabs.assetbundle",
+   "assetName": "tower_event_01"
+  },
+  {
+   "id": 7,
+   "eventName": "BOSS",
+   "assetBundle": "sceneobjects/tower.prefabs.assetbundle",
+   "assetName": "tower_battle_03"
+  },
+  {
+   "id": 8,
+   "eventName": "圣坛",
+   "assetBundle": "sceneobjects/tower.prefabs.assetbundle",
+   "assetName": "tower_hp_01"
+  }
+ ],
+ "cstairobjectconfig": [
+  {
+   "id": 1101,
+   "assetbundle": "sceneobjects/tower.prefabs.assetbundle",
+   "assetname": "StairRowSmall2_01"
+  },
+  {
+   "id": 1102,
+   "assetbundle": "sceneobjects/tower.prefabs.assetbundle",
+   "assetname": "StairRowSmall2_02"
+  },
+  {
+   "id": 1103,
+   "assetbundle": "sceneobjects/tower.prefabs.assetbundle",
+   "assetname": "StairRowSmall2_03"
+  },
+  {
+   "id": 1104,
+   "assetbundle": "sceneobjects/tower.prefabs.assetbundle",
+   "assetname": "StairRowSmall2_04"
+  },
+  {
+   "id": 1105,
+   "assetbundle": "sceneobjects/tower.prefabs.assetbundle",
+   "assetname": "StairRowSmall2_05"
+  },
+  {
+   "id": 1201,
+   "assetbundle": "sceneobjects/tower.prefabs.assetbundle",
+   "assetname": "StairRowSmall1_01"
+  },
+  {
+   "id": 1202,
+   "assetbundle": "sceneobjects/tower.prefabs.assetbundle",
+   "assetname": "StairRowSmall1_02"
+  },
+  {
+   "id": 1203,
+   "assetbundle": "sceneobjects/tower.prefabs.assetbundle",
+   "assetname": "StairRowSmall1_03"
+  },
+  {
+   "id": 1204,
+   "assetbundle": "sceneobjects/tower.prefabs.assetbundle",
+   "assetname": "StairRowSmall1_04"
+  },
+  {
+   "id": 1205,
+   "assetbundle": "sceneobjects/tower.prefabs.assetbundle",
+   "assetname": "StairRowSmall1_05"
+  },
+  {
+   "id": 1301,
+   "assetbundle": "sceneobjects/tower.prefabs.assetbundle",
+   "assetname": "StairRowSmall5_01"
+  },
+  {
+   "id": 1302,
+   "assetbundle": "sceneobjects/tower.prefabs.assetbundle",
+   "assetname": "StairRowSmall5_02"
+  },
+  {
+   "id": 1303,
+   "assetbundle": "sceneobjects/tower.prefabs.assetbundle",
+   "assetname": "StairRowSmall5_03"
+  },
+  {
+   "id": 1304,
+   "assetbundle": "sceneobjects/tower.prefabs.assetbundle",
+   "assetname": "StairRowSmall5_04"
+  },
+  {
+   "id": 1305,
+   "assetbundle": "sceneobjects/tower.prefabs.assetbundle",
+   "assetname": "StairRowSmall5_05"
+  },
+  {
+   "id": 1401,
+   "assetbundle": "sceneobjects/tower.prefabs.assetbundle",
+   "assetname": "StairRowSmall3_01"
+  },
+  {
+   "id": 1402,
+   "assetbundle": "sceneobjects/tower.prefabs.assetbundle",
+   "assetname": "StairRowSmall3_02"
+  },
+  {
+   "id": 1403,
+   "assetbundle": "sceneobjects/tower.prefabs.assetbundle",
+   "assetname": "StairRowSmall3_03"
+  },
+  {
+   "id": 1404,
+   "assetbundle": "sceneobjects/tower.prefabs.assetbundle",
+   "assetname": "StairRowSmall3_04"
+  },
+  {
+   "id": 1405,
+   "assetbundle": "sceneobjects/tower.prefabs.assetbundle",
+   "assetname": "StairRowSmall3_05"
+  },
+  {
+   "id": 1501,
+   "assetbundle": "sceneobjects/tower.prefabs.assetbundle",
+   "assetname": "StairRowSmall4_01"
+  },
+  {
+   "id": 1502,
+   "assetbundle": "sceneobjects/tower.prefabs.assetbundle",
+   "assetname": "StairRowSmall4_02"
+  },
+  {
+   "id": 1503,
+   "assetbundle": "sceneobjects/tower.prefabs.assetbundle",
+   "assetname": "StairRowSmall4_03"
+  },
+  {
+   "id": 1504,
+   "assetbundle": "sceneobjects/tower.prefabs.assetbundle",
+   "assetname": "StairRowSmall4_04"
+  },
+  {
+   "id": 1505,
+   "assetbundle": "sceneobjects/tower.prefabs.assetbundle",
+   "assetname": "StairRowSmall4_05"
+  },
+  {
+   "id": 2101,
+   "assetbundle": "sceneobjects/tower.prefabs.assetbundle",
+   "assetname": "StairRowLarge2"
+  },
+  {
+   "id": 2201,
+   "assetbundle": "sceneobjects/tower.prefabs.assetbundle",
+   "assetname": "StairRowLarge1"
+  },
+  {
+   "id": 2301,
+   "assetbundle": "sceneobjects/tower.prefabs.assetbundle",
+   "assetname": "StairRowLarge5"
+  },
+  {
+   "id": 2401,
+   "assetbundle": "sceneobjects/tower.prefabs.assetbundle",
+   "assetname": "StairRowLarge3"
+  },
+  {
+   "id": 2501,
+   "assetbundle": "sceneobjects/tower.prefabs.assetbundle",
+   "assetname": "StairRowLarge4"
+  },
+  {
+   "id": 3101,
+   "assetbundle": "sceneobjects/tower.prefabs.assetbundle",
+   "assetname": "StartPoint2"
+  },
+  {
+   "id": 3201,
+   "assetbundle": "sceneobjects/tower.prefabs.assetbundle",
+   "assetname": "StartPoint1"
+  },
+  {
+   "id": 3301,
+   "assetbundle": "sceneobjects/tower.prefabs.assetbundle",
+   "assetname": "StartPoint5"
+  },
+  {
+   "id": 3401,
+   "assetbundle": "sceneobjects/tower.prefabs.assetbundle",
+   "assetname": "StartPoint3"
+  },
+  {
+   "id": 3501,
+   "assetbundle": "sceneobjects/tower.prefabs.assetbundle",
+   "assetname": "StartPoint4"
+  },
+  {
+   "id": 4101,
+   "assetbundle": "sceneobjects/tower.prefabs.assetbundle",
+   "assetname": "ContinuePoint2"
+  },
+  {
+   "id": 4201,
+   "assetbundle": "sceneobjects/tower.prefabs.assetbundle",
+   "assetname": "ContinuePoint1"
+  },
+  {
+   "id": 4301,
+   "assetbundle": "sceneobjects/tower.prefabs.assetbundle",
+   "assetname": "ContinuePoint5"
+  },
+  {
+   "id": 4401,
+   "assetbundle": "sceneobjects/tower.prefabs.assetbundle",
+   "assetname": "ContinuePoint3"
+  },
+  {
+   "id": 4501,
+   "assetbundle": "sceneobjects/tower.prefabs.assetbundle",
+   "assetname": "ContinuePoint4"
+  }
+ ],
+ "cstairboxshow": [
+  {
+   "id": 1,
+   "title": 1900268,
+   "boxName": 1900268,
+   "boximg": 11681
+  },
+  {
+   "id": 2,
+   "title": 1900269,
+   "boxName": 1900269,
+   "boximg": 11680
+  },
+  {
+   "id": 3,
+   "title": 1900270,
+   "boxName": 1900270,
+   "boximg": 0
+  }
+ ]
+}

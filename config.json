@@ -1,0 +1,23 @@
+{
+    "ServerName":"MH_RW",
+    "TextMap":"CN",
+    "Database":{
+        "type":"sql",
+        "username":"root",
+        "password":"123456",
+        "database":"RevivedWatch"
+    },
+    "SdkServer":{
+        "host":"0.0.0.0",
+        "port":5000
+    },
+    "GameServer":{
+        "host":"0.0.0.0",
+        "port":50000
+    },
+    "AutoRegister":true,
+    "GameDataDir":"D:/Games/Reviewed Witch/com.YoStarEN.RevivedWitch/files/gamedata",
+    "Adb":"D:/LDPlayer/LDPlayer14/adb.exe",
+    "HotFixUrl":"http://127.0.0.1",
+    "MuipKey":"azhe213"
+}

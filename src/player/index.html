@@ -1,0 +1,293 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#12101c">
+<title>Revived Witch</title>
+<style>
+  :root { --bg:#12101c; --card:#1d1a2b; --line:#2e2a44; --text:#ece9f7; --mute:#a29cbd; --acc:#b48cff; --acc2:#7c5ce0; --ok:#5fd39a; --err:#ff7a8a; }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; background: var(--bg); color: var(--text); font: 15px/1.45 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+  body { background: radial-gradient(1200px 500px at 50% -200px, #3a2a6a55, transparent), var(--bg); min-height: 100vh; }
+  .wrap { max-width: 760px; margin: 0 auto; padding: 16px 14px 60px; }
+  header { display: flex; align-items: center; gap: 10px; margin-bottom: 14px; }
+  header h1 { font-size: 22px; margin: 0; flex: 1; letter-spacing: .5px; }
+  header h1 small { display: block; font-size: 13px; color: var(--mute); font-weight: 400; letter-spacing: 0; }
+  .card { background: var(--card); border: 1px solid var(--line); border-radius: 14px; padding: 16px; margin-bottom: 14px; }
+  .card h2 { font-size: 17px; margin: 0 0 8px; }
+  p { margin: 0 0 10px; }
+  .mute { color: var(--mute); font-size: 13.5px; }
+  .row { display: flex; gap: 8px; flex-wrap: wrap; align-items: center; }
+  .grow { flex: 1; min-width: 0; }
+  input { background: #0f0d18; border: 1px solid var(--line); color: var(--text); border-radius: 10px; padding: 11px 12px; font: inherit; width: 100%; outline: none; }
+  input:focus { border-color: var(--acc2); }
+  button, .btn { background: #2a2540; color: var(--text); border: 1px solid var(--line); border-radius: 10px; padding: 11px 16px; font: inherit; cursor: pointer; text-decoration: none; display: inline-flex; align-items: center; justify-content: center; gap: 6px; white-space: nowrap; }
+  button:disabled { opacity: .5; cursor: default; }
+  .primary { background: linear-gradient(135deg, var(--acc2), var(--acc)); border-color: transparent; color: #fff; font-weight: 600; }
+  .ghost { background: transparent; }
+  .small { padding: 6px 10px; font-size: 13px; border-radius: 8px; }
+  .big { width: 100%; padding: 14px; font-size: 16px; }
+  .steps { margin: 6px 0 0; padding-left: 20px; color: var(--mute); font-size: 13.5px; }
+  .steps li { margin-bottom: 4px; }
+  .tabs { display: flex; gap: 6px; margin-bottom: 10px; }
+  .tabs button { flex: 1; }
+  .tabs button.on { border-color: var(--acc2); background: #2f2650; }
+  .list { display: flex; flex-direction: column; gap: 6px; max-height: 360px; overflow: auto; }
+  .it { display: flex; align-items: center; gap: 10px; padding: 6px 8px; border: 1px solid var(--line); border-radius: 10px; background: #17142a; }
+  .it img, .it .nopic { width: 40px; height: 40px; flex: none; border-radius: 8px; object-fit: contain; background: #0f0d18; }
+  .it .nm { flex: 1; min-width: 0; overflow: hidden; text-overflow: ellipsis; }
+  .it .nm small { color: var(--mute); display: block; font-size: 12px; }
+  .it input { width: 110px; padding: 7px 8px; }
+  .roles { display: grid; grid-template-columns: repeat(auto-fill, minmax(76px, 1fr)); gap: 8px; max-height: 420px; overflow: auto; }
+  .role { border: 2px solid var(--line); border-radius: 12px; padding: 4px; text-align: center; font-size: 11.5px; cursor: pointer; background: #17142a; user-select: none; }
+  .role img { width: 100%; aspect-ratio: 1; object-fit: cover; border-radius: 8px; display: block; background: #0f0d18; }
+  .role span { display: block; margin-top: 3px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+  .role.r5 { border-color: #e0a84a66; } .role.r4 { border-color: #b07cff66; } .role.r3 { border-color: #5aa2ff55; }
+  .role.on { border-color: var(--ok); box-shadow: 0 0 0 2px #5fd39a44; }
+  .cart-empty { color: var(--mute); font-size: 13.5px; padding: 6px 2px; }
+  .msg { margin-top: 10px; font-size: 14px; min-height: 1em; }
+  .msg.ok { color: var(--ok); } .msg.err { color: var(--err); }
+  .who { display: flex; align-items: center; gap: 10px; }
+  .who b { font-size: 16px; }
+  .hidden { display: none !important; }
+  .sec-title { font-size: 13px; color: var(--mute); margin: 12px 0 6px; text-transform: uppercase; letter-spacing: .6px; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <h1>Revived Witch<small data-t="sub">Приватный сервер</small></h1>
+    <button class="ghost small" id="lang">EN</button>
+  </header>
+
+  <div class="card">
+    <h2 data-t="dlTitle">Скачать игру (Android)</h2>
+    <p class="mute" data-t="dlText">Установите APK и запустите игру — она сама скачает остальные данные с этого сервера.</p>
+    <a class="btn primary big" id="dlBtn" href="/apk"><span data-t="dlBtn">Скачать APK</span> <span id="dlSize"></span></a>
+    <p class="mute hidden" id="dlNone" data-t="dlNone" style="margin-top:10px">APK ещё не готов — попросите владельца сервера собрать его.</p>
+    <ol class="steps">
+      <li data-t="s1">Если игра уже стоит с другого источника (магазин, xapk) — сначала удалите её.</li>
+      <li data-t="s2">Откройте скачанный файл и разрешите установку из этого источника.</li>
+      <li data-t="s3">Запустите игру и нажмите Confirm — начнётся загрузка данных, лучше по Wi-Fi.</li>
+    </ol>
+  </div>
+
+  <div class="card" id="loginCard">
+    <h2 data-t="loginTitle">Вход для выдачи предметов</h2>
+    <p class="mute" data-t="loginText">Введите свой UID из игры (он в профиле). Мы пришлём код в игровую почту.</p>
+    <div class="row">
+      <input class="grow" id="uid" inputmode="numeric" autocomplete="off" data-tp="uidPh" placeholder="UID, например 10001">
+      <button id="getCode" class="primary" data-t="getCode">Получить код</button>
+    </div>
+    <div class="row hidden" id="codeRow" style="margin-top:8px">
+      <input class="grow" id="code" inputmode="numeric" autocomplete="one-time-code" maxlength="6" data-tp="codePh" placeholder="Код из письма">
+      <button id="login" class="primary" data-t="login">Войти</button>
+    </div>
+    <div class="msg" id="loginMsg"></div>
+  </div>
+
+  <div class="card hidden" id="giftCard">
+    <div class="who">
+      <div class="grow"><b id="meName"></b> <span class="mute" id="meUid"></span></div>
+      <button class="ghost small" id="logout" data-t="logout">Выйти</button>
+    </div>
+    <div class="sec-title" data-t="giftTitle">Выдать себе по почте</div>
+    <div class="tabs">
+      <button class="on" data-tab="items" data-t="tItems">Предметы</button>
+      <button data-tab="roles" data-t="tRoles">Персонажи</button>
+    </div>
+    <div id="tabItems">
+      <input id="search" autocomplete="off" data-tp="searchPh" placeholder="Поиск: название или ID">
+      <div class="list" id="results" style="margin-top:8px"></div>
+    </div>
+    <div id="tabRoles" class="hidden">
+      <div class="roles" id="roleGrid"></div>
+    </div>
+    <div class="sec-title" data-t="mailTitle">В письме</div>
+    <div class="list" id="cart"></div>
+    <button class="primary big" id="send" style="margin-top:12px" data-t="send">Отправить письмо</button>
+    <div class="msg" id="sendMsg"></div>
+  </div>
+</div>
+
+<script>
+const T = {
+  ru: {
+    sub: 'Приватный сервер', dlTitle: 'Скачать игру (Android)', dlText: 'Установите APK и запустите игру — она сама скачает остальные данные с этого сервера.',
+    dlBtn: 'Скачать APK', dlNone: 'APK ещё не готов — попросите владельца сервера собрать его.',
+    s1: 'Если игра уже стоит с другого источника (магазин, xapk) — сначала удалите её.',
+    s2: 'Откройте скачанный файл и разрешите установку из этого источника.',
+    s3: 'Запустите игру и нажмите Confirm — начнётся загрузка данных, лучше по Wi-Fi.',
+    loginTitle: 'Вход для выдачи предметов', loginText: 'Введите свой UID из игры (он в профиле). Мы пришлём код в игровую почту.',
+    uidPh: 'UID, например 10001', getCode: 'Получить код', codePh: 'Код из письма', login: 'Войти', logout: 'Выйти',
+    giftTitle: 'Выдать себе по почте', tItems: 'Предметы', tRoles: 'Персонажи', searchPh: 'Поиск: название или ID',
+    mailTitle: 'В письме', send: 'Отправить письмо', cartEmpty: 'Пока пусто — выберите предметы или персонажей выше.',
+    codeSentOn: 'Код отправлен в игровую почту — откройте почту в игре.', codeSentOff: 'Код отправлен — он появится в почте, когда вы зайдёте в игру.',
+    bad_uid: 'Введите UID числом.', no_player: 'Игрок с таким UID не найден.', wait: 'Код уже отправлен, новый можно запросить через минуту.',
+    too_many: 'Слишком много попыток, попробуйте позже.', code_expired: 'Код устарел — запросите новый.', bad_code: 'Неверный код.',
+    login401: 'Войдите заново.', sentOn: 'Письмо отправлено — откройте почту в игре и заберите подарки.', sentOff: 'Письмо отправлено — оно будет в почте, когда вы зайдёте в игру.',
+    empty: 'Добавьте хотя бы один предмет или персонажа.', too_big: 'Не больше 50 предметов и 50 персонажей в одном письме.', bad_items: 'Неверный предмет или количество.',
+    bad_roles: 'Этого персонажа нельзя выдать.', no_catalog: 'Сервер не смог прочитать список предметов.', net: 'Нет связи с сервером.',
+    nothing: 'Ничего не найдено.', remove: 'Убрать', lvl: 'ур.', role: 'Персонаж', mb: 'МБ', gb: 'ГБ',
+  },
+  en: {
+    sub: 'Private server', dlTitle: 'Download the game (Android)', dlText: 'Install the APK and launch the game — it will download the rest of the data from this server by itself.',
+    dlBtn: 'Download APK', dlNone: 'The APK is not ready yet — ask the server owner to build it.',
+    s1: 'If the game is already installed from another source (store, xapk), uninstall it first.',
+    s2: 'Open the downloaded file and allow installing from this source.',
+    s3: 'Launch the game and press Confirm — the data download starts, Wi-Fi is recommended.',
+    loginTitle: 'Sign in to send yourself items', loginText: 'Enter your in-game UID (it is in your profile). We will send a code to your in-game mail.',
+    uidPh: 'UID, e.g. 10001', getCode: 'Get code', codePh: 'Code from the mail', login: 'Sign in', logout: 'Sign out',
+    giftTitle: 'Send yourself by mail', tItems: 'Items', tRoles: 'Characters', searchPh: 'Search: name or ID',
+    mailTitle: 'In the mail', send: 'Send mail', cartEmpty: 'Empty for now — pick items or characters above.',
+    codeSentOn: 'The code was sent to your in-game mail — open the mail in the game.', codeSentOff: 'The code was sent — it will be in your mail when you enter the game.',
+    bad_uid: 'Enter the UID as a number.', no_player: 'No player with this UID.', wait: 'A code was already sent, you can request a new one in a minute.',
+    too_many: 'Too many attempts, try again later.', code_expired: 'The code has expired — request a new one.', bad_code: 'Wrong code.',
+    login401: 'Please sign in again.', sentOn: 'Mail sent — open the mail in the game and claim the gifts.', sentOff: 'Mail sent — it will be in your mail when you enter the game.',
+    empty: 'Add at least one item or character.', too_big: 'No more than 50 items and 50 characters in one mail.', bad_items: 'Wrong item or amount.',
+    bad_roles: 'This character cannot be sent.', no_catalog: 'The server could not read the item list.', net: 'No connection to the server.',
+    nothing: 'Nothing found.', remove: 'Remove', lvl: 'lv.', role: 'Character', mb: 'MB', gb: 'GB',
+  },
+};
+let LANG = localStorage.getItem('rwplang') || (/^ru/i.test(navigator.language) ? 'ru' : 'en');
+const t = k => (T[LANG] && T[LANG][k]) || T.ru[k] || k;
+const $ = s => document.querySelector(s);
+const esc = s => String(s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+function applyLang() {
+  document.documentElement.lang = LANG;
+  document.querySelectorAll('[data-t]').forEach(e => e.textContent = t(e.dataset.t));
+  document.querySelectorAll('[data-tp]').forEach(e => e.placeholder = t(e.dataset.tp));
+  $('#lang').textContent = LANG === 'ru' ? 'EN' : 'RU';
+  renderCart(); if (CAT) { renderResults(); renderRoles(); }
+  if (INFO) showInfo();
+}
+$('#lang').onclick = () => { LANG = LANG === 'ru' ? 'en' : 'ru'; localStorage.setItem('rwplang', LANG); applyLang(); };
+
+let TOKEN = localStorage.getItem('rwptoken') || '';
+async function api(p, body) {
+  let r;
+  try {
+    r = await fetch('/play/api/' + p, { method: body ? 'POST' : 'GET', headers: { 'Content-Type': 'application/json', ...(TOKEN ? { Authorization: 'Bearer ' + TOKEN } : {}) }, body: body ? JSON.stringify(body) : undefined });
+  } catch { throw new Error(t('net')); }
+  const j = await r.json().catch(() => ({ ok: false, error: 'net' }));
+  if (r.status === 401 && j.error === 'login') { setToken(''); showLogin(); throw new Error(t('login401')); }
+  if (!j.ok) throw new Error(t(j.error));
+  return j;
+}
+function setToken(v) { TOKEN = v; v ? localStorage.setItem('rwptoken', v) : localStorage.removeItem('rwptoken'); }
+function msg(el, text, kind) { el.textContent = text || ''; el.className = 'msg' + (kind ? ' ' + kind : ''); }
+const size = b => b >= 1073741824 ? (b / 1073741824).toFixed(1) + ' ' + t('gb') : Math.round(b / 1048576) + ' ' + t('mb');
+
+// ---------- скачать ----------
+let INFO = null;
+function showInfo() {
+  const has = !!(INFO && INFO.apk);
+  $('#dlBtn').classList.toggle('hidden', !has);
+  $('#dlNone').classList.toggle('hidden', has);
+  $('#dlSize').textContent = has ? '· ' + size(INFO.apk.size) : '';
+}
+api('info').then(j => { INFO = j; showInfo(); }).catch(() => {});
+
+// ---------- вход ----------
+function showLogin() { $('#loginCard').classList.remove('hidden'); $('#giftCard').classList.add('hidden'); }
+$('#getCode').onclick = async () => {
+  const b = $('#getCode'); b.disabled = true;
+  try {
+    const j = await api('code', { uid: +$('#uid').value.trim() });
+    $('#codeRow').classList.remove('hidden'); $('#code').focus();
+    msg($('#loginMsg'), t(j.online ? 'codeSentOn' : 'codeSentOff'), 'ok');
+  } catch (e) { msg($('#loginMsg'), e.message, 'err'); }
+  finally { b.disabled = false; }
+};
+$('#uid').onkeydown = e => { if (e.key === 'Enter') $('#getCode').click(); };
+$('#code').onkeydown = e => { if (e.key === 'Enter') $('#login').click(); };
+$('#login').onclick = async () => {
+  try {
+    const j = await api('login', { uid: +$('#uid').value.trim(), code: $('#code').value.trim() });
+    setToken(j.token); msg($('#loginMsg'), ''); $('#code').value = ''; $('#codeRow').classList.add('hidden');
+    await enter();
+  } catch (e) { msg($('#loginMsg'), e.message, 'err'); }
+};
+$('#logout').onclick = async () => { try { await api('logout', {}); } catch {} setToken(''); showLogin(); };
+
+let CAT = null;
+async function enter() {
+  const me = await api('me');
+  $('#meName').textContent = me.name || '—';
+  $('#meUid').textContent = `UID ${me.uid} · ${t('lvl')} ${me.level}`;
+  $('#loginCard').classList.add('hidden'); $('#giftCard').classList.remove('hidden');
+  if (!CAT) {
+    const c = await api('catalog');
+    CAT = { items: c.items, byId: new Map(c.items.map(i => [i[0], i])), roles: c.roles, roleById: new Map(c.roles.map(r => [r[0], r])) };
+  }
+  renderResults(); renderRoles(); renderCart();
+}
+
+// ---------- выбор ----------
+const cart = new Map();   // id предмета -> количество
+const roles = new Set();
+const icon = pic => pic ? `<img src="/play/img/items/${pic}.webp" alt="" loading="lazy" onerror="this.replaceWith(Object.assign(document.createElement('i'),{className:'nopic'}))">` : '<i class="nopic"></i>';
+function renderResults() {
+  if (!CAT) return;
+  const q = $('#search').value.trim().toLowerCase();
+  let list = CAT.items;
+  if (q) list = list.filter(i => String(i[0]) === q || i[1].toLowerCase().includes(q));
+  else list = list.filter(i => i[3] >= 5).concat(list.filter(i => i[3] < 5));
+  list = list.slice(0, 80);
+  $('#results').innerHTML = list.length ? list.map(i => `<div class="it"><span>${icon(i[4])}</span><div class="nm">${esc(i[1] || '?')}<small>ID ${i[0]}</small></div><button class="small" data-add="${i[0]}">+</button></div>`).join('')
+    : `<div class="cart-empty">${t('nothing')}</div>`;
+}
+$('#search').oninput = renderResults;
+$('#results').onclick = e => {
+  const b = e.target.closest('[data-add]'); if (!b) return;
+  const id = +b.dataset.add; cart.set(id, (cart.get(id) || 0) + 1); renderCart();
+};
+function renderRoles() {
+  if (!CAT) return;
+  $('#roleGrid').innerHTML = CAT.roles.map(r => `<div class="role r${r[3]}${roles.has(r[0]) ? ' on' : ''}" data-role="${r[0]}"><img src="/play/img/role_${r[0]}.png" alt="" loading="lazy" onerror="this.style.visibility='hidden'"><span>${esc(r[1].replace(/\$heroine\$/, 'Witch') || '?')}</span></div>`).join('');
+}
+$('#roleGrid').onclick = e => {
+  const d = e.target.closest('[data-role]'); if (!d) return;
+  const id = +d.dataset.role; roles.has(id) ? roles.delete(id) : roles.add(id);
+  d.classList.toggle('on', roles.has(id)); renderCart();
+};
+document.querySelectorAll('.tabs button').forEach(b => b.onclick = () => {
+  document.querySelectorAll('.tabs button').forEach(x => x.classList.toggle('on', x === b));
+  $('#tabItems').classList.toggle('hidden', b.dataset.tab !== 'items');
+  $('#tabRoles').classList.toggle('hidden', b.dataset.tab !== 'roles');
+});
+function renderCart() {
+  if (!CAT) return;
+  const rows = [];
+  for (const [id, n] of cart) {
+    const i = CAT.byId.get(id) || [id, '?', 0, 0, 0];
+    rows.push(`<div class="it"><span>${icon(i[4])}</span><div class="nm">${esc(i[1])}<small>ID ${id}</small></div><input type="number" min="1" value="${n}" data-n="${id}"><button class="small ghost" data-del="${id}" title="${t('remove')}">✕</button></div>`);
+  }
+  for (const id of roles) {
+    const r = CAT.roleById.get(id) || [id, '?'];
+    rows.push(`<div class="it"><img src="/play/img/role_${id}.png" alt=""><div class="nm">${esc(r[1].replace(/\$heroine\$/, 'Witch'))}<small>${t('role')}</small></div><button class="small ghost" data-delrole="${id}" title="${t('remove')}">✕</button></div>`);
+  }
+  $('#cart').innerHTML = rows.join('') || `<div class="cart-empty">${t('cartEmpty')}</div>`;
+}
+$('#cart').oninput = e => { const id = +e.target.dataset.n; if (id) cart.set(id, Math.max(1, Math.floor(+e.target.value) || 1)); };
+$('#cart').onclick = e => {
+  const d = e.target.closest('[data-del]'), r = e.target.closest('[data-delrole]');
+  if (d) { cart.delete(+d.dataset.del); renderCart(); }
+  if (r) { roles.delete(+r.dataset.delrole); renderCart(); renderRoles(); }
+};
+$('#send').onclick = async () => {
+  const b = $('#send'); b.disabled = true;
+  try {
+    const j = await api('mail', { items: [...cart], roles: [...roles] });
+    cart.clear(); roles.clear(); renderCart(); renderRoles();
+    msg($('#sendMsg'), t(j.online ? 'sentOn' : 'sentOff'), 'ok');
+  } catch (e) { msg($('#sendMsg'), e.message, 'err'); }
+  finally { b.disabled = false; }
+};
+
+applyLang();
+if (TOKEN) enter().catch(e => { msg($('#loginMsg'), e.message, 'err'); showLogin(); });
+</script>
+</body>
+</html>

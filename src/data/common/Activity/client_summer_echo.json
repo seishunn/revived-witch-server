@@ -1,0 +1,3649 @@
+{
+ "functions": [
+  {
+   "id": 46001101,
+   "type": 1,
+   "tagName": 702276,
+   "destribeTextID": 702474,
+   "condition": 0,
+   "sectionID": 1,
+   "levelID": 0
+  },
+  {
+   "id": 46001102,
+   "type": 1,
+   "tagName": 702277,
+   "destribeTextID": 702475,
+   "condition": 46001201,
+   "sectionID": 3,
+   "levelID": 0
+  },
+  {
+   "id": 46001103,
+   "type": 1,
+   "tagName": 702278,
+   "destribeTextID": 702476,
+   "condition": 46001202,
+   "sectionID": 5,
+   "levelID": 0
+  },
+  {
+   "id": 46001104,
+   "type": 1,
+   "tagName": 702279,
+   "destribeTextID": 702477,
+   "condition": 46001203,
+   "sectionID": 7,
+   "levelID": 0
+  },
+  {
+   "id": 46001105,
+   "type": 1,
+   "tagName": 702280,
+   "destribeTextID": 702478,
+   "condition": 46001204,
+   "sectionID": 9,
+   "levelID": 0
+  },
+  {
+   "id": 46001106,
+   "type": 1,
+   "tagName": 702281,
+   "destribeTextID": 702479,
+   "condition": 46001205,
+   "sectionID": 11,
+   "levelID": 0
+  },
+  {
+   "id": 46001107,
+   "type": 1,
+   "tagName": 702282,
+   "destribeTextID": 702480,
+   "condition": 46001206,
+   "sectionID": 13,
+   "levelID": 0
+  },
+  {
+   "id": 46001108,
+   "type": 1,
+   "tagName": 702283,
+   "destribeTextID": 702481,
+   "condition": 46001207,
+   "sectionID": 15,
+   "levelID": 0
+  },
+  {
+   "id": 46001201,
+   "type": 2,
+   "tagName": 702284,
+   "destribeTextID": 702482,
+   "condition": 46001101,
+   "sectionID": 2,
+   "levelID": 20101
+  },
+  {
+   "id": 46001202,
+   "type": 2,
+   "tagName": 702285,
+   "destribeTextID": 702465,
+   "condition": 46001102,
+   "sectionID": 4,
+   "levelID": 20201
+  },
+  {
+   "id": 46001203,
+   "type": 2,
+   "tagName": 702286,
+   "destribeTextID": 702466,
+   "condition": 46001103,
+   "sectionID": 6,
+   "levelID": 20301
+  },
+  {
+   "id": 46001204,
+   "type": 2,
+   "tagName": 702287,
+   "destribeTextID": 702467,
+   "condition": 46001104,
+   "sectionID": 8,
+   "levelID": 20401
+  },
+  {
+   "id": 46001205,
+   "type": 2,
+   "tagName": 702288,
+   "destribeTextID": 702468,
+   "condition": 46001105,
+   "sectionID": 10,
+   "levelID": 20501
+  },
+  {
+   "id": 46001206,
+   "type": 2,
+   "tagName": 702289,
+   "destribeTextID": 702469,
+   "condition": 46001106,
+   "sectionID": 12,
+   "levelID": 20601
+  },
+  {
+   "id": 46001207,
+   "type": 2,
+   "tagName": 702290,
+   "destribeTextID": 702470,
+   "condition": 46001107,
+   "sectionID": 14,
+   "levelID": 20701
+  },
+  {
+   "id": 46001208,
+   "type": 2,
+   "tagName": 702291,
+   "destribeTextID": 702471,
+   "condition": 46001108,
+   "sectionID": 16,
+   "levelID": 20801
+  },
+  {
+   "id": 46001301,
+   "type": 3,
+   "tagName": 702292,
+   "destribeTextID": 702472,
+   "condition": 46001203,
+   "sectionID": 0,
+   "levelID": 30101
+  },
+  {
+   "id": 46001302,
+   "type": 3,
+   "tagName": 702298,
+   "destribeTextID": 702472,
+   "condition": 46001301,
+   "sectionID": 0,
+   "levelID": 30201
+  },
+  {
+   "id": 46001303,
+   "type": 3,
+   "tagName": 702299,
+   "destribeTextID": 702472,
+   "condition": 46001302,
+   "sectionID": 0,
+   "levelID": 30301
+  },
+  {
+   "id": 46001304,
+   "type": 3,
+   "tagName": 702300,
+   "destribeTextID": 702472,
+   "condition": 46001303,
+   "sectionID": 0,
+   "levelID": 30401
+  },
+  {
+   "id": 46001305,
+   "type": 3,
+   "tagName": 702301,
+   "destribeTextID": 702472,
+   "condition": 46001304,
+   "sectionID": 0,
+   "levelID": 30501
+  },
+  {
+   "id": 46001306,
+   "type": 3,
+   "tagName": 702293,
+   "destribeTextID": 702473,
+   "condition": 46001208,
+   "sectionID": 0,
+   "levelID": 30601
+  },
+  {
+   "id": 46001307,
+   "type": 3,
+   "tagName": 702303,
+   "destribeTextID": 702473,
+   "condition": 46001306,
+   "sectionID": 0,
+   "levelID": 30701
+  },
+  {
+   "id": 46001308,
+   "type": 3,
+   "tagName": 702304,
+   "destribeTextID": 702473,
+   "condition": 46001307,
+   "sectionID": 0,
+   "levelID": 30801
+  },
+  {
+   "id": 46001309,
+   "type": 3,
+   "tagName": 702305,
+   "destribeTextID": 702473,
+   "condition": 46001308,
+   "sectionID": 0,
+   "levelID": 30901
+  },
+  {
+   "id": 46001310,
+   "type": 3,
+   "tagName": 702306,
+   "destribeTextID": 702473,
+   "condition": 46001309,
+   "sectionID": 0,
+   "levelID": 31001
+  },
+  {
+   "id": 46001401,
+   "type": 4,
+   "tagName": 702294,
+   "destribeTextID": 702294,
+   "condition": 46001203,
+   "sectionID": 0,
+   "levelID": 52
+  },
+  {
+   "id": 46001402,
+   "type": 4,
+   "tagName": 702294,
+   "destribeTextID": 702294,
+   "condition": 46001203,
+   "sectionID": 0,
+   "levelID": 53
+  },
+  {
+   "id": 46001501,
+   "type": 5,
+   "tagName": 702295,
+   "destribeTextID": 702295,
+   "condition": 46001101,
+   "sectionID": 0,
+   "levelID": 0
+  },
+  {
+   "id": 46001601,
+   "type": 6,
+   "tagName": 702296,
+   "destribeTextID": 702296,
+   "condition": 46001208,
+   "sectionID": 17,
+   "levelID": 60101
+  },
+  {
+   "id": 46001602,
+   "type": 6,
+   "tagName": 702296,
+   "destribeTextID": 702296,
+   "condition": 46001208,
+   "sectionID": 0,
+   "levelID": 62021
+  },
+  {
+   "id": 46001603,
+   "type": 6,
+   "tagName": 702296,
+   "destribeTextID": 702296,
+   "condition": 46001208,
+   "sectionID": 0,
+   "levelID": 60301
+  },
+  {
+   "id": 46001604,
+   "type": 6,
+   "tagName": 702296,
+   "destribeTextID": 702296,
+   "condition": 46001208,
+   "sectionID": 0,
+   "levelID": 60401
+  },
+  {
+   "id": 46001605,
+   "type": 6,
+   "tagName": 702296,
+   "destribeTextID": 702296,
+   "condition": 46001208,
+   "sectionID": 19,
+   "levelID": 60501
+  }
+ ],
+ "lands": [
+  {
+   "id": 2,
+   "shapeType": 1,
+   "functionList": "",
+   "landCoordinate": "11,-7",
+   "timeCondition": "",
+   "fogPrefabName": ""
+  },
+  {
+   "id": 3,
+   "shapeType": 1,
+   "functionList": "",
+   "landCoordinate": "17,-4",
+   "timeCondition": "",
+   "fogPrefabName": "Sence_TX_beach2_2"
+  },
+  {
+   "id": 4,
+   "shapeType": 1,
+   "functionList": "",
+   "landCoordinate": "14,-5",
+   "timeCondition": "",
+   "fogPrefabName": ""
+  },
+  {
+   "id": 5,
+   "shapeType": 1,
+   "functionList": "",
+   "landCoordinate": "-2,5",
+   "timeCondition": "",
+   "fogPrefabName": ""
+  },
+  {
+   "id": 6,
+   "shapeType": 1,
+   "functionList": "",
+   "landCoordinate": "-1,9",
+   "timeCondition": "",
+   "fogPrefabName": ""
+  },
+  {
+   "id": 12,
+   "shapeType": 1,
+   "functionList": "46001501",
+   "landCoordinate": "-1,4",
+   "timeCondition": "",
+   "fogPrefabName": ""
+  },
+  {
+   "id": 15,
+   "shapeType": 1,
+   "functionList": "46001306,46001307,46001308,46001309,46001310",
+   "landCoordinate": "20,-2",
+   "timeCondition": "2022-10-04 04:00:00",
+   "fogPrefabName": "Sence_TX_beach2_2"
+  },
+  {
+   "id": 17,
+   "shapeType": 1,
+   "functionList": "46001401,46001402",
+   "landCoordinate": "4,-2",
+   "timeCondition": "",
+   "fogPrefabName": "Sence_TX_beach2_2"
+  },
+  {
+   "id": 18,
+   "shapeType": 1,
+   "functionList": "46001601",
+   "landCoordinate": "15,-8",
+   "timeCondition": "2022-10-04 04:00:00",
+   "fogPrefabName": "Sence_TX_beach2_2"
+  },
+  {
+   "id": 21,
+   "shapeType": 1,
+   "functionList": "46001301,46001302,46001303,46001304,46001305",
+   "landCoordinate": "6,-2",
+   "timeCondition": "",
+   "fogPrefabName": ""
+  },
+  {
+   "id": 22,
+   "shapeType": 1,
+   "functionList": "",
+   "landCoordinate": "11,5",
+   "timeCondition": "",
+   "fogPrefabName": ""
+  },
+  {
+   "id": 24,
+   "shapeType": 1,
+   "functionList": "",
+   "landCoordinate": "2,5",
+   "timeCondition": "",
+   "fogPrefabName": "Sence_TX_beach2_2"
+  },
+  {
+   "id": 26,
+   "shapeType": 1,
+   "functionList": "",
+   "landCoordinate": "9,6",
+   "timeCondition": "",
+   "fogPrefabName": "Sence_TX_beach2_2"
+  },
+  {
+   "id": 27,
+   "shapeType": 1,
+   "functionList": "",
+   "landCoordinate": "10,4",
+   "timeCondition": "",
+   "fogPrefabName": ""
+  },
+  {
+   "id": 28,
+   "shapeType": 1,
+   "functionList": "",
+   "landCoordinate": "6,-9",
+   "timeCondition": "",
+   "fogPrefabName": ""
+  },
+  {
+   "id": 29,
+   "shapeType": 1,
+   "functionList": "",
+   "landCoordinate": "7,6",
+   "timeCondition": "",
+   "fogPrefabName": "Sence_TX_beach2_2"
+  },
+  {
+   "id": 30,
+   "shapeType": 1,
+   "functionList": "",
+   "landCoordinate": "5,-8",
+   "timeCondition": "",
+   "fogPrefabName": ""
+  },
+  {
+   "id": 31,
+   "shapeType": 1,
+   "functionList": "",
+   "landCoordinate": "11,6",
+   "timeCondition": "",
+   "fogPrefabName": ""
+  },
+  {
+   "id": 32,
+   "shapeType": 1,
+   "functionList": "",
+   "landCoordinate": "5,5",
+   "timeCondition": "",
+   "fogPrefabName": ""
+  },
+  {
+   "id": 33,
+   "shapeType": 1,
+   "functionList": "",
+   "landCoordinate": "-1,1",
+   "timeCondition": "",
+   "fogPrefabName": ""
+  },
+  {
+   "id": 34,
+   "shapeType": 1,
+   "functionList": "",
+   "landCoordinate": "6,7",
+   "timeCondition": "",
+   "fogPrefabName": ""
+  },
+  {
+   "id": 35,
+   "shapeType": 1,
+   "functionList": "",
+   "landCoordinate": "4,5",
+   "timeCondition": "",
+   "fogPrefabName": "Sence_TX_beach2_2"
+  },
+  {
+   "id": 36,
+   "shapeType": 1,
+   "functionList": "",
+   "landCoordinate": "12,5",
+   "timeCondition": "",
+   "fogPrefabName": ""
+  },
+  {
+   "id": 37,
+   "shapeType": 1,
+   "functionList": "",
+   "landCoordinate": "-5,5",
+   "timeCondition": "",
+   "fogPrefabName": ""
+  },
+  {
+   "id": 38,
+   "shapeType": 1,
+   "functionList": "",
+   "landCoordinate": "8,5",
+   "timeCondition": "",
+   "fogPrefabName": ""
+  },
+  {
+   "id": 39,
+   "shapeType": 1,
+   "functionList": "",
+   "landCoordinate": "0,10",
+   "timeCondition": "",
+   "fogPrefabName": ""
+  },
+  {
+   "id": 40,
+   "shapeType": 1,
+   "functionList": "",
+   "landCoordinate": "4,7",
+   "timeCondition": "",
+   "fogPrefabName": ""
+  },
+  {
+   "id": 41,
+   "shapeType": 1,
+   "functionList": "",
+   "landCoordinate": "6,6",
+   "timeCondition": "",
+   "fogPrefabName": ""
+  },
+  {
+   "id": 42,
+   "shapeType": 1,
+   "functionList": "",
+   "landCoordinate": "5,7",
+   "timeCondition": "",
+   "fogPrefabName": ""
+  },
+  {
+   "id": 43,
+   "shapeType": 1,
+   "functionList": "",
+   "landCoordinate": "10,5",
+   "timeCondition": "",
+   "fogPrefabName": ""
+  },
+  {
+   "id": 44,
+   "shapeType": 1,
+   "functionList": "46001107",
+   "landCoordinate": "14,-3",
+   "timeCondition": "",
+   "fogPrefabName": ""
+  },
+  {
+   "id": 45,
+   "shapeType": 1,
+   "functionList": "",
+   "landCoordinate": "5,-4",
+   "timeCondition": "",
+   "fogPrefabName": ""
+  },
+  {
+   "id": 46,
+   "shapeType": 1,
+   "functionList": "",
+   "landCoordinate": "13,-3",
+   "timeCondition": "",
+   "fogPrefabName": ""
+  },
+  {
+   "id": 47,
+   "shapeType": 1,
+   "functionList": "",
+   "landCoordinate": "10,-5",
+   "timeCondition": "",
+   "fogPrefabName": ""
+  },
+  {
+   "id": 48,
+   "shapeType": 1,
+   "functionList": "",
+   "landCoordinate": "14,-4",
+   "timeCondition": "",
+   "fogPrefabName": ""
+  },
+  {
+   "id": 49,
+   "shapeType": 1,
+   "functionList": "",
+   "landCoordinate": "2,-4",
+   "timeCondition": "",
+   "fogPrefabName": "Sence_TX_beach2_2"
+  },
+  {
+   "id": 50,
+   "shapeType": 1,
+   "functionList": "",
+   "landCoordinate": "11,-2",
+   "timeCondition": "",
+   "fogPrefabName": ""
+  },
+  {
+   "id": 51,
+   "shapeType": 1,
+   "functionList": "",
+   "landCoordinate": "9,-4",
+   "timeCondition": "",
+   "fogPrefabName": "Sence_TX_beach2_2"
+  },
+  {
+   "id": 52,
+   "shapeType": 1,
+   "functionList": "",
+   "landCoordinate": "11,-3",
+   "timeCondition": "",
+   "fogPrefabName": ""
+  },
+  {
+   "id": 53,
+   "shapeType": 1,
+   "functionList": "",
+   "landCoordinate": "1,-2",
+   "timeCondition": "",
+   "fogPrefabName": ""
+  },
+  {
+   "id": 54,
+   "shapeType": 1,
+   "functionList": "",
+   "landCoordinate": "4,-5",
+   "timeCondition": "",
+   "fogPrefabName": ""
+  },
+  {
+   "id": 55,
+   "shapeType": 1,
+   "functionList": "",
+   "landCoordinate": "9,-3",
+   "timeCondition": "",
+   "fogPrefabName": ""
+  },
+  {
+   "id": 56,
+   "shapeType": 1,
+   "functionList": "",
+   "landCoordinate": "9,-5",
+   "timeCondition": "",
+   "fogPrefabName": ""
+  },
+  {
+   "id": 57,
+   "shapeType": 1,
+   "functionList": "",
+   "landCoordinate": "5,-5",
+   "timeCondition": "",
+   "fogPrefabName": ""
+  },
+  {
+   "id": 58,
+   "shapeType": 1,
+   "functionList": "",
+   "landCoordinate": "2,-2",
+   "timeCondition": "",
+   "fogPrefabName": ""
+  },
+  {
+   "id": 59,
+   "shapeType": 1,
+   "functionList": "",
+   "landCoordinate": "1,-1",
+   "timeCondition": "",
+   "fogPrefabName": ""
+  },
+  {
+   "id": 60,
+   "shapeType": 1,
+   "functionList": "",
+   "landCoordinate": "16,-4",
+   "timeCondition": "",
+   "fogPrefabName": ""
+  },
+  {
+   "id": 61,
+   "shapeType": 1,
+   "functionList": "46001203",
+   "landCoordinate": "3,-3",
+   "timeCondition": "",
+   "fogPrefabName": ""
+  },
+  {
+   "id": 62,
+   "shapeType": 1,
+   "functionList": "",
+   "landCoordinate": "13,-7",
+   "timeCondition": "",
+   "fogPrefabName": ""
+  },
+  {
+   "id": 63,
+   "shapeType": 1,
+   "functionList": "46001204",
+   "landCoordinate": "10,-4",
+   "timeCondition": "",
+   "fogPrefabName": ""
+  },
+  {
+   "id": 64,
+   "shapeType": 1,
+   "functionList": "",
+   "landCoordinate": "2,-3",
+   "timeCondition": "",
+   "fogPrefabName": ""
+  },
+  {
+   "id": 65,
+   "shapeType": 1,
+   "functionList": "",
+   "landCoordinate": "4,-3",
+   "timeCondition": "",
+   "fogPrefabName": ""
+  },
+  {
+   "id": 66,
+   "shapeType": 1,
+   "functionList": "",
+   "landCoordinate": "12,-6",
+   "timeCondition": "",
+   "fogPrefabName": "Sence_TX_beach2_2"
+  },
+  {
+   "id": 67,
+   "shapeType": 1,
+   "functionList": "46001206",
+   "landCoordinate": "14,-2",
+   "timeCondition": "",
+   "fogPrefabName": "Sence_TX_beach2_2"
+  },
+  {
+   "id": 68,
+   "shapeType": 1,
+   "functionList": "",
+   "landCoordinate": "15,-3",
+   "timeCondition": "",
+   "fogPrefabName": ""
+  },
+  {
+   "id": 69,
+   "shapeType": 1,
+   "functionList": "",
+   "landCoordinate": "11,-6",
+   "timeCondition": "",
+   "fogPrefabName": ""
+  },
+  {
+   "id": 70,
+   "shapeType": 1,
+   "functionList": "",
+   "landCoordinate": "13,-4",
+   "timeCondition": "",
+   "fogPrefabName": ""
+  },
+  {
+   "id": 71,
+   "shapeType": 1,
+   "functionList": "",
+   "landCoordinate": "22,-2",
+   "timeCondition": "",
+   "fogPrefabName": ""
+  },
+  {
+   "id": 72,
+   "shapeType": 1,
+   "functionList": "",
+   "landCoordinate": "15,-4",
+   "timeCondition": "",
+   "fogPrefabName": ""
+  },
+  {
+   "id": 73,
+   "shapeType": 1,
+   "functionList": "",
+   "landCoordinate": "8,-4",
+   "timeCondition": "",
+   "fogPrefabName": ""
+  },
+  {
+   "id": 74,
+   "shapeType": 1,
+   "functionList": "",
+   "landCoordinate": "2,3",
+   "timeCondition": "",
+   "fogPrefabName": ""
+  },
+  {
+   "id": 75,
+   "shapeType": 1,
+   "functionList": "",
+   "landCoordinate": "1,4",
+   "timeCondition": "",
+   "fogPrefabName": ""
+  },
+  {
+   "id": 76,
+   "shapeType": 1,
+   "functionList": "",
+   "landCoordinate": "0,-2",
+   "timeCondition": "",
+   "fogPrefabName": ""
+  },
+  {
+   "id": 77,
+   "shapeType": 1,
+   "functionList": "",
+   "landCoordinate": "2,1",
+   "timeCondition": "",
+   "fogPrefabName": ""
+  },
+  {
+   "id": 78,
+   "shapeType": 1,
+   "functionList": "",
+   "landCoordinate": "8,-5",
+   "timeCondition": "",
+   "fogPrefabName": ""
+  },
+  {
+   "id": 79,
+   "shapeType": 1,
+   "functionList": "",
+   "landCoordinate": "18,1",
+   "timeCondition": "",
+   "fogPrefabName": ""
+  },
+  {
+   "id": 80,
+   "shapeType": 1,
+   "functionList": "46001104",
+   "landCoordinate": "7,-4",
+   "timeCondition": "",
+   "fogPrefabName": "Sence_TX_beach2_2"
+  },
+  {
+   "id": 81,
+   "shapeType": 1,
+   "functionList": "46001103",
+   "landCoordinate": "0,-1",
+   "timeCondition": "",
+   "fogPrefabName": "Sence_TX_beach2_2"
+  },
+  {
+   "id": 82,
+   "shapeType": 1,
+   "functionList": "",
+   "landCoordinate": "16,1",
+   "timeCondition": "",
+   "fogPrefabName": ""
+  },
+  {
+   "id": 83,
+   "shapeType": 1,
+   "functionList": "",
+   "landCoordinate": "-1,-1",
+   "timeCondition": "",
+   "fogPrefabName": ""
+  },
+  {
+   "id": 84,
+   "shapeType": 1,
+   "functionList": "",
+   "landCoordinate": "0,0",
+   "timeCondition": "",
+   "fogPrefabName": ""
+  },
+  {
+   "id": 85,
+   "shapeType": 1,
+   "functionList": "",
+   "landCoordinate": "14,0",
+   "timeCondition": "",
+   "fogPrefabName": ""
+  },
+  {
+   "id": 86,
+   "shapeType": 1,
+   "functionList": "",
+   "landCoordinate": "17,1",
+   "timeCondition": "",
+   "fogPrefabName": "Sence_TX_beach2_2"
+  },
+  {
+   "id": 87,
+   "shapeType": 1,
+   "functionList": "",
+   "landCoordinate": "6,-8",
+   "timeCondition": "",
+   "fogPrefabName": ""
+  },
+  {
+   "id": 88,
+   "shapeType": 1,
+   "functionList": "",
+   "landCoordinate": "3,0",
+   "timeCondition": "",
+   "fogPrefabName": ""
+  },
+  {
+   "id": 90,
+   "shapeType": 1,
+   "functionList": "",
+   "landCoordinate": "-1,3",
+   "timeCondition": "",
+   "fogPrefabName": ""
+  },
+  {
+   "id": 91,
+   "shapeType": 1,
+   "functionList": "46001201",
+   "landCoordinate": "-1,7",
+   "timeCondition": "",
+   "fogPrefabName": ""
+  },
+  {
+   "id": 93,
+   "shapeType": 1,
+   "functionList": "",
+   "landCoordinate": "10,6",
+   "timeCondition": "",
+   "fogPrefabName": ""
+  },
+  {
+   "id": 94,
+   "shapeType": 1,
+   "functionList": "",
+   "landCoordinate": "19,2",
+   "timeCondition": "",
+   "fogPrefabName": ""
+  },
+  {
+   "id": 95,
+   "shapeType": 1,
+   "functionList": "",
+   "landCoordinate": "7,5",
+   "timeCondition": "",
+   "fogPrefabName": ""
+  },
+  {
+   "id": 96,
+   "shapeType": 1,
+   "functionList": "",
+   "landCoordinate": "-6,6",
+   "timeCondition": "",
+   "fogPrefabName": ""
+  },
+  {
+   "id": 98,
+   "shapeType": 1,
+   "functionList": "",
+   "landCoordinate": "-2,2",
+   "timeCondition": "",
+   "fogPrefabName": ""
+  },
+  {
+   "id": 99,
+   "shapeType": 1,
+   "functionList": "",
+   "landCoordinate": "15,7",
+   "timeCondition": "",
+   "fogPrefabName": ""
+  },
+  {
+   "id": 100,
+   "shapeType": 1,
+   "functionList": "",
+   "landCoordinate": "4,6",
+   "timeCondition": "",
+   "fogPrefabName": ""
+  },
+  {
+   "id": 101,
+   "shapeType": 1,
+   "functionList": "",
+   "landCoordinate": "3,6",
+   "timeCondition": "",
+   "fogPrefabName": ""
+  },
+  {
+   "id": 102,
+   "shapeType": 1,
+   "functionList": "",
+   "landCoordinate": "7,-9",
+   "timeCondition": "",
+   "fogPrefabName": ""
+  },
+  {
+   "id": 103,
+   "shapeType": 1,
+   "functionList": "",
+   "landCoordinate": "1,-3",
+   "timeCondition": "",
+   "fogPrefabName": ""
+  },
+  {
+   "id": 104,
+   "shapeType": 1,
+   "functionList": "",
+   "landCoordinate": "23,-11",
+   "timeCondition": "",
+   "fogPrefabName": ""
+  },
+  {
+   "id": 105,
+   "shapeType": 1,
+   "functionList": "",
+   "landCoordinate": "20,1",
+   "timeCondition": "",
+   "fogPrefabName": ""
+  },
+  {
+   "id": 106,
+   "shapeType": 1,
+   "functionList": "",
+   "landCoordinate": "16,2",
+   "timeCondition": "",
+   "fogPrefabName": ""
+  },
+  {
+   "id": 107,
+   "shapeType": 1,
+   "functionList": "",
+   "landCoordinate": "12,4",
+   "timeCondition": "",
+   "fogPrefabName": ""
+  },
+  {
+   "id": 108,
+   "shapeType": 1,
+   "functionList": "",
+   "landCoordinate": "13,7",
+   "timeCondition": "",
+   "fogPrefabName": ""
+  },
+  {
+   "id": 109,
+   "shapeType": 1,
+   "functionList": "",
+   "landCoordinate": "-3,3",
+   "timeCondition": "",
+   "fogPrefabName": ""
+  },
+  {
+   "id": 110,
+   "shapeType": 1,
+   "functionList": "",
+   "landCoordinate": "16,3",
+   "timeCondition": "",
+   "fogPrefabName": ""
+  },
+  {
+   "id": 111,
+   "shapeType": 1,
+   "functionList": "",
+   "landCoordinate": "-1,0",
+   "timeCondition": "",
+   "fogPrefabName": ""
+  },
+  {
+   "id": 112,
+   "shapeType": 1,
+   "functionList": "",
+   "landCoordinate": "13,8",
+   "timeCondition": "",
+   "fogPrefabName": ""
+  },
+  {
+   "id": 113,
+   "shapeType": 1,
+   "functionList": "",
+   "landCoordinate": "12,3",
+   "timeCondition": "",
+   "fogPrefabName": ""
+  },
+  {
+   "id": 114,
+   "shapeType": 1,
+   "functionList": "",
+   "landCoordinate": "-2,7",
+   "timeCondition": "",
+   "fogPrefabName": ""
+  },
+  {
+   "id": 116,
+   "shapeType": 1,
+   "functionList": "",
+   "landCoordinate": "21,0",
+   "timeCondition": "",
+   "fogPrefabName": ""
+  },
+  {
+   "id": 117,
+   "shapeType": 1,
+   "functionList": "",
+   "landCoordinate": "6,5",
+   "timeCondition": "",
+   "fogPrefabName": "Sence_TX_beach2_2"
+  },
+  {
+   "id": 119,
+   "shapeType": 1,
+   "functionList": "",
+   "landCoordinate": "9,5",
+   "timeCondition": "",
+   "fogPrefabName": ""
+  },
+  {
+   "id": 120,
+   "shapeType": 1,
+   "functionList": "",
+   "landCoordinate": "14,9",
+   "timeCondition": "",
+   "fogPrefabName": ""
+  },
+  {
+   "id": 121,
+   "shapeType": 1,
+   "functionList": "",
+   "landCoordinate": "-2,0",
+   "timeCondition": "",
+   "fogPrefabName": ""
+  },
+  {
+   "id": 123,
+   "shapeType": 1,
+   "functionList": "",
+   "landCoordinate": "12,8",
+   "timeCondition": "",
+   "fogPrefabName": ""
+  },
+  {
+   "id": 127,
+   "shapeType": 1,
+   "functionList": "",
+   "landCoordinate": "15,1",
+   "timeCondition": "",
+   "fogPrefabName": ""
+  },
+  {
+   "id": 128,
+   "shapeType": 1,
+   "functionList": "",
+   "landCoordinate": "17,3",
+   "timeCondition": "",
+   "fogPrefabName": ""
+  },
+  {
+   "id": 129,
+   "shapeType": 1,
+   "functionList": "",
+   "landCoordinate": "-2,1",
+   "timeCondition": "",
+   "fogPrefabName": ""
+  },
+  {
+   "id": 130,
+   "shapeType": 1,
+   "functionList": "",
+   "landCoordinate": "12,9",
+   "timeCondition": "",
+   "fogPrefabName": ""
+  },
+  {
+   "id": 131,
+   "shapeType": 1,
+   "functionList": "",
+   "landCoordinate": "-3,6",
+   "timeCondition": "",
+   "fogPrefabName": ""
+  },
+  {
+   "id": 132,
+   "shapeType": 1,
+   "functionList": "",
+   "landCoordinate": "2,6",
+   "timeCondition": "",
+   "fogPrefabName": ""
+  },
+  {
+   "id": 134,
+   "shapeType": 1,
+   "functionList": "",
+   "landCoordinate": "-3,8",
+   "timeCondition": "",
+   "fogPrefabName": ""
+  },
+  {
+   "id": 135,
+   "shapeType": 1,
+   "functionList": "",
+   "landCoordinate": "-2,8",
+   "timeCondition": "",
+   "fogPrefabName": ""
+  },
+  {
+   "id": 136,
+   "shapeType": 1,
+   "functionList": "",
+   "landCoordinate": "16,-5",
+   "timeCondition": "",
+   "fogPrefabName": ""
+  },
+  {
+   "id": 137,
+   "shapeType": 1,
+   "functionList": "",
+   "landCoordinate": "5,-9",
+   "timeCondition": "",
+   "fogPrefabName": ""
+  },
+  {
+   "id": 138,
+   "shapeType": 1,
+   "functionList": "",
+   "landCoordinate": "11,1",
+   "timeCondition": "",
+   "fogPrefabName": "Sence_TX_beach2_2"
+  },
+  {
+   "id": 139,
+   "shapeType": 1,
+   "functionList": "",
+   "landCoordinate": "4,-8",
+   "timeCondition": "",
+   "fogPrefabName": ""
+  },
+  {
+   "id": 140,
+   "shapeType": 1,
+   "functionList": "",
+   "landCoordinate": "2,-1",
+   "timeCondition": "",
+   "fogPrefabName": "Sence_TX_beach2_2"
+  },
+  {
+   "id": 141,
+   "shapeType": 1,
+   "functionList": "",
+   "landCoordinate": "22,-11",
+   "timeCondition": "",
+   "fogPrefabName": ""
+  },
+  {
+   "id": 143,
+   "shapeType": 1,
+   "functionList": "",
+   "landCoordinate": "18,-1",
+   "timeCondition": "",
+   "fogPrefabName": ""
+  },
+  {
+   "id": 144,
+   "shapeType": 1,
+   "functionList": "",
+   "landCoordinate": "18,0",
+   "timeCondition": "",
+   "fogPrefabName": ""
+  },
+  {
+   "id": 145,
+   "shapeType": 1,
+   "functionList": "",
+   "landCoordinate": "12,-7",
+   "timeCondition": "",
+   "fogPrefabName": ""
+  },
+  {
+   "id": 146,
+   "shapeType": 1,
+   "functionList": "",
+   "landCoordinate": "10,-3",
+   "timeCondition": "",
+   "fogPrefabName": ""
+  },
+  {
+   "id": 147,
+   "shapeType": 1,
+   "functionList": "",
+   "landCoordinate": "8,-3",
+   "timeCondition": "",
+   "fogPrefabName": ""
+  },
+  {
+   "id": 148,
+   "shapeType": 1,
+   "functionList": "",
+   "landCoordinate": "12,-5",
+   "timeCondition": "",
+   "fogPrefabName": ""
+  },
+  {
+   "id": 149,
+   "shapeType": 1,
+   "functionList": "",
+   "landCoordinate": "14,-8",
+   "timeCondition": "",
+   "fogPrefabName": ""
+  },
+  {
+   "id": 150,
+   "shapeType": 1,
+   "functionList": "",
+   "landCoordinate": "12,-3",
+   "timeCondition": "",
+   "fogPrefabName": ""
+  },
+  {
+   "id": 151,
+   "shapeType": 1,
+   "functionList": "",
+   "landCoordinate": "3,-4",
+   "timeCondition": "",
+   "fogPrefabName": ""
+  },
+  {
+   "id": 152,
+   "shapeType": 1,
+   "functionList": "",
+   "landCoordinate": "10,2",
+   "timeCondition": "",
+   "fogPrefabName": ""
+  },
+  {
+   "id": 153,
+   "shapeType": 1,
+   "functionList": "",
+   "landCoordinate": "11,-4",
+   "timeCondition": "",
+   "fogPrefabName": "Sence_TX_beach2_2"
+  },
+  {
+   "id": 154,
+   "shapeType": 1,
+   "functionList": "",
+   "landCoordinate": "12,-4",
+   "timeCondition": "",
+   "fogPrefabName": ""
+  },
+  {
+   "id": 155,
+   "shapeType": 1,
+   "functionList": "",
+   "landCoordinate": "13,-5",
+   "timeCondition": "",
+   "fogPrefabName": "Sence_TX_beach2_2"
+  },
+  {
+   "id": 156,
+   "shapeType": 1,
+   "functionList": "",
+   "landCoordinate": "4,-4",
+   "timeCondition": "",
+   "fogPrefabName": "Sence_TX_beach2_2"
+  },
+  {
+   "id": 157,
+   "shapeType": 1,
+   "functionList": "",
+   "landCoordinate": "13,-6",
+   "timeCondition": "",
+   "fogPrefabName": ""
+  },
+  {
+   "id": 158,
+   "shapeType": 1,
+   "functionList": "",
+   "landCoordinate": "1,0",
+   "timeCondition": "",
+   "fogPrefabName": ""
+  },
+  {
+   "id": 160,
+   "shapeType": 1,
+   "functionList": "",
+   "landCoordinate": "3,-2",
+   "timeCondition": "",
+   "fogPrefabName": ""
+  },
+  {
+   "id": 161,
+   "shapeType": 1,
+   "functionList": "",
+   "landCoordinate": "17,0",
+   "timeCondition": "",
+   "fogPrefabName": ""
+  },
+  {
+   "id": 162,
+   "shapeType": 1,
+   "functionList": "",
+   "landCoordinate": "7,-3",
+   "timeCondition": "",
+   "fogPrefabName": ""
+  },
+  {
+   "id": 163,
+   "shapeType": 1,
+   "functionList": "",
+   "landCoordinate": "11,-5",
+   "timeCondition": "",
+   "fogPrefabName": ""
+  },
+  {
+   "id": 165,
+   "shapeType": 1,
+   "functionList": "",
+   "landCoordinate": "15,-5",
+   "timeCondition": "",
+   "fogPrefabName": "Sence_TX_beach2_2"
+  },
+  {
+   "id": 166,
+   "shapeType": 1,
+   "functionList": "",
+   "landCoordinate": "17,-6",
+   "timeCondition": "",
+   "fogPrefabName": ""
+  },
+  {
+   "id": 167,
+   "shapeType": 1,
+   "functionList": "",
+   "landCoordinate": "20,0",
+   "timeCondition": "",
+   "fogPrefabName": ""
+  },
+  {
+   "id": 168,
+   "shapeType": 1,
+   "functionList": "",
+   "landCoordinate": "22,-10",
+   "timeCondition": "",
+   "fogPrefabName": ""
+  },
+  {
+   "id": 169,
+   "shapeType": 1,
+   "functionList": "",
+   "landCoordinate": "6,-10",
+   "timeCondition": "",
+   "fogPrefabName": ""
+  },
+  {
+   "id": 170,
+   "shapeType": 1,
+   "functionList": "",
+   "landCoordinate": "9,3",
+   "timeCondition": "",
+   "fogPrefabName": ""
+  },
+  {
+   "id": 171,
+   "shapeType": 1,
+   "functionList": "46001207",
+   "landCoordinate": "17,-5",
+   "timeCondition": "",
+   "fogPrefabName": ""
+  },
+  {
+   "id": 172,
+   "shapeType": 1,
+   "functionList": "",
+   "landCoordinate": "10,3",
+   "timeCondition": "",
+   "fogPrefabName": ""
+  },
+  {
+   "id": 173,
+   "shapeType": 1,
+   "functionList": "",
+   "landCoordinate": "18,-4",
+   "timeCondition": "",
+   "fogPrefabName": ""
+  },
+  {
+   "id": 174,
+   "shapeType": 1,
+   "functionList": "46001205",
+   "landCoordinate": "11,3",
+   "timeCondition": "",
+   "fogPrefabName": ""
+  },
+  {
+   "id": 175,
+   "shapeType": 1,
+   "functionList": "",
+   "landCoordinate": "7,-10",
+   "timeCondition": "",
+   "fogPrefabName": ""
+  },
+  {
+   "id": 176,
+   "shapeType": 1,
+   "functionList": "",
+   "landCoordinate": "0,1",
+   "timeCondition": "",
+   "fogPrefabName": ""
+  },
+  {
+   "id": 177,
+   "shapeType": 1,
+   "functionList": "",
+   "landCoordinate": "12,1",
+   "timeCondition": "",
+   "fogPrefabName": ""
+  },
+  {
+   "id": 178,
+   "shapeType": 1,
+   "functionList": "",
+   "landCoordinate": "21,-11",
+   "timeCondition": "",
+   "fogPrefabName": ""
+  },
+  {
+   "id": 179,
+   "shapeType": 1,
+   "functionList": "",
+   "landCoordinate": "17,2",
+   "timeCondition": "",
+   "fogPrefabName": ""
+  },
+  {
+   "id": 180,
+   "shapeType": 1,
+   "functionList": "46001105",
+   "landCoordinate": "9,4",
+   "timeCondition": "",
+   "fogPrefabName": "Sence_TX_beach2_2"
+  },
+  {
+   "id": 182,
+   "shapeType": 1,
+   "functionList": "",
+   "landCoordinate": "13,1",
+   "timeCondition": "",
+   "fogPrefabName": "Sence_TX_beach2_2"
+  },
+  {
+   "id": 183,
+   "shapeType": 1,
+   "functionList": "",
+   "landCoordinate": "12,2",
+   "timeCondition": "",
+   "fogPrefabName": ""
+  },
+  {
+   "id": 184,
+   "shapeType": 1,
+   "functionList": "",
+   "landCoordinate": "15,0",
+   "timeCondition": "",
+   "fogPrefabName": ""
+  },
+  {
+   "id": 185,
+   "shapeType": 1,
+   "functionList": "",
+   "landCoordinate": "-5,6",
+   "timeCondition": "",
+   "fogPrefabName": ""
+  },
+  {
+   "id": 186,
+   "shapeType": 1,
+   "functionList": "",
+   "landCoordinate": "14,1",
+   "timeCondition": "",
+   "fogPrefabName": "Sence_TX_beach2_2"
+  },
+  {
+   "id": 187,
+   "shapeType": 1,
+   "functionList": "",
+   "landCoordinate": "8,4",
+   "timeCondition": "",
+   "fogPrefabName": ""
+  },
+  {
+   "id": 188,
+   "shapeType": 1,
+   "functionList": "",
+   "landCoordinate": "7,7",
+   "timeCondition": "",
+   "fogPrefabName": ""
+  },
+  {
+   "id": 189,
+   "shapeType": 1,
+   "functionList": "",
+   "landCoordinate": "0,3",
+   "timeCondition": "",
+   "fogPrefabName": ""
+  },
+  {
+   "id": 190,
+   "shapeType": 1,
+   "functionList": "",
+   "landCoordinate": "8,6",
+   "timeCondition": "",
+   "fogPrefabName": ""
+  },
+  {
+   "id": 191,
+   "shapeType": 1,
+   "functionList": "",
+   "landCoordinate": "13,3",
+   "timeCondition": "",
+   "fogPrefabName": ""
+  },
+  {
+   "id": 192,
+   "shapeType": 1,
+   "functionList": "",
+   "landCoordinate": "9,7",
+   "timeCondition": "",
+   "fogPrefabName": ""
+  },
+  {
+   "id": 193,
+   "shapeType": 1,
+   "functionList": "",
+   "landCoordinate": "18,2",
+   "timeCondition": "",
+   "fogPrefabName": ""
+  },
+  {
+   "id": 194,
+   "shapeType": 1,
+   "functionList": "",
+   "landCoordinate": "1,6",
+   "timeCondition": "",
+   "fogPrefabName": ""
+  },
+  {
+   "id": 195,
+   "shapeType": 1,
+   "functionList": "46001101",
+   "landCoordinate": "-3,7",
+   "timeCondition": "",
+   "fogPrefabName": ""
+  },
+  {
+   "id": 196,
+   "shapeType": 1,
+   "functionList": "",
+   "landCoordinate": "0,9",
+   "timeCondition": "",
+   "fogPrefabName": ""
+  },
+  {
+   "id": 197,
+   "shapeType": 1,
+   "functionList": "",
+   "landCoordinate": "-2,4",
+   "timeCondition": "",
+   "fogPrefabName": ""
+  },
+  {
+   "id": 198,
+   "shapeType": 1,
+   "functionList": "",
+   "landCoordinate": "-6,7",
+   "timeCondition": "",
+   "fogPrefabName": ""
+  },
+  {
+   "id": 199,
+   "shapeType": 1,
+   "functionList": "",
+   "landCoordinate": "11,9",
+   "timeCondition": "",
+   "fogPrefabName": ""
+  },
+  {
+   "id": 200,
+   "shapeType": 1,
+   "functionList": "",
+   "landCoordinate": "13,2",
+   "timeCondition": "",
+   "fogPrefabName": "Sence_TX_beach2_2"
+  },
+  {
+   "id": 201,
+   "shapeType": 1,
+   "functionList": "",
+   "landCoordinate": "1,9",
+   "timeCondition": "",
+   "fogPrefabName": ""
+  },
+  {
+   "id": 202,
+   "shapeType": 1,
+   "functionList": "",
+   "landCoordinate": "1,11",
+   "timeCondition": "",
+   "fogPrefabName": ""
+  },
+  {
+   "id": 203,
+   "shapeType": 1,
+   "functionList": "",
+   "landCoordinate": "13,9",
+   "timeCondition": "",
+   "fogPrefabName": ""
+  },
+  {
+   "id": 204,
+   "shapeType": 1,
+   "functionList": "",
+   "landCoordinate": "1,10",
+   "timeCondition": "",
+   "fogPrefabName": ""
+  },
+  {
+   "id": 205,
+   "shapeType": 1,
+   "functionList": "",
+   "landCoordinate": "3,5",
+   "timeCondition": "",
+   "fogPrefabName": ""
+  },
+  {
+   "id": 206,
+   "shapeType": 1,
+   "functionList": "",
+   "landCoordinate": "8,7",
+   "timeCondition": "",
+   "fogPrefabName": ""
+  },
+  {
+   "id": 207,
+   "shapeType": 1,
+   "functionList": "",
+   "landCoordinate": "0,7",
+   "timeCondition": "",
+   "fogPrefabName": ""
+  },
+  {
+   "id": 208,
+   "shapeType": 1,
+   "functionList": "",
+   "landCoordinate": "-5,4",
+   "timeCondition": "",
+   "fogPrefabName": ""
+  },
+  {
+   "id": 209,
+   "shapeType": 1,
+   "functionList": "",
+   "landCoordinate": "12,10",
+   "timeCondition": "",
+   "fogPrefabName": ""
+  },
+  {
+   "id": 210,
+   "shapeType": 1,
+   "functionList": "",
+   "landCoordinate": "-1,10",
+   "timeCondition": "",
+   "fogPrefabName": ""
+  },
+  {
+   "id": 211,
+   "shapeType": 1,
+   "functionList": "",
+   "landCoordinate": "-1,6",
+   "timeCondition": "",
+   "fogPrefabName": ""
+  },
+  {
+   "id": 215,
+   "shapeType": 1,
+   "functionList": "",
+   "landCoordinate": "13,0",
+   "timeCondition": "",
+   "fogPrefabName": ""
+  },
+  {
+   "id": 216,
+   "shapeType": 1,
+   "functionList": "",
+   "landCoordinate": "4,-9",
+   "timeCondition": "",
+   "fogPrefabName": ""
+  },
+  {
+   "id": 217,
+   "shapeType": 1,
+   "functionList": "",
+   "landCoordinate": "19,1",
+   "timeCondition": "",
+   "fogPrefabName": "Sence_TX_beach2_2"
+  },
+  {
+   "id": 218,
+   "shapeType": 1,
+   "functionList": "",
+   "landCoordinate": "2,0",
+   "timeCondition": "",
+   "fogPrefabName": ""
+  },
+  {
+   "id": 219,
+   "shapeType": 1,
+   "functionList": "",
+   "landCoordinate": "0,2",
+   "timeCondition": "",
+   "fogPrefabName": ""
+  },
+  {
+   "id": 220,
+   "shapeType": 1,
+   "functionList": "",
+   "landCoordinate": "11,2",
+   "timeCondition": "",
+   "fogPrefabName": "Sence_TX_beach2_2"
+  },
+  {
+   "id": 221,
+   "shapeType": 1,
+   "functionList": "",
+   "landCoordinate": "6,-4",
+   "timeCondition": "",
+   "fogPrefabName": ""
+  },
+  {
+   "id": 222,
+   "shapeType": 1,
+   "functionList": "",
+   "landCoordinate": "21,-1",
+   "timeCondition": "",
+   "fogPrefabName": ""
+  },
+  {
+   "id": 223,
+   "shapeType": 1,
+   "functionList": "",
+   "landCoordinate": "15,-1",
+   "timeCondition": "",
+   "fogPrefabName": ""
+  },
+  {
+   "id": 225,
+   "shapeType": 1,
+   "functionList": "",
+   "landCoordinate": "-7,7",
+   "timeCondition": "",
+   "fogPrefabName": ""
+  },
+  {
+   "id": 227,
+   "shapeType": 1,
+   "functionList": "",
+   "landCoordinate": "0,11",
+   "timeCondition": "",
+   "fogPrefabName": ""
+  },
+  {
+   "id": 229,
+   "shapeType": 1,
+   "functionList": "",
+   "landCoordinate": "14,7",
+   "timeCondition": "",
+   "fogPrefabName": ""
+  },
+  {
+   "id": 230,
+   "shapeType": 1,
+   "functionList": "",
+   "landCoordinate": "14,8",
+   "timeCondition": "",
+   "fogPrefabName": ""
+  },
+  {
+   "id": 235,
+   "shapeType": 1,
+   "functionList": "",
+   "landCoordinate": "11,4",
+   "timeCondition": "",
+   "fogPrefabName": "Sence_TX_beach2_2"
+  },
+  {
+   "id": 236,
+   "shapeType": 1,
+   "functionList": "",
+   "landCoordinate": "2,4",
+   "timeCondition": "",
+   "fogPrefabName": ""
+  },
+  {
+   "id": 237,
+   "shapeType": 1,
+   "functionList": "",
+   "landCoordinate": "0,6",
+   "timeCondition": "",
+   "fogPrefabName": ""
+  },
+  {
+   "id": 238,
+   "shapeType": 1,
+   "functionList": "",
+   "landCoordinate": "1,5",
+   "timeCondition": "",
+   "fogPrefabName": ""
+  },
+  {
+   "id": 239,
+   "shapeType": 1,
+   "functionList": "",
+   "landCoordinate": "14,6",
+   "timeCondition": "",
+   "fogPrefabName": ""
+  },
+  {
+   "id": 241,
+   "shapeType": 1,
+   "functionList": "",
+   "landCoordinate": "5,6",
+   "timeCondition": "",
+   "fogPrefabName": ""
+  },
+  {
+   "id": 242,
+   "shapeType": 1,
+   "functionList": "",
+   "landCoordinate": "5,-3",
+   "timeCondition": "",
+   "fogPrefabName": ""
+  },
+  {
+   "id": 243,
+   "shapeType": 1,
+   "functionList": "",
+   "landCoordinate": "-2,3",
+   "timeCondition": "",
+   "fogPrefabName": ""
+  },
+  {
+   "id": 244,
+   "shapeType": 1,
+   "functionList": "",
+   "landCoordinate": "6,-3",
+   "timeCondition": "",
+   "fogPrefabName": ""
+  },
+  {
+   "id": 245,
+   "shapeType": 1,
+   "functionList": "",
+   "landCoordinate": "1,3",
+   "timeCondition": "",
+   "fogPrefabName": ""
+  },
+  {
+   "id": 246,
+   "shapeType": 1,
+   "functionList": "",
+   "landCoordinate": "1,1",
+   "timeCondition": "",
+   "fogPrefabName": ""
+  },
+  {
+   "id": 247,
+   "shapeType": 1,
+   "functionList": "46001202",
+   "landCoordinate": "1,2",
+   "timeCondition": "",
+   "fogPrefabName": "Sence_TX_beach2_2"
+  },
+  {
+   "id": 248,
+   "shapeType": 1,
+   "functionList": "",
+   "landCoordinate": "2,2",
+   "timeCondition": "",
+   "fogPrefabName": ""
+  },
+  {
+   "id": 249,
+   "shapeType": 1,
+   "functionList": "",
+   "landCoordinate": "16,0",
+   "timeCondition": "",
+   "fogPrefabName": ""
+  },
+  {
+   "id": 250,
+   "shapeType": 1,
+   "functionList": "46001102",
+   "landCoordinate": "-1,2",
+   "timeCondition": "",
+   "fogPrefabName": "Sence_TX_beach2_2"
+  },
+  {
+   "id": 251,
+   "shapeType": 1,
+   "functionList": "",
+   "landCoordinate": "-2,6",
+   "timeCondition": "",
+   "fogPrefabName": ""
+  },
+  {
+   "id": 254,
+   "shapeType": 1,
+   "functionList": "",
+   "landCoordinate": "4,5",
+   "timeCondition": "",
+   "fogPrefabName": ""
+  },
+  {
+   "id": 255,
+   "shapeType": 1,
+   "functionList": "",
+   "landCoordinate": "4,6",
+   "timeCondition": "",
+   "fogPrefabName": ""
+  },
+  {
+   "id": 256,
+   "shapeType": 1,
+   "functionList": "",
+   "landCoordinate": "4,7",
+   "timeCondition": "",
+   "fogPrefabName": ""
+  },
+  {
+   "id": 257,
+   "shapeType": 1,
+   "functionList": "",
+   "landCoordinate": "11,-1",
+   "timeCondition": "",
+   "fogPrefabName": ""
+  },
+  {
+   "id": 258,
+   "shapeType": 1,
+   "functionList": "46001106",
+   "landCoordinate": "12,-1",
+   "timeCondition": "",
+   "fogPrefabName": ""
+  },
+  {
+   "id": 259,
+   "shapeType": 1,
+   "functionList": "",
+   "landCoordinate": "12,-2",
+   "timeCondition": "",
+   "fogPrefabName": "Sence_TX_beach2_2"
+  },
+  {
+   "id": 260,
+   "shapeType": 1,
+   "functionList": "",
+   "landCoordinate": "13,-2",
+   "timeCondition": "",
+   "fogPrefabName": ""
+  },
+  {
+   "id": 261,
+   "shapeType": 1,
+   "functionList": "",
+   "landCoordinate": "16,-3",
+   "timeCondition": "",
+   "fogPrefabName": ""
+  },
+  {
+   "id": 262,
+   "shapeType": 1,
+   "functionList": "",
+   "landCoordinate": "17,-3",
+   "timeCondition": "",
+   "fogPrefabName": ""
+  },
+  {
+   "id": 263,
+   "shapeType": 1,
+   "functionList": "46001108",
+   "landCoordinate": "18,-3",
+   "timeCondition": "",
+   "fogPrefabName": ""
+  },
+  {
+   "id": 264,
+   "shapeType": 1,
+   "functionList": "",
+   "landCoordinate": "19,-3",
+   "timeCondition": "",
+   "fogPrefabName": ""
+  },
+  {
+   "id": 265,
+   "shapeType": 1,
+   "functionList": "",
+   "landCoordinate": "18,-2",
+   "timeCondition": "",
+   "fogPrefabName": ""
+  },
+  {
+   "id": 266,
+   "shapeType": 1,
+   "functionList": "",
+   "landCoordinate": "17,-2",
+   "timeCondition": "",
+   "fogPrefabName": ""
+  },
+  {
+   "id": 267,
+   "shapeType": 1,
+   "functionList": "",
+   "landCoordinate": "16,-2",
+   "timeCondition": "",
+   "fogPrefabName": "Sence_TX_beach2_2"
+  },
+  {
+   "id": 268,
+   "shapeType": 1,
+   "functionList": "",
+   "landCoordinate": "17,-1",
+   "timeCondition": "",
+   "fogPrefabName": ""
+  },
+  {
+   "id": 269,
+   "shapeType": 1,
+   "functionList": "",
+   "landCoordinate": "16,-1",
+   "timeCondition": "",
+   "fogPrefabName": ""
+  },
+  {
+   "id": 270,
+   "shapeType": 1,
+   "functionList": "",
+   "landCoordinate": "12,0",
+   "timeCondition": "",
+   "fogPrefabName": ""
+  },
+  {
+   "id": 271,
+   "shapeType": 1,
+   "functionList": "",
+   "landCoordinate": "15,-2",
+   "timeCondition": "",
+   "fogPrefabName": ""
+  },
+  {
+   "id": 272,
+   "shapeType": 1,
+   "functionList": "",
+   "landCoordinate": "11,0",
+   "timeCondition": "",
+   "fogPrefabName": ""
+  },
+  {
+   "id": 273,
+   "shapeType": 1,
+   "functionList": "",
+   "landCoordinate": "13,-1",
+   "timeCondition": "",
+   "fogPrefabName": ""
+  },
+  {
+   "id": 274,
+   "shapeType": 1,
+   "functionList": "",
+   "landCoordinate": "14,-1",
+   "timeCondition": "",
+   "fogPrefabName": ""
+  },
+  {
+   "id": 275,
+   "shapeType": 1,
+   "functionList": "",
+   "landCoordinate": "20,-1",
+   "timeCondition": "",
+   "fogPrefabName": ""
+  },
+  {
+   "id": 276,
+   "shapeType": 1,
+   "functionList": "",
+   "landCoordinate": "21,-2",
+   "timeCondition": "",
+   "fogPrefabName": ""
+  },
+  {
+   "id": 277,
+   "shapeType": 1,
+   "functionList": "",
+   "landCoordinate": "19,-1",
+   "timeCondition": "",
+   "fogPrefabName": ""
+  },
+  {
+   "id": 278,
+   "shapeType": 1,
+   "functionList": "",
+   "landCoordinate": "19,0",
+   "timeCondition": "",
+   "fogPrefabName": ""
+  },
+  {
+   "id": 279,
+   "shapeType": 1,
+   "functionList": "",
+   "landCoordinate": "22,-3",
+   "timeCondition": "",
+   "fogPrefabName": ""
+  },
+  {
+   "id": 280,
+   "shapeType": 1,
+   "functionList": "",
+   "landCoordinate": "22,-4",
+   "timeCondition": "",
+   "fogPrefabName": ""
+  },
+  {
+   "id": 281,
+   "shapeType": 1,
+   "functionList": "",
+   "landCoordinate": "21,-4",
+   "timeCondition": "",
+   "fogPrefabName": "Sence_TX_beach2_2"
+  },
+  {
+   "id": 282,
+   "shapeType": 1,
+   "functionList": "46001208",
+   "landCoordinate": "20,-4",
+   "timeCondition": "",
+   "fogPrefabName": ""
+  },
+  {
+   "id": 283,
+   "shapeType": 1,
+   "functionList": "",
+   "landCoordinate": "19,-4",
+   "timeCondition": "",
+   "fogPrefabName": "Sence_TX_beach2_2"
+  },
+  {
+   "id": 284,
+   "shapeType": 1,
+   "functionList": "",
+   "landCoordinate": "21,-5",
+   "timeCondition": "",
+   "fogPrefabName": ""
+  },
+  {
+   "id": 285,
+   "shapeType": 1,
+   "functionList": "",
+   "landCoordinate": "22,-5",
+   "timeCondition": "",
+   "fogPrefabName": ""
+  },
+  {
+   "id": 286,
+   "shapeType": 1,
+   "functionList": "",
+   "landCoordinate": "20,-5",
+   "timeCondition": "",
+   "fogPrefabName": ""
+  },
+  {
+   "id": 287,
+   "shapeType": 1,
+   "functionList": "",
+   "landCoordinate": "4,2",
+   "timeCondition": "",
+   "fogPrefabName": "Sence_TX_beach2_2"
+  },
+  {
+   "id": 288,
+   "shapeType": 1,
+   "functionList": "",
+   "landCoordinate": "6,2",
+   "timeCondition": "",
+   "fogPrefabName": "Sence_TX_beach2_2"
+  },
+  {
+   "id": 289,
+   "shapeType": 1,
+   "functionList": "",
+   "landCoordinate": "8,2",
+   "timeCondition": "",
+   "fogPrefabName": "Sence_TX_beach2_2"
+  },
+  {
+   "id": 290,
+   "shapeType": 1,
+   "functionList": "",
+   "landCoordinate": "6,0",
+   "timeCondition": "",
+   "fogPrefabName": "Sence_TX_beach2_2"
+  },
+  {
+   "id": 291,
+   "shapeType": 1,
+   "functionList": "",
+   "landCoordinate": "8,0",
+   "timeCondition": "",
+   "fogPrefabName": "Sence_TX_beach2_2"
+  },
+  {
+   "id": 292,
+   "shapeType": 1,
+   "functionList": "",
+   "landCoordinate": "10,0",
+   "timeCondition": "",
+   "fogPrefabName": "Sence_TX_beach2_2"
+  }
+ ],
+ "stages": [
+  {
+   "id": 20101,
+   "nameID": 702284,
+   "descriptionID": 702482,
+   "levelShow": 80,
+   "type": 201,
+   "battleID": 11123,
+   "unlockCondition": [
+    101,
+    0
+   ],
+   "unlockTextID": 0,
+   "sceneID": 20052,
+   "spirit": 10,
+   "baseSpirit": 1,
+   "firstItems": 35008,
+   "firstItemNums": 40,
+   "sureDropItems": [],
+   "sureItemNums": [],
+   "monsterid": [
+    10017
+   ],
+   "nodepos": "0",
+   "mopupTime": 0,
+   "imageID": 0,
+   "monsterformid": 0
+  },
+  {
+   "id": 20201,
+   "nameID": 702285,
+   "descriptionID": 702465,
+   "levelShow": 90,
+   "type": 202,
+   "battleID": 11124,
+   "unlockCondition": [
+    102,
+    0
+   ],
+   "unlockTextID": 0,
+   "sceneID": 20052,
+   "spirit": 10,
+   "baseSpirit": 1,
+   "firstItems": 35008,
+   "firstItemNums": 40,
+   "sureDropItems": [],
+   "sureItemNums": [],
+   "monsterid": [
+    10017,
+    10018
+   ],
+   "nodepos": "0",
+   "mopupTime": 0,
+   "imageID": 0,
+   "monsterformid": 0
+  },
+  {
+   "id": 20301,
+   "nameID": 702286,
+   "descriptionID": 702466,
+   "levelShow": 100,
+   "type": 203,
+   "battleID": 11125,
+   "unlockCondition": [
+    103,
+    0
+   ],
+   "unlockTextID": 0,
+   "sceneID": 20052,
+   "spirit": 15,
+   "baseSpirit": 1,
+   "firstItems": 35008,
+   "firstItemNums": 40,
+   "sureDropItems": [],
+   "sureItemNums": [],
+   "monsterid": [
+    10018
+   ],
+   "nodepos": "0",
+   "mopupTime": 0,
+   "imageID": 0,
+   "monsterformid": 0
+  },
+  {
+   "id": 20401,
+   "nameID": 702287,
+   "descriptionID": 702467,
+   "levelShow": 110,
+   "type": 204,
+   "battleID": 11126,
+   "unlockCondition": [
+    104,
+    0
+   ],
+   "unlockTextID": 0,
+   "sceneID": 20052,
+   "spirit": 15,
+   "baseSpirit": 1,
+   "firstItems": 35008,
+   "firstItemNums": 40,
+   "sureDropItems": [],
+   "sureItemNums": [],
+   "monsterid": [
+    833
+   ],
+   "nodepos": "0",
+   "mopupTime": 0,
+   "imageID": 0,
+   "monsterformid": 0
+  },
+  {
+   "id": 20501,
+   "nameID": 702288,
+   "descriptionID": 702468,
+   "levelShow": 120,
+   "type": 205,
+   "battleID": 11127,
+   "unlockCondition": [
+    105,
+    0
+   ],
+   "unlockTextID": 0,
+   "sceneID": 20052,
+   "spirit": 15,
+   "baseSpirit": 1,
+   "firstItems": 35008,
+   "firstItemNums": 40,
+   "sureDropItems": [],
+   "sureItemNums": [],
+   "monsterid": [
+    10018,
+    10020
+   ],
+   "nodepos": "0",
+   "mopupTime": 0,
+   "imageID": 0,
+   "monsterformid": 0
+  },
+  {
+   "id": 20601,
+   "nameID": 702289,
+   "descriptionID": 702469,
+   "levelShow": 130,
+   "type": 206,
+   "battleID": 11128,
+   "unlockCondition": [
+    106,
+    0
+   ],
+   "unlockTextID": 0,
+   "sceneID": 20052,
+   "spirit": 20,
+   "baseSpirit": 1,
+   "firstItems": 35008,
+   "firstItemNums": 40,
+   "sureDropItems": [],
+   "sureItemNums": [],
+   "monsterid": [
+    10020
+   ],
+   "nodepos": "0",
+   "mopupTime": 0,
+   "imageID": 0,
+   "monsterformid": 0
+  },
+  {
+   "id": 20701,
+   "nameID": 702290,
+   "descriptionID": 702470,
+   "levelShow": 140,
+   "type": 207,
+   "battleID": 11129,
+   "unlockCondition": [
+    107,
+    0
+   ],
+   "unlockTextID": 0,
+   "sceneID": 20052,
+   "spirit": 20,
+   "baseSpirit": 1,
+   "firstItems": 35008,
+   "firstItemNums": 40,
+   "sureDropItems": [],
+   "sureItemNums": [],
+   "monsterid": [
+    10021
+   ],
+   "nodepos": "0",
+   "mopupTime": 0,
+   "imageID": 0,
+   "monsterformid": 0
+  },
+  {
+   "id": 20801,
+   "nameID": 702291,
+   "descriptionID": 702471,
+   "levelShow": 160,
+   "type": 208,
+   "battleID": 11130,
+   "unlockCondition": [
+    108,
+    0
+   ],
+   "unlockTextID": 0,
+   "sceneID": 20053,
+   "spirit": 20,
+   "baseSpirit": 1,
+   "firstItems": 35008,
+   "firstItemNums": 40,
+   "sureDropItems": [],
+   "sureItemNums": [],
+   "monsterid": [
+    10022
+   ],
+   "nodepos": "0",
+   "mopupTime": 0,
+   "imageID": 0,
+   "monsterformid": 0
+  },
+  {
+   "id": 30101,
+   "nameID": 702297,
+   "descriptionID": 702472,
+   "levelShow": 120,
+   "type": 301,
+   "battleID": 11131,
+   "unlockCondition": [
+    20301,
+    0
+   ],
+   "unlockTextID": 0,
+   "sceneID": 20052,
+   "spirit": 10,
+   "baseSpirit": 1,
+   "firstItems": 35008,
+   "firstItemNums": 40,
+   "sureDropItems": [
+    35066,
+    74003
+   ],
+   "sureItemNums": [
+    20,
+    1
+   ],
+   "monsterid": [
+    10017,
+    10018
+   ],
+   "nodepos": "550,570",
+   "mopupTime": 180,
+   "imageID": 14472,
+   "monsterformid": 20167
+  },
+  {
+   "id": 30201,
+   "nameID": 702298,
+   "descriptionID": 702472,
+   "levelShow": 130,
+   "type": 302,
+   "battleID": 11132,
+   "unlockCondition": [
+    20401,
+    30101
+   ],
+   "unlockTextID": 702404,
+   "sceneID": 20052,
+   "spirit": 15,
+   "baseSpirit": 1,
+   "firstItems": 35008,
+   "firstItemNums": 40,
+   "sureDropItems": [
+    35066,
+    74000
+   ],
+   "sureItemNums": [
+    30,
+    1
+   ],
+   "monsterid": [
+    10018,
+    10019
+   ],
+   "nodepos": "855,260",
+   "mopupTime": 240,
+   "imageID": 14472,
+   "monsterformid": 20170
+  },
+  {
+   "id": 30301,
+   "nameID": 702299,
+   "descriptionID": 702472,
+   "levelShow": 140,
+   "type": 303,
+   "battleID": 11133,
+   "unlockCondition": [
+    20501,
+    30201
+   ],
+   "unlockTextID": 702405,
+   "sceneID": 20052,
+   "spirit": 15,
+   "baseSpirit": 1,
+   "firstItems": 35008,
+   "firstItemNums": 40,
+   "sureDropItems": [
+    35066,
+    74000
+   ],
+   "sureItemNums": [
+    30,
+    1
+   ],
+   "monsterid": [
+    833
+   ],
+   "nodepos": "1160,570",
+   "mopupTime": 240,
+   "imageID": 14472,
+   "monsterformid": 20198
+  },
+  {
+   "id": 30401,
+   "nameID": 702300,
+   "descriptionID": 702472,
+   "levelShow": 150,
+   "type": 304,
+   "battleID": 11134,
+   "unlockCondition": [
+    20601,
+    30301
+   ],
+   "unlockTextID": 702406,
+   "sceneID": 20052,
+   "spirit": 20,
+   "baseSpirit": 1,
+   "firstItems": 35008,
+   "firstItemNums": 40,
+   "sureDropItems": [
+    35066,
+    74001
+   ],
+   "sureItemNums": [
+    40,
+    1
+   ],
+   "monsterid": [
+    10021,
+    10019
+   ],
+   "nodepos": "1465,260",
+   "mopupTime": 360,
+   "imageID": 14472,
+   "monsterformid": 20169
+  },
+  {
+   "id": 30501,
+   "nameID": 702301,
+   "descriptionID": 702472,
+   "levelShow": 180,
+   "type": 305,
+   "battleID": 11135,
+   "unlockCondition": [
+    20701,
+    30401
+   ],
+   "unlockTextID": 702407,
+   "sceneID": 20052,
+   "spirit": 20,
+   "baseSpirit": 1,
+   "firstItems": 35008,
+   "firstItemNums": 40,
+   "sureDropItems": [
+    35066,
+    74001
+   ],
+   "sureItemNums": [
+    40,
+    1
+   ],
+   "monsterid": [
+    10020,
+    10021
+   ],
+   "nodepos": "1770,570",
+   "mopupTime": 360,
+   "imageID": 14472,
+   "monsterformid": 20166
+  },
+  {
+   "id": 30601,
+   "nameID": 702302,
+   "descriptionID": 702473,
+   "levelShow": 220,
+   "type": 306,
+   "battleID": 11136,
+   "unlockCondition": [
+    20801,
+    0
+   ],
+   "unlockTextID": 0,
+   "sceneID": 20052,
+   "spirit": 15,
+   "baseSpirit": 1,
+   "firstItems": 35008,
+   "firstItemNums": 40,
+   "sureDropItems": [
+    35067,
+    74000
+   ],
+   "sureItemNums": [
+    30,
+    1
+   ],
+   "monsterid": [
+    10017,
+    10018
+   ],
+   "nodepos": "550,570",
+   "mopupTime": 240,
+   "imageID": 14472,
+   "monsterformid": 20167
+  },
+  {
+   "id": 30701,
+   "nameID": 702303,
+   "descriptionID": 702473,
+   "levelShow": 230,
+   "type": 307,
+   "battleID": 11137,
+   "unlockCondition": [
+    20801,
+    30601
+   ],
+   "unlockTextID": 702408,
+   "sceneID": 20052,
+   "spirit": 20,
+   "baseSpirit": 1,
+   "firstItems": 35008,
+   "firstItemNums": 40,
+   "sureDropItems": [
+    35067,
+    74001
+   ],
+   "sureItemNums": [
+    40,
+    1
+   ],
+   "monsterid": [
+    10018,
+    10019
+   ],
+   "nodepos": "855,260",
+   "mopupTime": 360,
+   "imageID": 14472,
+   "monsterformid": 20170
+  },
+  {
+   "id": 30801,
+   "nameID": 702304,
+   "descriptionID": 702473,
+   "levelShow": 240,
+   "type": 308,
+   "battleID": 11138,
+   "unlockCondition": [
+    20801,
+    30701
+   ],
+   "unlockTextID": 702409,
+   "sceneID": 20052,
+   "spirit": 20,
+   "baseSpirit": 1,
+   "firstItems": 35008,
+   "firstItemNums": 40,
+   "sureDropItems": [
+    35067,
+    74001
+   ],
+   "sureItemNums": [
+    40,
+    1
+   ],
+   "monsterid": [
+    833
+   ],
+   "nodepos": "1160,570",
+   "mopupTime": 360,
+   "imageID": 14472,
+   "monsterformid": 20198
+  },
+  {
+   "id": 30901,
+   "nameID": 702305,
+   "descriptionID": 702473,
+   "levelShow": 250,
+   "type": 309,
+   "battleID": 11139,
+   "unlockCondition": [
+    20801,
+    30801
+   ],
+   "unlockTextID": 702410,
+   "sceneID": 20053,
+   "spirit": 25,
+   "baseSpirit": 1,
+   "firstItems": 35008,
+   "firstItemNums": 40,
+   "sureDropItems": [
+    35067,
+    74002
+   ],
+   "sureItemNums": [
+    50,
+    1
+   ],
+   "monsterid": [
+    10021,
+    10019
+   ],
+   "nodepos": "1465,260",
+   "mopupTime": 480,
+   "imageID": 14472,
+   "monsterformid": 20169
+  },
+  {
+   "id": 31001,
+   "nameID": 702306,
+   "descriptionID": 702473,
+   "levelShow": 280,
+   "type": 310,
+   "battleID": 11140,
+   "unlockCondition": [
+    20801,
+    30901
+   ],
+   "unlockTextID": 702411,
+   "sceneID": 20052,
+   "spirit": 25,
+   "baseSpirit": 1,
+   "firstItems": 35008,
+   "firstItemNums": 40,
+   "sureDropItems": [
+    35067,
+    74002
+   ],
+   "sureItemNums": [
+    50,
+    1
+   ],
+   "monsterid": [
+    10022,
+    10021
+   ],
+   "nodepos": "1770,570",
+   "mopupTime": 480,
+   "imageID": 14472,
+   "monsterformid": 20171
+  },
+  {
+   "id": 60101,
+   "nameID": 0,
+   "descriptionID": 0,
+   "levelShow": 0,
+   "type": 601,
+   "battleID": 11118,
+   "unlockCondition": [
+    108,
+    0
+   ],
+   "unlockTextID": 0,
+   "sceneID": 20052,
+   "spirit": 0,
+   "baseSpirit": 0,
+   "firstItems": 0,
+   "firstItemNums": 0,
+   "sureDropItems": [],
+   "sureItemNums": [],
+   "monsterid": [],
+   "nodepos": "0",
+   "mopupTime": 0,
+   "imageID": 0,
+   "monsterformid": 0
+  },
+  {
+   "id": 60301,
+   "nameID": 0,
+   "descriptionID": 0,
+   "levelShow": 0,
+   "type": 603,
+   "battleID": 11120,
+   "unlockCondition": [
+    108,
+    0
+   ],
+   "unlockTextID": 0,
+   "sceneID": 20052,
+   "spirit": 0,
+   "baseSpirit": 0,
+   "firstItems": 0,
+   "firstItemNums": 0,
+   "sureDropItems": [],
+   "sureItemNums": [],
+   "monsterid": [],
+   "nodepos": "0",
+   "mopupTime": 0,
+   "imageID": 0,
+   "monsterformid": 0
+  },
+  {
+   "id": 60401,
+   "nameID": 0,
+   "descriptionID": 0,
+   "levelShow": 0,
+   "type": 604,
+   "battleID": 11121,
+   "unlockCondition": [
+    108,
+    0
+   ],
+   "unlockTextID": 0,
+   "sceneID": 20052,
+   "spirit": 0,
+   "baseSpirit": 0,
+   "firstItems": 0,
+   "firstItemNums": 0,
+   "sureDropItems": [],
+   "sureItemNums": [],
+   "monsterid": [],
+   "nodepos": "0",
+   "mopupTime": 0,
+   "imageID": 0,
+   "monsterformid": 0
+  },
+  {
+   "id": 60501,
+   "nameID": 0,
+   "descriptionID": 0,
+   "levelShow": 0,
+   "type": 605,
+   "battleID": 11122,
+   "unlockCondition": [
+    108,
+    0
+   ],
+   "unlockTextID": 0,
+   "sceneID": 20053,
+   "spirit": 0,
+   "baseSpirit": 0,
+   "firstItems": 0,
+   "firstItemNums": 0,
+   "sureDropItems": [],
+   "sureItemNums": [],
+   "monsterid": [],
+   "nodepos": "0",
+   "mopupTime": 0,
+   "imageID": 0,
+   "monsterformid": 0
+  },
+  {
+   "id": 62021,
+   "nameID": 0,
+   "descriptionID": 0,
+   "levelShow": 0,
+   "type": 602,
+   "battleID": 11119,
+   "unlockCondition": [
+    108,
+    0
+   ],
+   "unlockTextID": 0,
+   "sceneID": 20052,
+   "spirit": 0,
+   "baseSpirit": 0,
+   "firstItems": 0,
+   "firstItemNums": 0,
+   "sureDropItems": [],
+   "sureItemNums": [],
+   "monsterid": [],
+   "nodepos": "0",
+   "mopupTime": 0,
+   "imageID": 0,
+   "monsterformid": 0
+  }
+ ],
+ "challengeBattles": [
+  {
+   "id": 11118,
+   "pointNum": 1000
+  },
+  {
+   "id": 11119,
+   "pointNum": 1500
+  },
+  {
+   "id": 11120,
+   "pointNum": 2000
+  },
+  {
+   "id": 11121,
+   "pointNum": 2500
+  },
+  {
+   "id": 11122,
+   "pointNum": 3000
+  }
+ ],
+ "challengeBuffs": [
+  {
+   "id": 1,
+   "typeID": 1,
+   "buffID": 71001,
+   "nameID": 702343,
+   "unlockCondition": 0
+  },
+  {
+   "id": 2,
+   "typeID": 1,
+   "buffID": 71002,
+   "nameID": 702344,
+   "unlockCondition": 15000
+  },
+  {
+   "id": 3,
+   "typeID": 1,
+   "buffID": 71003,
+   "nameID": 702345,
+   "unlockCondition": 30000
+  },
+  {
+   "id": 4,
+   "typeID": 2,
+   "buffID": 71004,
+   "nameID": 702346,
+   "unlockCondition": 0
+  },
+  {
+   "id": 5,
+   "typeID": 2,
+   "buffID": 71005,
+   "nameID": 702347,
+   "unlockCondition": 20000
+  },
+  {
+   "id": 6,
+   "typeID": 2,
+   "buffID": 71006,
+   "nameID": 702348,
+   "unlockCondition": 40000
+  },
+  {
+   "id": 7,
+   "typeID": 3,
+   "buffID": 71007,
+   "nameID": 702349,
+   "unlockCondition": 0
+  },
+  {
+   "id": 8,
+   "typeID": 3,
+   "buffID": 71008,
+   "nameID": 702350,
+   "unlockCondition": 20000
+  },
+  {
+   "id": 9,
+   "typeID": 3,
+   "buffID": 71009,
+   "nameID": 702351,
+   "unlockCondition": 40000
+  },
+  {
+   "id": 10,
+   "typeID": 4,
+   "buffID": 71010,
+   "nameID": 702352,
+   "unlockCondition": 0
+  },
+  {
+   "id": 11,
+   "typeID": 4,
+   "buffID": 71011,
+   "nameID": 702353,
+   "unlockCondition": 10000
+  },
+  {
+   "id": 12,
+   "typeID": 4,
+   "buffID": 71012,
+   "nameID": 702354,
+   "unlockCondition": 20000
+  }
+ ],
+ "challengeEvents": [
+  {
+   "id": 1,
+   "typeID": 1,
+   "buffID": 71101,
+   "nameID": 702358,
+   "descriptionID": 702423,
+   "pointNum": 0
+  },
+  {
+   "id": 2,
+   "typeID": 2,
+   "buffID": 71102,
+   "nameID": 702359,
+   "descriptionID": 702424,
+   "pointNum": 500
+  },
+  {
+   "id": 3,
+   "typeID": 3,
+   "buffID": 71103,
+   "nameID": 702360,
+   "descriptionID": 702425,
+   "pointNum": 1000
+  },
+  {
+   "id": 4,
+   "typeID": 1,
+   "buffID": 71104,
+   "nameID": 702358,
+   "descriptionID": 702426,
+   "pointNum": 0
+  },
+  {
+   "id": 5,
+   "typeID": 2,
+   "buffID": 71105,
+   "nameID": 702359,
+   "descriptionID": 702427,
+   "pointNum": 500
+  },
+  {
+   "id": 6,
+   "typeID": 3,
+   "buffID": 71106,
+   "nameID": 702360,
+   "descriptionID": 702428,
+   "pointNum": 1000
+  },
+  {
+   "id": 7,
+   "typeID": 1,
+   "buffID": 71107,
+   "nameID": 702358,
+   "descriptionID": 702429,
+   "pointNum": 0
+  },
+  {
+   "id": 8,
+   "typeID": 2,
+   "buffID": 71108,
+   "nameID": 702359,
+   "descriptionID": 702430,
+   "pointNum": 500
+  },
+  {
+   "id": 9,
+   "typeID": 3,
+   "buffID": 71109,
+   "nameID": 702360,
+   "descriptionID": 702431,
+   "pointNum": 1000
+  },
+  {
+   "id": 10,
+   "typeID": 1,
+   "buffID": 71110,
+   "nameID": 702358,
+   "descriptionID": 702432,
+   "pointNum": 0
+  },
+  {
+   "id": 11,
+   "typeID": 2,
+   "buffID": 71111,
+   "nameID": 702359,
+   "descriptionID": 702433,
+   "pointNum": 500
+  },
+  {
+   "id": 12,
+   "typeID": 3,
+   "buffID": 71112,
+   "nameID": 702360,
+   "descriptionID": 702434,
+   "pointNum": 1000
+  },
+  {
+   "id": 13,
+   "typeID": 1,
+   "buffID": 71113,
+   "nameID": 702358,
+   "descriptionID": 702435,
+   "pointNum": 0
+  },
+  {
+   "id": 14,
+   "typeID": 2,
+   "buffID": 71114,
+   "nameID": 702359,
+   "descriptionID": 702436,
+   "pointNum": 500
+  },
+  {
+   "id": 15,
+   "typeID": 3,
+   "buffID": 71115,
+   "nameID": 702360,
+   "descriptionID": 702437,
+   "pointNum": 1000
+  },
+  {
+   "id": 16,
+   "typeID": 1,
+   "buffID": 71116,
+   "nameID": 702358,
+   "descriptionID": 702438,
+   "pointNum": 0
+  },
+  {
+   "id": 17,
+   "typeID": 2,
+   "buffID": 71117,
+   "nameID": 702359,
+   "descriptionID": 702439,
+   "pointNum": 500
+  },
+  {
+   "id": 18,
+   "typeID": 3,
+   "buffID": 71118,
+   "nameID": 702360,
+   "descriptionID": 702440,
+   "pointNum": 1000
+  }
+ ],
+ "challengeRewards": [
+  {
+   "id": 1,
+   "neededPoint": 5000,
+   "itemID": 35002,
+   "itemNum": 200000
+  },
+  {
+   "id": 2,
+   "neededPoint": 10000,
+   "itemID": 31037,
+   "itemNum": 1
+  },
+  {
+   "id": 3,
+   "neededPoint": 15000,
+   "itemID": 74002,
+   "itemNum": 60
+  },
+  {
+   "id": 4,
+   "neededPoint": 20000,
+   "itemID": 79001,
+   "itemNum": 80
+  },
+  {
+   "id": 5,
+   "neededPoint": 30000,
+   "itemID": 70002,
+   "itemNum": 2
+  },
+  {
+   "id": 6,
+   "neededPoint": 40000,
+   "itemID": 35008,
+   "itemNum": 200
+  },
+  {
+   "id": 7,
+   "neededPoint": 50000,
+   "itemID": 31038,
+   "itemNum": 1
+  },
+  {
+   "id": 8,
+   "neededPoint": 60000,
+   "itemID": 79002,
+   "itemNum": 40
+  },
+  {
+   "id": 9,
+   "neededPoint": 80000,
+   "itemID": 70003,
+   "itemNum": 1
+  },
+  {
+   "id": 10,
+   "neededPoint": 100000,
+   "itemID": 30076,
+   "itemNum": 2
+  }
+ ],
+ "snacks": [
+  {
+   "id": 1,
+   "openTime": "2022-09-27 03:00:00",
+   "endTime": "2022-09-28 03:59:59",
+   "iconID": 31593,
+   "apNums": 60
+  },
+  {
+   "id": 2,
+   "openTime": "2022-09-28 04:00:00",
+   "endTime": "2022-09-29 03:59:59",
+   "iconID": 31594,
+   "apNums": 60
+  },
+  {
+   "id": 3,
+   "openTime": "2022-09-29 04:00:00",
+   "endTime": "2022-09-30 03:59:59",
+   "iconID": 31595,
+   "apNums": 60
+  },
+  {
+   "id": 4,
+   "openTime": "2022-09-30 04:00:00",
+   "endTime": "2022-10-01 03:59:59",
+   "iconID": 31596,
+   "apNums": 60
+  },
+  {
+   "id": 5,
+   "openTime": "2022-10-01 04:00:00",
+   "endTime": "2022-10-02 03:59:59",
+   "iconID": 31593,
+   "apNums": 60
+  },
+  {
+   "id": 6,
+   "openTime": "2022-10-02 04:00:00",
+   "endTime": "2022-10-03 03:59:59",
+   "iconID": 31594,
+   "apNums": 60
+  },
+  {
+   "id": 7,
+   "openTime": "2022-10-03 04:00:00",
+   "endTime": "2022-10-04 03:59:59",
+   "iconID": 31595,
+   "apNums": 60
+  },
+  {
+   "id": 8,
+   "openTime": "2022-10-04 04:00:00",
+   "endTime": "2022-10-05 03:59:59",
+   "iconID": 31596,
+   "apNums": 60
+  },
+  {
+   "id": 9,
+   "openTime": "2022-10-05 04:00:00",
+   "endTime": "2022-10-06 03:59:59",
+   "iconID": 31593,
+   "apNums": 60
+  },
+  {
+   "id": 10,
+   "openTime": "2022-10-06 04:00:00",
+   "endTime": "2022-10-07 03:59:59",
+   "iconID": 31594,
+   "apNums": 60
+  },
+  {
+   "id": 11,
+   "openTime": "2022-10-07 04:00:00",
+   "endTime": "2022-10-08 03:59:59",
+   "iconID": 31595,
+   "apNums": 60
+  },
+  {
+   "id": 12,
+   "openTime": "2022-10-08 04:00:00",
+   "endTime": "2022-10-09 03:59:59",
+   "iconID": 31596,
+   "apNums": 60
+  },
+  {
+   "id": 13,
+   "openTime": "2022-10-09 04:00:00",
+   "endTime": "2022-10-10 03:59:59",
+   "iconID": 31593,
+   "apNums": 60
+  },
+  {
+   "id": 14,
+   "openTime": "2022-10-10 04:00:00",
+   "endTime": "2022-10-11 03:59:59",
+   "iconID": 31594,
+   "apNums": 60
+  }
+ ],
+ "boost": [
+  {
+   "id": 19,
+   "roleid": 120,
+   "sort": 1,
+   "eventid": 46001,
+   "boostcoin": [
+    35066,
+    35067
+   ],
+   "boostpercentage": 20
+  },
+  {
+   "id": 20,
+   "roleid": 113,
+   "sort": 2,
+   "eventid": 46001,
+   "boostcoin": [
+    35066,
+    35067
+   ],
+   "boostpercentage": 20
+  },
+  {
+   "id": 21,
+   "roleid": 1,
+   "sort": 3,
+   "eventid": 46001,
+   "boostcoin": [
+    35066,
+    35067
+   ],
+   "boostpercentage": 10
+  },
+  {
+   "id": 22,
+   "roleid": 74,
+   "sort": 4,
+   "eventid": 46001,
+   "boostcoin": [
+    35066,
+    35067
+   ],
+   "boostpercentage": 10
+  }
+ ],
+ "packs": [
+  {
+   "id": 287,
+   "itemsType": 1,
+   "Items": 31567,
+   "OpenTime": "2022-09-27 03:00:00"
+  },
+  {
+   "id": 288,
+   "itemsType": 1,
+   "Items": 31568,
+   "OpenTime": "2022-09-28 04:00:00"
+  },
+  {
+   "id": 289,
+   "itemsType": 1,
+   "Items": 31569,
+   "OpenTime": "2022-09-29 04:00:00"
+  },
+  {
+   "id": 290,
+   "itemsType": 1,
+   "Items": 31570,
+   "OpenTime": "2022-09-30 04:00:00"
+  },
+  {
+   "id": 291,
+   "itemsType": 1,
+   "Items": 31571,
+   "OpenTime": "2022-10-01 04:00:00"
+  },
+  {
+   "id": 292,
+   "itemsType": 1,
+   "Items": 31572,
+   "OpenTime": "2022-10-02 04:00:00"
+  },
+  {
+   "id": 293,
+   "itemsType": 1,
+   "Items": 31573,
+   "OpenTime": "2022-10-03 04:00:00"
+  },
+  {
+   "id": 294,
+   "itemsType": 1,
+   "Items": 31567,
+   "OpenTime": "2022-10-04 04:00:00"
+  },
+  {
+   "id": 295,
+   "itemsType": 1,
+   "Items": 31568,
+   "OpenTime": "2022-10-05 04:00:00"
+  },
+  {
+   "id": 296,
+   "itemsType": 1,
+   "Items": 31569,
+   "OpenTime": "2022-10-06 04:00:00"
+  },
+  {
+   "id": 297,
+   "itemsType": 1,
+   "Items": 31570,
+   "OpenTime": "2022-10-07 04:00:00"
+  },
+  {
+   "id": 298,
+   "itemsType": 1,
+   "Items": 31571,
+   "OpenTime": "2022-10-08 04:00:00"
+  },
+  {
+   "id": 299,
+   "itemsType": 1,
+   "Items": 31572,
+   "OpenTime": "2022-10-09 04:00:00"
+  },
+  {
+   "id": 300,
+   "itemsType": 1,
+   "Items": 31573,
+   "OpenTime": "2022-10-10 04:00:00"
+  },
+  {
+   "id": 301,
+   "itemsType": 2,
+   "Items": 0,
+   "OpenTime": "2022-09-27 03:00:00"
+  },
+  {
+   "id": 302,
+   "itemsType": 2,
+   "Items": 0,
+   "OpenTime": "2022-09-28 04:00:00"
+  },
+  {
+   "id": 303,
+   "itemsType": 2,
+   "Items": 0,
+   "OpenTime": "2022-09-29 04:00:00"
+  },
+  {
+   "id": 304,
+   "itemsType": 2,
+   "Items": 0,
+   "OpenTime": "2022-09-30 04:00:00"
+  },
+  {
+   "id": 305,
+   "itemsType": 2,
+   "Items": 0,
+   "OpenTime": "2022-10-01 04:00:00"
+  },
+  {
+   "id": 306,
+   "itemsType": 2,
+   "Items": 0,
+   "OpenTime": "2022-10-02 04:00:00"
+  },
+  {
+   "id": 307,
+   "itemsType": 2,
+   "Items": 0,
+   "OpenTime": "2022-10-03 04:00:00"
+  },
+  {
+   "id": 308,
+   "itemsType": 2,
+   "Items": 0,
+   "OpenTime": "2022-10-04 04:00:00"
+  },
+  {
+   "id": 309,
+   "itemsType": 2,
+   "Items": 0,
+   "OpenTime": "2022-10-05 04:00:00"
+  },
+  {
+   "id": 310,
+   "itemsType": 2,
+   "Items": 0,
+   "OpenTime": "2022-10-06 04:00:00"
+  },
+  {
+   "id": 311,
+   "itemsType": 2,
+   "Items": 0,
+   "OpenTime": "2022-10-07 04:00:00"
+  },
+  {
+   "id": 312,
+   "itemsType": 2,
+   "Items": 0,
+   "OpenTime": "2022-10-08 04:00:00"
+  },
+  {
+   "id": 313,
+   "itemsType": 2,
+   "Items": 0,
+   "OpenTime": "2022-10-09 04:00:00"
+  },
+  {
+   "id": 314,
+   "itemsType": 2,
+   "Items": 0,
+   "OpenTime": "2022-10-10 04:00:00"
+  },
+  {
+   "id": 315,
+   "itemsType": 3,
+   "Items": 0,
+   "OpenTime": "2022-09-27 03:00:00"
+  }
+ ]
+}

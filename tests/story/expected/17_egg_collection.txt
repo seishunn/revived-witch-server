@@ -1,0 +1,14 @@
+--- копилка: 20 мест | цена 30 | вес всего 255
+--- выключено: пакетов 0 | яиц за бой []
+--- включено: пакеты sgetmidautumninfo | сбор ещё ~дней 7
+    sresourcepanel: activityItems этапа 35057
+    яиц за бой: 10101 (10 энергии) [[35057,10]] | 40308 (30) [[35057,30]]
+--- обмен ×4 при 100 яйцах: sgetmidautumninfo | яиц 100
+    обмен ×3: sadditem sreqcoinnum sadditem sadditem sadditem sreqcoinnum sexchangeitems | получено 74002x3 74001x5 35002x100000 | яиц 10 | в копилке осталось 17
+    сдать во время сбора: sgetmidautumninfo | яиц 10
+    обмен ×20: копилка наполнилась заново, осталось 17 | яиц 10
+--- 8-й день: сбор false | яиц за бой [] | refresh: sgetmidautumninfo leftTime 0
+    activityItems этапа 0
+    сдать остаток 10 : sadditem sreqcoinnum sadditem sreqcoinnum sexchangeitems | яиц 0 | маны + 20000
+    обмен ещё идёт ×1: sadditem sreqcoinnum sadditem sreqcoinnum srefreshtask srefreshtask sexchangeitems | яиц 15
+--- 15-й день (событие кончилось): пакетов 2 | яиц 0 | обмен: sgetmidautumninfo

@@ -1,0 +1,214 @@
+{
+  "7": {
+    "shopType": 5,
+    "moneyType": "35003;35002;35001",
+    "goods": [
+      {
+        "goodId": 701,
+        "itemId": 35003,
+        "itemSum": 1,
+        "moneyType": 35002,
+        "price": 2000,
+        "limit": -1
+      },
+      {
+        "goodId": 702,
+        "itemId": 35003,
+        "itemSum": 120,
+        "moneyType": 35002,
+        "price": 3500,
+        "limit": -1
+      },
+      {
+        "goodId": 703,
+        "itemId": 75000,
+        "itemSum": 5,
+        "moneyType": 35002,
+        "price": 1000,
+        "limit": -1
+      },
+      {
+        "goodId": 704,
+        "itemId": 75003,
+        "itemSum": 5,
+        "moneyType": 35002,
+        "price": 1000,
+        "limit": -1
+      },
+      {
+        "goodId": 705,
+        "itemId": 75006,
+        "itemSum": 5,
+        "moneyType": 35002,
+        "price": 1000,
+        "limit": -1
+      },
+      {
+        "goodId": 706,
+        "itemId": 75009,
+        "itemSum": 5,
+        "moneyType": 35002,
+        "price": 1000,
+        "limit": -1
+      },
+      {
+        "goodId": 707,
+        "itemId": 75012,
+        "itemSum": 5,
+        "moneyType": 35002,
+        "price": 1000,
+        "limit": -1
+      },
+      {
+        "goodId": 708,
+        "itemId": 75015,
+        "itemSum": 5,
+        "moneyType": 35002,
+        "price": 1000,
+        "limit": -1
+      },
+      {
+        "goodId": 709,
+        "itemId": 75001,
+        "itemSum": 5,
+        "moneyType": 35002,
+        "price": 3000,
+        "limit": -1
+      },
+      {
+        "goodId": 710,
+        "itemId": 75004,
+        "itemSum": 5,
+        "moneyType": 35002,
+        "price": 3000,
+        "limit": -1
+      },
+      {
+        "goodId": 711,
+        "itemId": 75007,
+        "itemSum": 5,
+        "moneyType": 35002,
+        "price": 3000,
+        "limit": -1
+      },
+      {
+        "goodId": 712,
+        "itemId": 75010,
+        "itemSum": 5,
+        "moneyType": 35002,
+        "price": 3000,
+        "limit": -1
+      },
+      {
+        "goodId": 713,
+        "itemId": 75013,
+        "itemSum": 5,
+        "moneyType": 35002,
+        "price": 3000,
+        "limit": -1
+      },
+      {
+        "goodId": 714,
+        "itemId": 75016,
+        "itemSum": 5,
+        "moneyType": 35002,
+        "price": 3000,
+        "limit": -1
+      },
+      {
+        "goodId": 715,
+        "itemId": 75002,
+        "itemSum": 5,
+        "moneyType": 35002,
+        "price": 8000,
+        "limit": -1
+      },
+      {
+        "goodId": 716,
+        "itemId": 75005,
+        "itemSum": 5,
+        "moneyType": 35002,
+        "price": 8000,
+        "limit": -1
+      },
+      {
+        "goodId": 717,
+        "itemId": 75008,
+        "itemSum": 5,
+        "moneyType": 35002,
+        "price": 8000,
+        "limit": -1
+      },
+      {
+        "goodId": 718,
+        "itemId": 75011,
+        "itemSum": 5,
+        "moneyType": 35002,
+        "price": 8000,
+        "limit": -1
+      },
+      {
+        "goodId": 719,
+        "itemId": 75014,
+        "itemSum": 5,
+        "moneyType": 35002,
+        "price": 8000,
+        "limit": -1
+      },
+      {
+        "goodId": 720,
+        "itemId": 75017,
+        "itemSum": 5,
+        "moneyType": 35002,
+        "price": 8000,
+        "limit": -1
+      }
+    ]
+  },
+  "8": {
+    "shopType": 5,
+    "moneyType": "35003;35002;35001",
+    "goods": [
+      {
+        "goodId": 801,
+        "itemId": 35003,
+        "itemSum": 60,
+        "moneyType": 35001,
+        "price": 50,
+        "limit": -1
+      },
+      {
+        "goodId": 802,
+        "itemId": 35003,
+        "itemSum": 200,
+        "moneyType": 35001,
+        "price": 150,
+        "limit": -1
+      },
+      {
+        "goodId": 803,
+        "itemId": 35002,
+        "itemSum": 100000,
+        "moneyType": 35001,
+        "price": 100,
+        "limit": -1
+      },
+      {
+        "goodId": 804,
+        "itemId": 35002,
+        "itemSum": 1000000,
+        "moneyType": 35001,
+        "price": 800,
+        "limit": -1
+      },
+      {
+        "goodId": 805,
+        "itemId": 90027,
+        "itemSum": 1,
+        "moneyType": 35001,
+        "price": 1,
+        "limit": -1
+      }
+    ]
+  }
+}

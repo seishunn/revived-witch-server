@@ -1,0 +1,17 @@
+{
+  "money": 35001,
+  "priceOne": 150,
+  "priceTen": 1500,
+  "rates": {
+    "ur": 300,
+    "ssr": 1200,
+    "sr": 3500,
+    "r": 5000
+  },
+  "pity": 80,
+  "upPity": 160,
+  "upChance": 0.5,
+  "poolIds": [
+    110000
+  ]
+}

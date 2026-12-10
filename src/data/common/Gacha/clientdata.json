@@ -1,0 +1,4066 @@
+{
+ "pools": [
+  {
+   "id": 1,
+   "type": 1,
+   "up": 0,
+   "name": "初回限定",
+   "kind": 1801702,
+   "urGuarantee": false,
+   "upGuarantee": false
+  },
+  {
+   "id": 2,
+   "type": 1,
+   "up": 0,
+   "name": "首次召唤",
+   "kind": 1801703,
+   "urGuarantee": false,
+   "upGuarantee": false
+  },
+  {
+   "id": 100001,
+   "type": 1,
+   "up": 0,
+   "name": "剧情卡池2",
+   "kind": 1801705,
+   "urGuarantee": false,
+   "upGuarantee": false
+  },
+  {
+   "id": 100002,
+   "type": 1,
+   "up": 0,
+   "name": "剧情卡池3",
+   "kind": 1801706,
+   "urGuarantee": false,
+   "upGuarantee": false
+  },
+  {
+   "id": 100003,
+   "type": 1,
+   "up": 0,
+   "name": "道具专用测试卡池",
+   "kind": 1801707,
+   "urGuarantee": false,
+   "upGuarantee": false
+  },
+  {
+   "id": 100004,
+   "type": 1,
+   "up": 53,
+   "name": "沙滩漫步者",
+   "kind": 1802050,
+   "urGuarantee": true,
+   "upGuarantee": false
+  },
+  {
+   "id": 100005,
+   "type": 1,
+   "up": 29,
+   "name": "苍穹疾风",
+   "kind": 1802049,
+   "urGuarantee": true,
+   "upGuarantee": false
+  },
+  {
+   "id": 100006,
+   "type": 1,
+   "up": 22,
+   "name": "献祭深渊的少女",
+   "kind": 1802066,
+   "urGuarantee": true,
+   "upGuarantee": false
+  },
+  {
+   "id": 100007,
+   "type": 1,
+   "up": 56,
+   "name": "日轮公主",
+   "kind": 1802051,
+   "urGuarantee": true,
+   "upGuarantee": false
+  },
+  {
+   "id": 100008,
+   "type": 1,
+   "up": 17,
+   "name": "龙之少女",
+   "kind": 1802067,
+   "urGuarantee": true,
+   "upGuarantee": false
+  },
+  {
+   "id": 100009,
+   "type": 1,
+   "up": 8,
+   "name": "圣灵守护者",
+   "kind": 1802068,
+   "urGuarantee": true,
+   "upGuarantee": false
+  },
+  {
+   "id": 100010,
+   "type": 1,
+   "up": 10,
+   "name": "湖之旋律",
+   "kind": 1802069,
+   "urGuarantee": true,
+   "upGuarantee": false
+  },
+  {
+   "id": 100011,
+   "type": 1,
+   "up": 13,
+   "name": "星屑之剑",
+   "kind": 1802070,
+   "urGuarantee": true,
+   "upGuarantee": false
+  },
+  {
+   "id": 100012,
+   "type": 1,
+   "up": 11,
+   "name": "深闺公主",
+   "kind": 1802071,
+   "urGuarantee": true,
+   "upGuarantee": false
+  },
+  {
+   "id": 100013,
+   "type": 1,
+   "up": 51,
+   "name": "异类治愈使",
+   "kind": 1802072,
+   "urGuarantee": true,
+   "upGuarantee": false
+  },
+  {
+   "id": 100014,
+   "type": 1,
+   "up": 53,
+   "name": "沙滩漫步者",
+   "kind": 1802050,
+   "urGuarantee": true,
+   "upGuarantee": false
+  },
+  {
+   "id": 100015,
+   "type": 1,
+   "up": 10,
+   "name": "五测-湖之旋律-4",
+   "kind": 1802124,
+   "urGuarantee": true,
+   "upGuarantee": false
+  },
+  {
+   "id": 100016,
+   "type": 1,
+   "up": 8,
+   "name": "五测-圣灵守卫-4",
+   "kind": 1802125,
+   "urGuarantee": true,
+   "upGuarantee": false
+  },
+  {
+   "id": 100017,
+   "type": 1,
+   "up": 13,
+   "name": "五测-星屑之剑-4",
+   "kind": 1802126,
+   "urGuarantee": true,
+   "upGuarantee": false
+  },
+  {
+   "id": 100018,
+   "type": 1,
+   "up": 51,
+   "name": "五测-异类治愈使-2",
+   "kind": 1802137,
+   "urGuarantee": true,
+   "upGuarantee": false
+  },
+  {
+   "id": 100019,
+   "type": 1,
+   "up": 11,
+   "name": "五测-深闺公主-2",
+   "kind": 1802138,
+   "urGuarantee": true,
+   "upGuarantee": false
+  },
+  {
+   "id": 100020,
+   "type": 1,
+   "up": 22,
+   "name": "五测-献祭深渊的少女-2",
+   "kind": 1802139,
+   "urGuarantee": true,
+   "upGuarantee": false
+  },
+  {
+   "id": 100021,
+   "type": 1,
+   "up": 53,
+   "name": "五测-沙滩漫步者-3",
+   "kind": 1802140,
+   "urGuarantee": true,
+   "upGuarantee": false
+  },
+  {
+   "id": 100022,
+   "type": 1,
+   "up": 17,
+   "name": "五测-龙之少女-3",
+   "kind": 1802141,
+   "urGuarantee": true,
+   "upGuarantee": false
+  },
+  {
+   "id": 100023,
+   "type": 1,
+   "up": 29,
+   "name": "五测-苍穹疾风-3",
+   "kind": 1802142,
+   "urGuarantee": true,
+   "upGuarantee": false
+  },
+  {
+   "id": 100024,
+   "type": 1,
+   "up": 72,
+   "name": "五测-等待命运之人-1",
+   "kind": 1802143,
+   "urGuarantee": true,
+   "upGuarantee": false
+  },
+  {
+   "id": 100025,
+   "type": 1,
+   "up": 23,
+   "name": "五测-圣迹-1",
+   "kind": 1802144,
+   "urGuarantee": true,
+   "upGuarantee": false
+  },
+  {
+   "id": 100026,
+   "type": 1,
+   "up": 56,
+   "name": "五测-日轮公主-1",
+   "kind": 1802145,
+   "urGuarantee": true,
+   "upGuarantee": false
+  },
+  {
+   "id": 100027,
+   "type": 1,
+   "up": 72,
+   "name": "五测-等待命运之人-5",
+   "kind": 1802143,
+   "urGuarantee": true,
+   "upGuarantee": false
+  },
+  {
+   "id": 100028,
+   "type": 1,
+   "up": 23,
+   "name": "五测-圣迹-5",
+   "kind": 1802144,
+   "urGuarantee": true,
+   "upGuarantee": false
+  },
+  {
+   "id": 100029,
+   "type": 1,
+   "up": 56,
+   "name": "五测-日轮公主-5",
+   "kind": 1802145,
+   "urGuarantee": true,
+   "upGuarantee": false
+  },
+  {
+   "id": 100030,
+   "type": 1,
+   "up": 8,
+   "name": "公测-爱法怜UP",
+   "kind": 1802256,
+   "urGuarantee": true,
+   "upGuarantee": true
+  },
+  {
+   "id": 100031,
+   "type": 1,
+   "up": 11,
+   "name": "公测-凯多尼娅UP",
+   "kind": 1802257,
+   "urGuarantee": true,
+   "upGuarantee": true
+  },
+  {
+   "id": 100032,
+   "type": 1,
+   "up": 13,
+   "name": "公测-阿卡莎UP",
+   "kind": 1802258,
+   "urGuarantee": true,
+   "upGuarantee": true
+  },
+  {
+   "id": 100033,
+   "type": 1,
+   "up": 22,
+   "name": "公测-古尔薇格UP",
+   "kind": 1802259,
+   "urGuarantee": true,
+   "upGuarantee": true
+  },
+  {
+   "id": 100034,
+   "type": 1,
+   "up": 51,
+   "name": "公测-托奈兰UP",
+   "kind": 1802260,
+   "urGuarantee": true,
+   "upGuarantee": true
+  },
+  {
+   "id": 100035,
+   "type": 1,
+   "up": 56,
+   "name": "公测-脱解UP",
+   "kind": 1802261,
+   "urGuarantee": true,
+   "upGuarantee": true
+  },
+  {
+   "id": 100036,
+   "type": 1,
+   "up": 70,
+   "name": "公测-米奈厄UP",
+   "kind": 1802262,
+   "urGuarantee": true,
+   "upGuarantee": true
+  },
+  {
+   "id": 100037,
+   "type": 1,
+   "up": 63,
+   "name": "星辰幻境-南奈尔UP",
+   "kind": 1802461,
+   "urGuarantee": true,
+   "upGuarantee": true
+  },
+  {
+   "id": 100038,
+   "type": 1,
+   "up": 38,
+   "name": "星辰幻境-梅莫菲斯UP",
+   "kind": 1802462,
+   "urGuarantee": true,
+   "upGuarantee": true
+  },
+  {
+   "id": 100039,
+   "type": 1,
+   "up": 51,
+   "name": "星辰幻镜后-托奈兰UP",
+   "kind": 1802260,
+   "urGuarantee": true,
+   "upGuarantee": true
+  },
+  {
+   "id": 100059,
+   "type": 1,
+   "up": 29,
+   "name": "海外限定召唤-瑟兰雅",
+   "kind": 1803000,
+   "urGuarantee": true,
+   "upGuarantee": true
+  },
+  {
+   "id": 100072,
+   "type": 1,
+   "up": 70,
+   "name": "海外12月11日-米奈厄UP",
+   "kind": 1802262,
+   "urGuarantee": true,
+   "upGuarantee": true
+  },
+  {
+   "id": 100073,
+   "type": 1,
+   "up": 11,
+   "name": "海外觉醒召唤12/16-凯多尼娅UP",
+   "kind": 1802257,
+   "urGuarantee": true,
+   "upGuarantee": true
+  },
+  {
+   "id": 100074,
+   "type": 1,
+   "up": 83,
+   "name": "海外限定召唤12/16 瑟希薇UP",
+   "kind": 1803000,
+   "urGuarantee": true,
+   "upGuarantee": true
+  },
+  {
+   "id": 100075,
+   "type": 1,
+   "up": 95,
+   "name": "海外限定召唤12/23 SP芙洛莱UP",
+   "kind": 1803000,
+   "urGuarantee": true,
+   "upGuarantee": true
+  },
+  {
+   "id": 100076,
+   "type": 1,
+   "up": 29,
+   "name": "海外限定召唤12/30 瑟兰雅UP",
+   "kind": 1803000,
+   "urGuarantee": true,
+   "upGuarantee": true
+  },
+  {
+   "id": 100083,
+   "type": 1,
+   "up": 110,
+   "name": "春节活动-卡普拉",
+   "kind": 1802461,
+   "urGuarantee": true,
+   "upGuarantee": true
+  },
+  {
+   "id": 100084,
+   "type": 1,
+   "up": 108,
+   "name": "春节活动-托奈兰",
+   "kind": 1802461,
+   "urGuarantee": true,
+   "upGuarantee": true
+  },
+  {
+   "id": 100085,
+   "type": 1,
+   "up": 106,
+   "name": "情人节活动-莎诺",
+   "kind": 1803000,
+   "urGuarantee": true,
+   "upGuarantee": true
+  },
+  {
+   "id": 100086,
+   "type": 1,
+   "up": 100,
+   "name": "情人节活动-阿墨莱",
+   "kind": 1803000,
+   "urGuarantee": true,
+   "upGuarantee": true
+  },
+  {
+   "id": 100087,
+   "type": 1,
+   "up": 72,
+   "name": "海外0111夏尔UP",
+   "kind": 1802256,
+   "urGuarantee": true,
+   "upGuarantee": true
+  },
+  {
+   "id": 100089,
+   "type": 1,
+   "up": 70,
+   "name": "海外0125-米奈厄",
+   "kind": 1802262,
+   "urGuarantee": true,
+   "upGuarantee": true
+  },
+  {
+   "id": 100090,
+   "type": 1,
+   "up": 23,
+   "name": "海外0118-凯瑟琳up",
+   "kind": 1802259,
+   "urGuarantee": true,
+   "upGuarantee": true
+  },
+  {
+   "id": 100091,
+   "type": 1,
+   "up": 11,
+   "name": "海外觉醒召唤12/16-凯多尼娅UP",
+   "kind": 1802257,
+   "urGuarantee": true,
+   "upGuarantee": true
+  },
+  {
+   "id": 100092,
+   "type": 1,
+   "up": 17,
+   "name": "海外觉醒召唤3/1-艾拉UP",
+   "kind": 1802256,
+   "urGuarantee": true,
+   "upGuarantee": true
+  },
+  {
+   "id": 100102,
+   "type": 1,
+   "up": 67,
+   "name": "海外梦境召唤3/8-辛妮UP",
+   "kind": 1802461,
+   "urGuarantee": true,
+   "upGuarantee": true
+  },
+  {
+   "id": 100103,
+   "type": 1,
+   "up": 63,
+   "name": "海外觉醒召唤3/15-南奈尔UP",
+   "kind": 1802256,
+   "urGuarantee": true,
+   "upGuarantee": true
+  },
+  {
+   "id": 100104,
+   "type": 1,
+   "up": 38,
+   "name": "海外觉醒召唤3/22-梅莫菲斯UP",
+   "kind": 1802256,
+   "urGuarantee": true,
+   "upGuarantee": true
+  },
+  {
+   "id": 100111,
+   "type": 1,
+   "up": 99,
+   "name": "海外-0331愚人节活动-艾迪恩",
+   "kind": 1802461,
+   "urGuarantee": true,
+   "upGuarantee": true
+  },
+  {
+   "id": 100112,
+   "type": 1,
+   "up": 0,
+   "name": "海外-元素卡池-水银UR",
+   "kind": 1803375,
+   "urGuarantee": true,
+   "upGuarantee": false
+  },
+  {
+   "id": 100113,
+   "type": 1,
+   "up": 0,
+   "name": "海外-元素卡池-盐石UR",
+   "kind": 1803375,
+   "urGuarantee": true,
+   "upGuarantee": false
+  },
+  {
+   "id": 100114,
+   "type": 1,
+   "up": 0,
+   "name": "海外-元素卡池-硫火UR",
+   "kind": 1803375,
+   "urGuarantee": true,
+   "upGuarantee": false
+  },
+  {
+   "id": 100115,
+   "type": 1,
+   "up": 64,
+   "name": "0421复活节活动第一周-伊莎贝拉UP",
+   "kind": 1802461,
+   "urGuarantee": true,
+   "upGuarantee": true
+  },
+  {
+   "id": 100116,
+   "type": 1,
+   "up": 39,
+   "name": "0428复活节活动第二周-拉芬UP",
+   "kind": 1802461,
+   "urGuarantee": true,
+   "upGuarantee": true
+  },
+  {
+   "id": 100117,
+   "type": 1,
+   "up": 64,
+   "name": "海外-0421复活节活动-伊莎贝拉UP",
+   "kind": 1802461,
+   "urGuarantee": true,
+   "upGuarantee": true
+  },
+  {
+   "id": 100118,
+   "type": 1,
+   "up": 39,
+   "name": "海外-0428复活节活动-拉芬UP",
+   "kind": 1802461,
+   "urGuarantee": true,
+   "upGuarantee": true
+  },
+  {
+   "id": 100119,
+   "type": 1,
+   "up": 89,
+   "name": "海外-0503暗之艾妮萌UP",
+   "kind": 1802461,
+   "urGuarantee": true,
+   "upGuarantee": true
+  },
+  {
+   "id": 110000,
+   "type": 1,
+   "up": 0,
+   "name": "灵魂召唤",
+   "kind": 1801704,
+   "urGuarantee": true,
+   "upGuarantee": false
+  },
+  {
+   "id": 200004,
+   "type": 2,
+   "up": 95013,
+   "name": "海外-阿卡莎专武UP",
+   "kind": 1802608,
+   "urGuarantee": true,
+   "upGuarantee": true
+  },
+  {
+   "id": 200005,
+   "type": 2,
+   "up": 95070,
+   "name": "海外-米奈厄专武UP",
+   "kind": 1802608,
+   "urGuarantee": true,
+   "upGuarantee": true
+  },
+  {
+   "id": 200006,
+   "type": 2,
+   "up": 95008,
+   "name": "海外-爱珐怜专武UP",
+   "kind": 1802608,
+   "urGuarantee": true,
+   "upGuarantee": true
+  },
+  {
+   "id": 200036,
+   "type": 2,
+   "up": 95064,
+   "name": "伊莎贝拉专武卡池",
+   "kind": 1802608,
+   "urGuarantee": true,
+   "upGuarantee": true
+  },
+  {
+   "id": 200037,
+   "type": 2,
+   "up": 95039,
+   "name": "拉芬专武卡池",
+   "kind": 1802608,
+   "urGuarantee": true,
+   "upGuarantee": true
+  },
+  {
+   "id": 300001,
+   "type": 2,
+   "up": 95010,
+   "name": "海外-芙洛莱专武UP",
+   "kind": 1802608,
+   "urGuarantee": true,
+   "upGuarantee": true
+  },
+  {
+   "id": 300002,
+   "type": 2,
+   "up": 95056,
+   "name": "海外-脱解专武UP",
+   "kind": 1802608,
+   "urGuarantee": true,
+   "upGuarantee": true
+  },
+  {
+   "id": 300003,
+   "type": 2,
+   "up": 95011,
+   "name": "海外-凯多尼娅专武UP",
+   "kind": 1802608,
+   "urGuarantee": true,
+   "upGuarantee": true
+  },
+  {
+   "id": 300004,
+   "type": 2,
+   "up": 95017,
+   "name": "海外-艾拉专武UP",
+   "kind": 1802608,
+   "urGuarantee": true,
+   "upGuarantee": true
+  },
+  {
+   "id": 300005,
+   "type": 2,
+   "up": 95008,
+   "name": "海外-爱珐怜专武UP",
+   "kind": 1802608,
+   "urGuarantee": true,
+   "upGuarantee": true
+  },
+  {
+   "id": 300006,
+   "type": 2,
+   "up": 95063,
+   "name": "海外-南奈尔专武UP",
+   "kind": 1802608,
+   "urGuarantee": true,
+   "upGuarantee": true
+  },
+  {
+   "id": 300007,
+   "type": 2,
+   "up": 95038,
+   "name": "海外-梅莫菲斯专武UP",
+   "kind": 1802608,
+   "urGuarantee": true,
+   "upGuarantee": true
+  },
+  {
+   "id": 300011,
+   "type": 2,
+   "up": 95099,
+   "name": "海外-0331艾迪恩专武",
+   "kind": 1802608,
+   "urGuarantee": true,
+   "upGuarantee": true
+  },
+  {
+   "id": 300012,
+   "type": 2,
+   "up": 95056,
+   "name": "海外-0412脱解专武",
+   "kind": 1802608,
+   "urGuarantee": true,
+   "upGuarantee": true
+  },
+  {
+   "id": 300013,
+   "type": 2,
+   "up": 95070,
+   "name": "海外-0413米奈厄专武",
+   "kind": 1802608,
+   "urGuarantee": true,
+   "upGuarantee": true
+  },
+  {
+   "id": 300014,
+   "type": 2,
+   "up": 95008,
+   "name": "海外-0414爱珐怜专武",
+   "kind": 1802608,
+   "urGuarantee": true,
+   "upGuarantee": true
+  },
+  {
+   "id": 300015,
+   "type": 2,
+   "up": 95064,
+   "name": "海外-伊莎贝拉专武",
+   "kind": 1802608,
+   "urGuarantee": true,
+   "upGuarantee": true
+  },
+  {
+   "id": 300016,
+   "type": 2,
+   "up": 95039,
+   "name": "海外-拉芬专武",
+   "kind": 1802608,
+   "urGuarantee": true,
+   "upGuarantee": true
+  },
+  {
+   "id": 300017,
+   "type": 2,
+   "up": 95089,
+   "name": "海外-暗之艾妮萌专武",
+   "kind": 1802608,
+   "urGuarantee": true,
+   "upGuarantee": true
+  },
+  {
+   "id": 300018,
+   "type": 2,
+   "up": 95039,
+   "name": "海外-拉芬专武卡池增加3ssr",
+   "kind": 1802608,
+   "urGuarantee": true,
+   "upGuarantee": true
+  },
+  {
+   "id": 300019,
+   "type": 2,
+   "up": 95053,
+   "name": "海外-爱迪希亚专武",
+   "kind": 1802608,
+   "urGuarantee": true,
+   "upGuarantee": true
+  },
+  {
+   "id": 300020,
+   "type": 2,
+   "up": 95079,
+   "name": "海外-辛布莉特专武",
+   "kind": 1802608,
+   "urGuarantee": true,
+   "upGuarantee": true
+  },
+  {
+   "id": 300021,
+   "type": 2,
+   "up": 95072,
+   "name": "海外-0524周更-夏尔专武UP",
+   "kind": 1802608,
+   "urGuarantee": true,
+   "upGuarantee": true
+  },
+  {
+   "id": 300022,
+   "type": 2,
+   "up": 95090,
+   "name": "海外-0531周更-蓓丝蒂专武UP",
+   "kind": 1802608,
+   "urGuarantee": true,
+   "upGuarantee": true
+  },
+  {
+   "id": 300023,
+   "type": 2,
+   "up": 95103,
+   "name": "海外-0607端午节活动-凝莎专武UP",
+   "kind": 1802608,
+   "urGuarantee": true,
+   "upGuarantee": true
+  },
+  {
+   "id": 300024,
+   "type": 2,
+   "up": 95102,
+   "name": "海外-0614端午节活动-脱解公主专武UP",
+   "kind": 1802608,
+   "urGuarantee": true,
+   "upGuarantee": true
+  },
+  {
+   "id": 300025,
+   "type": 2,
+   "up": 95071,
+   "name": "海外-玛特薇芙专武",
+   "kind": 1802608,
+   "urGuarantee": true,
+   "upGuarantee": true
+  },
+  {
+   "id": 300026,
+   "type": 2,
+   "up": 95092,
+   "name": "海外-儿童节 年幼阿卡莎专武",
+   "kind": 1802608,
+   "urGuarantee": true,
+   "upGuarantee": true
+  },
+  {
+   "id": 300027,
+   "type": 2,
+   "up": 95023,
+   "name": "海外-凯瑟琳专武",
+   "kind": 1802608,
+   "urGuarantee": true,
+   "upGuarantee": true
+  },
+  {
+   "id": 300028,
+   "type": 2,
+   "up": 95017,
+   "name": "海外-0719周更-艾拉专武UP",
+   "kind": 1802608,
+   "urGuarantee": true,
+   "upGuarantee": true
+  },
+  {
+   "id": 300029,
+   "type": 2,
+   "up": 95038,
+   "name": "海外-0722周更-梅莫菲斯专武UP",
+   "kind": 1802608,
+   "urGuarantee": true,
+   "upGuarantee": true
+  },
+  {
+   "id": 300030,
+   "type": 2,
+   "up": 95081,
+   "name": "海外-0726周更-神居专武UP",
+   "kind": 1802608,
+   "urGuarantee": true,
+   "upGuarantee": true
+  },
+  {
+   "id": 300031,
+   "type": 2,
+   "up": 95066,
+   "name": "海外-0719周更-荷恩专武UP",
+   "kind": 1802608,
+   "urGuarantee": true,
+   "upGuarantee": true
+  },
+  {
+   "id": 300032,
+   "type": 2,
+   "up": 95084,
+   "name": "海外-0802-埃舍雷专武",
+   "kind": 1802608,
+   "urGuarantee": true,
+   "upGuarantee": true
+  },
+  {
+   "id": 300033,
+   "type": 2,
+   "up": 95097,
+   "name": "海外-0809-菲莱诺希斯",
+   "kind": 1802608,
+   "urGuarantee": true,
+   "upGuarantee": true
+  },
+  {
+   "id": 300034,
+   "type": 2,
+   "up": 95095,
+   "name": "0816-偶像弗洛莱专武",
+   "kind": 1802608,
+   "urGuarantee": true,
+   "upGuarantee": true
+  },
+  {
+   "id": 300035,
+   "type": 2,
+   "up": 95083,
+   "name": "0823-瑟希薇专武",
+   "kind": 1802608,
+   "urGuarantee": true,
+   "upGuarantee": true
+  },
+  {
+   "id": 300036,
+   "type": 2,
+   "up": 95094,
+   "name": "达娜专武",
+   "kind": 1802608,
+   "urGuarantee": true,
+   "upGuarantee": true
+  },
+  {
+   "id": 300037,
+   "type": 2,
+   "up": 95088,
+   "name": "卡蜜利安专武",
+   "kind": 1802608,
+   "urGuarantee": true,
+   "upGuarantee": true
+  },
+  {
+   "id": 300038,
+   "type": 2,
+   "up": 95035,
+   "name": "莉莉娅专武",
+   "kind": 1802608,
+   "urGuarantee": true,
+   "upGuarantee": true
+  },
+  {
+   "id": 300039,
+   "type": 2,
+   "up": 95035,
+   "name": "莉莉娅专武",
+   "kind": 1802608,
+   "urGuarantee": true,
+   "upGuarantee": true
+  },
+  {
+   "id": 300040,
+   "type": 2,
+   "up": 95112,
+   "name": "葛淑丝专武",
+   "kind": 1802608,
+   "urGuarantee": true,
+   "upGuarantee": true
+  },
+  {
+   "id": 300041,
+   "type": 2,
+   "up": 95063,
+   "name": "南奈尔专武",
+   "kind": 1802608,
+   "urGuarantee": true,
+   "upGuarantee": true
+  },
+  {
+   "id": 300042,
+   "type": 2,
+   "up": 95038,
+   "name": "梅莫菲斯专武",
+   "kind": 1802608,
+   "urGuarantee": true,
+   "upGuarantee": true
+  },
+  {
+   "id": 300043,
+   "type": 2,
+   "up": 95091,
+   "name": "柯塔娜专武",
+   "kind": 1802608,
+   "urGuarantee": true,
+   "upGuarantee": true
+  },
+  {
+   "id": 300044,
+   "type": 2,
+   "up": 95112,
+   "name": "葛淑丝专武",
+   "kind": 1802608,
+   "urGuarantee": true,
+   "upGuarantee": true
+  },
+  {
+   "id": 300045,
+   "type": 2,
+   "up": 95120,
+   "name": "达奈莉姆专武",
+   "kind": 1802608,
+   "urGuarantee": true,
+   "upGuarantee": true
+  },
+  {
+   "id": 300046,
+   "type": 2,
+   "up": 95113,
+   "name": "皎专武",
+   "kind": 1802608,
+   "urGuarantee": true,
+   "upGuarantee": true
+  },
+  {
+   "id": 300047,
+   "type": 2,
+   "up": 95111,
+   "name": "安格泠专武",
+   "kind": 1802608,
+   "urGuarantee": true,
+   "upGuarantee": true
+  },
+  {
+   "id": 300048,
+   "type": 2,
+   "up": 95029,
+   "name": "瑟兰雅专武",
+   "kind": 1802608,
+   "urGuarantee": true,
+   "upGuarantee": true
+  },
+  {
+   "id": 300049,
+   "type": 2,
+   "up": 95108,
+   "name": "夜之托奈兰专武",
+   "kind": 1802608,
+   "urGuarantee": true,
+   "upGuarantee": true
+  },
+  {
+   "id": 300050,
+   "type": 2,
+   "up": 95115,
+   "name": "绯之诺忒娜专武",
+   "kind": 1802608,
+   "urGuarantee": true,
+   "upGuarantee": true
+  },
+  {
+   "id": 300051,
+   "type": 2,
+   "up": 95109,
+   "name": "散华专武",
+   "kind": 1802608,
+   "urGuarantee": true,
+   "upGuarantee": true
+  },
+  {
+   "id": 300052,
+   "type": 2,
+   "up": 95080,
+   "name": "纳莎专武",
+   "kind": 1802608,
+   "urGuarantee": true,
+   "upGuarantee": true
+  },
+  {
+   "id": 300053,
+   "type": 2,
+   "up": 95119,
+   "name": "莉可妮丝专武",
+   "kind": 1802608,
+   "urGuarantee": true,
+   "upGuarantee": true
+  },
+  {
+   "id": 300054,
+   "type": 2,
+   "up": 95051,
+   "name": "托奈兰专武",
+   "kind": 1802608,
+   "urGuarantee": true,
+   "upGuarantee": true
+  },
+  {
+   "id": 300055,
+   "type": 2,
+   "up": 95066,
+   "name": "荷恩专武",
+   "kind": 1802608,
+   "urGuarantee": true,
+   "upGuarantee": true
+  },
+  {
+   "id": 300056,
+   "type": 2,
+   "up": 95110,
+   "name": "新春猛兽专武",
+   "kind": 1802608,
+   "urGuarantee": true,
+   "upGuarantee": true
+  },
+  {
+   "id": 300057,
+   "type": 2,
+   "up": 95101,
+   "name": "贝拉薇塔专武",
+   "kind": 1802608,
+   "urGuarantee": true,
+   "upGuarantee": true
+  },
+  {
+   "id": 300058,
+   "type": 2,
+   "up": 95107,
+   "name": "奈解专武",
+   "kind": 1802608,
+   "urGuarantee": true,
+   "upGuarantee": true
+  },
+  {
+   "id": 300059,
+   "type": 2,
+   "up": 95105,
+   "name": "柯莱尔专武",
+   "kind": 1802608,
+   "urGuarantee": true,
+   "upGuarantee": true
+  },
+  {
+   "id": 300060,
+   "type": 2,
+   "up": -1,
+   "name": "常驻专武1",
+   "kind": 1802608,
+   "urGuarantee": true,
+   "upGuarantee": false
+  },
+  {
+   "id": 300061,
+   "type": 2,
+   "up": 95122,
+   "name": "鸢花颂歌 灏专武",
+   "kind": 1802608,
+   "urGuarantee": true,
+   "upGuarantee": true
+  },
+  {
+   "id": 300062,
+   "type": 2,
+   "up": 95121,
+   "name": "疾兔呈祥 夕音专武",
+   "kind": 1802608,
+   "urGuarantee": true,
+   "upGuarantee": true
+  },
+  {
+   "id": 300063,
+   "type": 2,
+   "up": 95091,
+   "name": "圣裁者 柯塔娜专武",
+   "kind": 1802608,
+   "urGuarantee": true,
+   "upGuarantee": true
+  },
+  {
+   "id": 300064,
+   "type": 2,
+   "up": 95104,
+   "name": "无尽幻境 优·波莉本专武",
+   "kind": 1802608,
+   "urGuarantee": true,
+   "upGuarantee": true
+  },
+  {
+   "id": 300065,
+   "type": 2,
+   "up": -1,
+   "name": "常驻专武2",
+   "kind": 1802608,
+   "urGuarantee": true,
+   "upGuarantee": false
+  },
+  {
+   "id": 300066,
+   "type": 2,
+   "up": 95123,
+   "name": "雪啡专武",
+   "kind": 1802608,
+   "urGuarantee": true,
+   "upGuarantee": true
+  },
+  {
+   "id": 300067,
+   "type": 2,
+   "up": 95103,
+   "name": "凝莎专武",
+   "kind": 1802608,
+   "urGuarantee": true,
+   "upGuarantee": true
+  },
+  {
+   "id": 300068,
+   "type": 2,
+   "up": 95102,
+   "name": "脱解公主专武",
+   "kind": 1802608,
+   "urGuarantee": true,
+   "upGuarantee": true
+  },
+  {
+   "id": 400001,
+   "type": 1,
+   "up": 53,
+   "name": "海外-泳装活动-爱迪希亚",
+   "kind": 1803000,
+   "urGuarantee": true,
+   "upGuarantee": true
+  },
+  {
+   "id": 400002,
+   "type": 1,
+   "up": 79,
+   "name": "海外-泳装活动-辛布莉特",
+   "kind": 1803000,
+   "urGuarantee": true,
+   "upGuarantee": true
+  },
+  {
+   "id": 400003,
+   "type": 1,
+   "up": 72,
+   "name": "海外-0524觉醒召唤-夏尔UP",
+   "kind": 1802256,
+   "urGuarantee": true,
+   "upGuarantee": true
+  },
+  {
+   "id": 400004,
+   "type": 1,
+   "up": 90,
+   "name": "海外-0531梦境召唤-蓓丝蒂UP",
+   "kind": 1802461,
+   "urGuarantee": true,
+   "upGuarantee": true
+  },
+  {
+   "id": 400005,
+   "type": 1,
+   "up": 103,
+   "name": "海外-0607端午节活动-凝莎UP",
+   "kind": 1802461,
+   "urGuarantee": true,
+   "upGuarantee": true
+  },
+  {
+   "id": 400006,
+   "type": 1,
+   "up": 102,
+   "name": "海外-0614端午节活动-脱解公主UP",
+   "kind": 1802461,
+   "urGuarantee": true,
+   "upGuarantee": true
+  },
+  {
+   "id": 400007,
+   "type": 1,
+   "up": 0,
+   "name": "海外-元素卡池-水银UR",
+   "kind": 1803375,
+   "urGuarantee": true,
+   "upGuarantee": false
+  },
+  {
+   "id": 400008,
+   "type": 1,
+   "up": 71,
+   "name": "海外-0621觉醒召唤-玛特薇芙UP",
+   "kind": 1802256,
+   "urGuarantee": true,
+   "upGuarantee": true
+  },
+  {
+   "id": 400009,
+   "type": 1,
+   "up": 92,
+   "name": "海外-0705梦境召唤-年幼阿卡莎UP",
+   "kind": 1802461,
+   "urGuarantee": true,
+   "upGuarantee": true
+  },
+  {
+   "id": 400010,
+   "type": 1,
+   "up": 23,
+   "name": "海外-0712觉醒召唤-凯瑟琳UP",
+   "kind": 1802256,
+   "urGuarantee": true,
+   "upGuarantee": true
+  },
+  {
+   "id": 400011,
+   "type": 1,
+   "up": 0,
+   "name": "海外-元素卡池-盐石UR",
+   "kind": 1803375,
+   "urGuarantee": true,
+   "upGuarantee": false
+  },
+  {
+   "id": 400012,
+   "type": 1,
+   "up": 17,
+   "name": "海外-0719觉醒召唤-艾拉UP",
+   "kind": 1802256,
+   "urGuarantee": true,
+   "upGuarantee": true
+  },
+  {
+   "id": 400013,
+   "type": 1,
+   "up": 38,
+   "name": "海外-0722觉醒召唤-梅莫菲斯UP",
+   "kind": 1802256,
+   "urGuarantee": true,
+   "upGuarantee": true
+  },
+  {
+   "id": 400014,
+   "type": 1,
+   "up": 81,
+   "name": "海外-0726觉醒召唤-神居UP",
+   "kind": 1802256,
+   "urGuarantee": true,
+   "upGuarantee": true
+  },
+  {
+   "id": 400015,
+   "type": 1,
+   "up": 84,
+   "name": "海外-0802-梦境召唤-埃舍雷UP",
+   "kind": 1802461,
+   "urGuarantee": true,
+   "upGuarantee": true
+  },
+  {
+   "id": 400016,
+   "type": 1,
+   "up": 97,
+   "name": "海外-0809-梦境召唤-菲莱诺希丝UP",
+   "kind": 1802461,
+   "urGuarantee": true,
+   "upGuarantee": true
+  },
+  {
+   "id": 400017,
+   "type": 1,
+   "up": 0,
+   "name": "海外-元素卡池-硫火UR",
+   "kind": 1803375,
+   "urGuarantee": true,
+   "upGuarantee": false
+  },
+  {
+   "id": 400018,
+   "type": 1,
+   "up": 95,
+   "name": "海外-应援活动-偶像弗洛莱",
+   "kind": 1803000,
+   "urGuarantee": true,
+   "upGuarantee": true
+  },
+  {
+   "id": 400019,
+   "type": 1,
+   "up": 83,
+   "name": "海外-应援活动-瑟希薇",
+   "kind": 1803000,
+   "urGuarantee": true,
+   "upGuarantee": true
+  },
+  {
+   "id": 400020,
+   "type": 1,
+   "up": 94,
+   "name": "海外-第六章-女神达娜",
+   "kind": 1802461,
+   "urGuarantee": true,
+   "upGuarantee": true
+  },
+  {
+   "id": 400021,
+   "type": 1,
+   "up": 88,
+   "name": "海外-第六章-卡蜜利安",
+   "kind": 1802461,
+   "urGuarantee": true,
+   "upGuarantee": true
+  },
+  {
+   "id": 400022,
+   "type": 1,
+   "up": 0,
+   "name": "海外-元素卡池-水银UR",
+   "kind": 1803375,
+   "urGuarantee": true,
+   "upGuarantee": false
+  },
+  {
+   "id": 400023,
+   "type": 1,
+   "up": 112,
+   "name": "星辰幻境复刻-葛淑丝",
+   "kind": 1802461,
+   "urGuarantee": true,
+   "upGuarantee": true
+  },
+  {
+   "id": 400024,
+   "type": 1,
+   "up": 63,
+   "name": "星辰幻境复刻-南奈尔",
+   "kind": 1802256,
+   "urGuarantee": true,
+   "upGuarantee": true
+  },
+  {
+   "id": 400025,
+   "type": 1,
+   "up": 38,
+   "name": "星辰幻境复刻-梅莫菲斯",
+   "kind": 1802256,
+   "urGuarantee": true,
+   "upGuarantee": true
+  },
+  {
+   "id": 400026,
+   "type": 1,
+   "up": 112,
+   "name": "星辰幻境复刻-葛淑丝2",
+   "kind": 1802461,
+   "urGuarantee": true,
+   "upGuarantee": true
+  },
+  {
+   "id": 400027,
+   "type": 1,
+   "up": 120,
+   "name": "限定召唤-达奈莉姆",
+   "kind": 1803000,
+   "urGuarantee": true,
+   "upGuarantee": true
+  },
+  {
+   "id": 400028,
+   "type": 1,
+   "up": 113,
+   "name": "限定召唤-皎",
+   "kind": 1803000,
+   "urGuarantee": true,
+   "upGuarantee": true
+  },
+  {
+   "id": 400029,
+   "type": 1,
+   "up": 0,
+   "name": "海外-元素卡池-盐石UR",
+   "kind": 1803375,
+   "urGuarantee": true,
+   "upGuarantee": false
+  },
+  {
+   "id": 400030,
+   "type": 1,
+   "up": 111,
+   "name": "海外-梦境召唤-安格泠",
+   "kind": 1802461,
+   "urGuarantee": true,
+   "upGuarantee": true
+  },
+  {
+   "id": 400031,
+   "type": 1,
+   "up": 29,
+   "name": "海外限定召唤-瑟兰雅",
+   "kind": 1803000,
+   "urGuarantee": true,
+   "upGuarantee": true
+  },
+  {
+   "id": 400032,
+   "type": 1,
+   "up": 108,
+   "name": "海外-觉醒召唤-夜之托奈兰",
+   "kind": 1802256,
+   "urGuarantee": true,
+   "upGuarantee": true
+  },
+  {
+   "id": 400033,
+   "type": 1,
+   "up": 0,
+   "name": "海外-元素卡池-硫火UR",
+   "kind": 1803375,
+   "urGuarantee": true,
+   "upGuarantee": false
+  },
+  {
+   "id": 400034,
+   "type": 1,
+   "up": 115,
+   "name": "海外-梦境召唤-绯之诺忒娜",
+   "kind": 1802461,
+   "urGuarantee": true,
+   "upGuarantee": true
+  },
+  {
+   "id": 400035,
+   "type": 1,
+   "up": 109,
+   "name": "海外-梦境召唤-散华",
+   "kind": 1802461,
+   "urGuarantee": true,
+   "upGuarantee": true
+  },
+  {
+   "id": 400036,
+   "type": 1,
+   "up": 80,
+   "name": "海外-觉醒召唤-纳莎",
+   "kind": 1802256,
+   "urGuarantee": true,
+   "upGuarantee": true
+  },
+  {
+   "id": 400037,
+   "type": 1,
+   "up": 119,
+   "name": "莉可妮丝-梦境召唤",
+   "kind": 1802461,
+   "urGuarantee": true,
+   "upGuarantee": true
+  },
+  {
+   "id": 400038,
+   "type": 1,
+   "up": 51,
+   "name": "海外-觉醒召唤-托奈兰",
+   "kind": 1802256,
+   "urGuarantee": true,
+   "upGuarantee": true
+  },
+  {
+   "id": 400039,
+   "type": 1,
+   "up": 66,
+   "name": "海外-觉醒召唤-荷恩",
+   "kind": 1802256,
+   "urGuarantee": true,
+   "upGuarantee": true
+  },
+  {
+   "id": 400040,
+   "type": 1,
+   "up": 110,
+   "name": "海外-觉醒召唤-卡普拉",
+   "kind": 1802256,
+   "urGuarantee": true,
+   "upGuarantee": true
+  },
+  {
+   "id": 400041,
+   "type": 1,
+   "up": 0,
+   "name": "海外-元素卡池-水银UR",
+   "kind": 1803375,
+   "urGuarantee": true,
+   "upGuarantee": false
+  },
+  {
+   "id": 400042,
+   "type": 1,
+   "up": 107,
+   "name": "梦境召唤-魂之刃 奈解",
+   "kind": 1802461,
+   "urGuarantee": true,
+   "upGuarantee": true
+  },
+  {
+   "id": 400043,
+   "type": 1,
+   "up": 105,
+   "name": "梦境召唤-闪耀少女 柯莱尔",
+   "kind": 1802461,
+   "urGuarantee": true,
+   "upGuarantee": true
+  },
+  {
+   "id": 400044,
+   "type": 1,
+   "up": 106,
+   "name": "限定召唤-健康之愿 莎诺",
+   "kind": 1803000,
+   "urGuarantee": true,
+   "upGuarantee": true
+  },
+  {
+   "id": 400045,
+   "type": 1,
+   "up": 100,
+   "name": "限定召唤-情感诊疗师 阿墨莱",
+   "kind": 1803000,
+   "urGuarantee": true,
+   "upGuarantee": true
+  },
+  {
+   "id": 400046,
+   "type": 1,
+   "up": 0,
+   "name": "元素召唤-盐石",
+   "kind": 1803375,
+   "urGuarantee": true,
+   "upGuarantee": false
+  },
+  {
+   "id": 400047,
+   "type": 1,
+   "up": 122,
+   "name": "梦境召唤-鸢花颂歌 灏",
+   "kind": 1802461,
+   "urGuarantee": true,
+   "upGuarantee": true
+  },
+  {
+   "id": 400048,
+   "type": 1,
+   "up": 121,
+   "name": "梦境召唤-疾兔呈祥 夕音",
+   "kind": 1802461,
+   "urGuarantee": true,
+   "upGuarantee": true
+  },
+  {
+   "id": 400049,
+   "type": 1,
+   "up": 91,
+   "name": "觉醒召唤-圣裁者 柯塔那",
+   "kind": 1802256,
+   "urGuarantee": true,
+   "upGuarantee": true
+  },
+  {
+   "id": 400050,
+   "type": 1,
+   "up": 0,
+   "name": "海外-元素卡池-硫火UR",
+   "kind": 1803375,
+   "urGuarantee": true,
+   "upGuarantee": false
+  },
+  {
+   "id": 400051,
+   "type": 1,
+   "up": 123,
+   "name": "梦境召唤-甜味速递 雪啡",
+   "kind": 1802461,
+   "urGuarantee": true,
+   "upGuarantee": true
+  },
+  {
+   "id": 400052,
+   "type": 1,
+   "up": 103,
+   "name": "觉醒召唤-林间笑语 凝莎",
+   "kind": 1802256,
+   "urGuarantee": true,
+   "upGuarantee": true
+  },
+  {
+   "id": 400053,
+   "type": 1,
+   "up": 102,
+   "name": "觉醒召唤-回忆花语 脱解公主",
+   "kind": 1802256,
+   "urGuarantee": true,
+   "upGuarantee": true
+  },
+  {
+   "id": 400054,
+   "type": 1,
+   "up": 0,
+   "name": "海外-元素卡池-水银UR",
+   "kind": 1803375,
+   "urGuarantee": true,
+   "upGuarantee": false
+  }
+ ],
+ "roles": [
+  {
+   "id": 1,
+   "rarity": 2,
+   "name": "$heroine$"
+  },
+  {
+   "id": 2,
+   "rarity": 2,
+   "name": "柯萝谢"
+  },
+  {
+   "id": 3,
+   "rarity": 2,
+   "name": "未来"
+  },
+  {
+   "id": 4,
+   "rarity": 1,
+   "name": "优丽雅"
+  },
+  {
+   "id": 5,
+   "rarity": 3,
+   "name": "废弃"
+  },
+  {
+   "id": 6,
+   "rarity": 3,
+   "name": "薇妲尔"
+  },
+  {
+   "id": 7,
+   "rarity": 1,
+   "name": "废弃"
+  },
+  {
+   "id": 8,
+   "rarity": 4,
+   "name": "爱珐怜"
+  },
+  {
+   "id": 9,
+   "rarity": 1,
+   "name": "普利姆拉"
+  },
+  {
+   "id": 10,
+   "rarity": 4,
+   "name": "芙洛莱"
+  },
+  {
+   "id": 11,
+   "rarity": 4,
+   "name": "凯多尼娅"
+  },
+  {
+   "id": 12,
+   "rarity": 4,
+   "name": "艾妮萌"
+  },
+  {
+   "id": 13,
+   "rarity": 4,
+   "name": "阿卡莎"
+  },
+  {
+   "id": 14,
+   "rarity": 2,
+   "name": "奈茉茜"
+  },
+  {
+   "id": 15,
+   "rarity": 2,
+   "name": "帕嘉妮"
+  },
+  {
+   "id": 16,
+   "rarity": 2,
+   "name": "奥塔薇娅"
+  },
+  {
+   "id": 17,
+   "rarity": 4,
+   "name": "艾拉"
+  },
+  {
+   "id": 18,
+   "rarity": 3,
+   "name": "玉"
+  },
+  {
+   "id": 19,
+   "rarity": 2,
+   "name": "命"
+  },
+  {
+   "id": 20,
+   "rarity": 1,
+   "name": "废弃"
+  },
+  {
+   "id": 21,
+   "rarity": 1,
+   "name": "斯瓦尔巴"
+  },
+  {
+   "id": 22,
+   "rarity": 4,
+   "name": "古尔薇格"
+  },
+  {
+   "id": 23,
+   "rarity": 4,
+   "name": "凯瑟琳"
+  },
+  {
+   "id": 24,
+   "rarity": 2,
+   "name": "谢尔妮"
+  },
+  {
+   "id": 25,
+   "rarity": 3,
+   "name": "达修斯"
+  },
+  {
+   "id": 26,
+   "rarity": 2,
+   "name": "露西亚"
+  },
+  {
+   "id": 27,
+   "rarity": 2,
+   "name": "凯忒丝"
+  },
+  {
+   "id": 28,
+   "rarity": 3,
+   "name": "薇奥拉"
+  },
+  {
+   "id": 29,
+   "rarity": 4,
+   "name": "瑟兰雅"
+  },
+  {
+   "id": 30,
+   "rarity": 3,
+   "name": "阿迦娜"
+  },
+  {
+   "id": 31,
+   "rarity": 3,
+   "name": "废弃"
+  },
+  {
+   "id": 32,
+   "rarity": 2,
+   "name": "伊利斯"
+  },
+  {
+   "id": 33,
+   "rarity": 3,
+   "name": "希奈缇娅"
+  },
+  {
+   "id": 34,
+   "rarity": 3,
+   "name": "夏芙尔"
+  },
+  {
+   "id": 35,
+   "rarity": 5,
+   "name": "莉莉娅"
+  },
+  {
+   "id": 36,
+   "rarity": 1,
+   "name": "卡丝庇妲"
+  },
+  {
+   "id": 38,
+   "rarity": 4,
+   "name": "梅莫菲斯"
+  },
+  {
+   "id": 39,
+   "rarity": 4,
+   "name": "拉芬"
+  },
+  {
+   "id": 40,
+   "rarity": 2,
+   "name": "麻里奈"
+  },
+  {
+   "id": 41,
+   "rarity": 3,
+   "name": "乌斯庇娅"
+  },
+  {
+   "id": 42,
+   "rarity": 3,
+   "name": "阿鵺伦"
+  },
+  {
+   "id": 43,
+   "rarity": 3,
+   "name": "诺伦"
+  },
+  {
+   "id": 44,
+   "rarity": 1,
+   "name": "帕玫"
+  },
+  {
+   "id": 45,
+   "rarity": 2,
+   "name": "达娜"
+  },
+  {
+   "id": 46,
+   "rarity": 1,
+   "name": "露索尼亚"
+  },
+  {
+   "id": 47,
+   "rarity": 3,
+   "name": "诺忒娜"
+  },
+  {
+   "id": 48,
+   "rarity": 3,
+   "name": "奇芬"
+  },
+  {
+   "id": 49,
+   "rarity": 2,
+   "name": "尤露古"
+  },
+  {
+   "id": 50,
+   "rarity": 4,
+   "name": "废弃"
+  },
+  {
+   "id": 51,
+   "rarity": 4,
+   "name": "托奈兰"
+  },
+  {
+   "id": 52,
+   "rarity": 2,
+   "name": "尤妲娅"
+  },
+  {
+   "id": 53,
+   "rarity": 4,
+   "name": "爱迪希亚"
+  },
+  {
+   "id": 54,
+   "rarity": 3,
+   "name": "嘉代提斯"
+  },
+  {
+   "id": 55,
+   "rarity": 3,
+   "name": "伊&露"
+  },
+  {
+   "id": 56,
+   "rarity": 4,
+   "name": "脱解"
+  },
+  {
+   "id": 57,
+   "rarity": 1,
+   "name": "阿维尔"
+  },
+  {
+   "id": 58,
+   "rarity": 2,
+   "name": "废弃"
+  },
+  {
+   "id": 59,
+   "rarity": 3,
+   "name": "鸾"
+  },
+  {
+   "id": 60,
+   "rarity": 4,
+   "name": "废弃"
+  },
+  {
+   "id": 61,
+   "rarity": 3,
+   "name": "由依"
+  },
+  {
+   "id": 62,
+   "rarity": 4,
+   "name": "纳莎（需要换ID）"
+  },
+  {
+   "id": 63,
+   "rarity": 4,
+   "name": "南奈尔"
+  },
+  {
+   "id": 64,
+   "rarity": 4,
+   "name": "伊莎贝拉"
+  },
+  {
+   "id": 65,
+   "rarity": 3,
+   "name": "拉·柯莉玛"
+  },
+  {
+   "id": 66,
+   "rarity": 4,
+   "name": "荷恩"
+  },
+  {
+   "id": 67,
+   "rarity": 4,
+   "name": "辛妮"
+  },
+  {
+   "id": 68,
+   "rarity": 3,
+   "name": "多琳"
+  },
+  {
+   "id": 69,
+   "rarity": 3,
+   "name": "玛娅维尔"
+  },
+  {
+   "id": 70,
+   "rarity": 4,
+   "name": "米奈厄"
+  },
+  {
+   "id": 71,
+   "rarity": 4,
+   "name": "玛特薇芙"
+  },
+  {
+   "id": 72,
+   "rarity": 4,
+   "name": "夏尔"
+  },
+  {
+   "id": 73,
+   "rarity": 2,
+   "name": "露达"
+  },
+  {
+   "id": 74,
+   "rarity": 2,
+   "name": "希尔达"
+  },
+  {
+   "id": 75,
+   "rarity": 1,
+   "name": "菲"
+  },
+  {
+   "id": 76,
+   "rarity": 2,
+   "name": "莫尔提茉"
+  },
+  {
+   "id": 78,
+   "rarity": 3,
+   "name": "水月"
+  },
+  {
+   "id": 79,
+   "rarity": 4,
+   "name": "辛布莉特"
+  },
+  {
+   "id": 80,
+   "rarity": 4,
+   "name": "纳莎"
+  },
+  {
+   "id": 81,
+   "rarity": 4,
+   "name": "神居"
+  },
+  {
+   "id": 82,
+   "rarity": 4,
+   "name": "地狱之焰"
+  },
+  {
+   "id": 83,
+   "rarity": 4,
+   "name": "瑟希薇"
+  },
+  {
+   "id": 84,
+   "rarity": 4,
+   "name": "埃舍雷"
+  },
+  {
+   "id": 85,
+   "rarity": 4,
+   "name": "弗莱尔"
+  },
+  {
+   "id": 86,
+   "rarity": 3,
+   "name": "费吉亚"
+  },
+  {
+   "id": 88,
+   "rarity": 4,
+   "name": "卡蜜莉安"
+  },
+  {
+   "id": 89,
+   "rarity": 4,
+   "name": "暗之艾妮萌"
+  },
+  {
+   "id": 90,
+   "rarity": 4,
+   "name": "蓓丝蒂"
+  },
+  {
+   "id": 91,
+   "rarity": 4,
+   "name": "柯塔娜"
+  },
+  {
+   "id": 92,
+   "rarity": 4,
+   "name": "年幼阿卡莎"
+  },
+  {
+   "id": 94,
+   "rarity": 4,
+   "name": "女神达娜"
+  },
+  {
+   "id": 95,
+   "rarity": 4,
+   "name": "芙洛莱"
+  },
+  {
+   "id": 97,
+   "rarity": 4,
+   "name": "菲莱诺希丝"
+  },
+  {
+   "id": 98,
+   "rarity": 4,
+   "name": "玛嘉·茜姬"
+  },
+  {
+   "id": 99,
+   "rarity": 4,
+   "name": "艾迪恩"
+  },
+  {
+   "id": 100,
+   "rarity": 4,
+   "name": "阿墨莱"
+  },
+  {
+   "id": 101,
+   "rarity": 4,
+   "name": "贝拉薇塔"
+  },
+  {
+   "id": 102,
+   "rarity": 4,
+   "name": "脱解公主"
+  },
+  {
+   "id": 103,
+   "rarity": 4,
+   "name": "凝莎"
+  },
+  {
+   "id": 104,
+   "rarity": 4,
+   "name": "优·波莉本"
+  },
+  {
+   "id": 105,
+   "rarity": 4,
+   "name": "柯莱尔"
+  },
+  {
+   "id": 106,
+   "rarity": 4,
+   "name": "莎诺"
+  },
+  {
+   "id": 107,
+   "rarity": 4,
+   "name": "奈解"
+  },
+  {
+   "id": 108,
+   "rarity": 4,
+   "name": "夜之托奈兰"
+  },
+  {
+   "id": 109,
+   "rarity": 4,
+   "name": "散华"
+  },
+  {
+   "id": 110,
+   "rarity": 4,
+   "name": "卡普拉"
+  },
+  {
+   "id": 111,
+   "rarity": 4,
+   "name": "安格泠"
+  },
+  {
+   "id": 112,
+   "rarity": 4,
+   "name": "葛淑丝"
+  },
+  {
+   "id": 113,
+   "rarity": 4,
+   "name": "皎"
+  },
+  {
+   "id": 115,
+   "rarity": 4,
+   "name": "永夜诺忒娜"
+  },
+  {
+   "id": 117,
+   "rarity": 4,
+   "name": "珂莉俄丝"
+  },
+  {
+   "id": 119,
+   "rarity": 4,
+   "name": "莉可妮丝"
+  },
+  {
+   "id": 120,
+   "rarity": 4,
+   "name": "达奈莉姆"
+  },
+  {
+   "id": 121,
+   "rarity": 4,
+   "name": "夕音"
+  },
+  {
+   "id": 122,
+   "rarity": 4,
+   "name": "灏"
+  },
+  {
+   "id": 123,
+   "rarity": 4,
+   "name": "甜味速递"
+  },
+  {
+   "id": 124,
+   "rarity": 4,
+   "name": "翡翠之心"
+  }
+ ],
+ "roleItems": [
+  {
+   "id": 40000,
+   "roleid": 1
+  },
+  {
+   "id": 40001,
+   "roleid": 2
+  },
+  {
+   "id": 40002,
+   "roleid": 3
+  },
+  {
+   "id": 40003,
+   "roleid": 4
+  },
+  {
+   "id": 40004,
+   "roleid": 5
+  },
+  {
+   "id": 40005,
+   "roleid": 6
+  },
+  {
+   "id": 40006,
+   "roleid": 7
+  },
+  {
+   "id": 40007,
+   "roleid": 8
+  },
+  {
+   "id": 40008,
+   "roleid": 9
+  },
+  {
+   "id": 40009,
+   "roleid": 10
+  },
+  {
+   "id": 40010,
+   "roleid": 11
+  },
+  {
+   "id": 40011,
+   "roleid": 12
+  },
+  {
+   "id": 40012,
+   "roleid": 13
+  },
+  {
+   "id": 40013,
+   "roleid": 14
+  },
+  {
+   "id": 40014,
+   "roleid": 15
+  },
+  {
+   "id": 40015,
+   "roleid": 16
+  },
+  {
+   "id": 40016,
+   "roleid": 17
+  },
+  {
+   "id": 40017,
+   "roleid": 18
+  },
+  {
+   "id": 40018,
+   "roleid": 19
+  },
+  {
+   "id": 40019,
+   "roleid": 20
+  },
+  {
+   "id": 40020,
+   "roleid": 21
+  },
+  {
+   "id": 40021,
+   "roleid": 22
+  },
+  {
+   "id": 40022,
+   "roleid": 23
+  },
+  {
+   "id": 40023,
+   "roleid": 24
+  },
+  {
+   "id": 40024,
+   "roleid": 25
+  },
+  {
+   "id": 40025,
+   "roleid": 26
+  },
+  {
+   "id": 40026,
+   "roleid": 27
+  },
+  {
+   "id": 40027,
+   "roleid": 28
+  },
+  {
+   "id": 40028,
+   "roleid": 29
+  },
+  {
+   "id": 40029,
+   "roleid": 30
+  },
+  {
+   "id": 40030,
+   "roleid": 31
+  },
+  {
+   "id": 40031,
+   "roleid": 32
+  },
+  {
+   "id": 40032,
+   "roleid": 33
+  },
+  {
+   "id": 40033,
+   "roleid": 34
+  },
+  {
+   "id": 40034,
+   "roleid": 35
+  },
+  {
+   "id": 40035,
+   "roleid": 36
+  },
+  {
+   "id": 40037,
+   "roleid": 38
+  },
+  {
+   "id": 40038,
+   "roleid": 39
+  },
+  {
+   "id": 40039,
+   "roleid": 40
+  },
+  {
+   "id": 40040,
+   "roleid": 41
+  },
+  {
+   "id": 40041,
+   "roleid": 42
+  },
+  {
+   "id": 40042,
+   "roleid": 43
+  },
+  {
+   "id": 40043,
+   "roleid": 44
+  },
+  {
+   "id": 40045,
+   "roleid": 45
+  },
+  {
+   "id": 40046,
+   "roleid": 47
+  },
+  {
+   "id": 40047,
+   "roleid": 48
+  },
+  {
+   "id": 40048,
+   "roleid": 49
+  },
+  {
+   "id": 40049,
+   "roleid": 57
+  },
+  {
+   "id": 40050,
+   "roleid": 51
+  },
+  {
+   "id": 40051,
+   "roleid": 52
+  },
+  {
+   "id": 40052,
+   "roleid": 53
+  },
+  {
+   "id": 40053,
+   "roleid": 54
+  },
+  {
+   "id": 40054,
+   "roleid": 55
+  },
+  {
+   "id": 40055,
+   "roleid": 56
+  },
+  {
+   "id": 40057,
+   "roleid": 58
+  },
+  {
+   "id": 40058,
+   "roleid": 59
+  },
+  {
+   "id": 40059,
+   "roleid": 81
+  },
+  {
+   "id": 40060,
+   "roleid": 61
+  },
+  {
+   "id": 40061,
+   "roleid": 62
+  },
+  {
+   "id": 40062,
+   "roleid": 63
+  },
+  {
+   "id": 40063,
+   "roleid": 64
+  },
+  {
+   "id": 40064,
+   "roleid": 65
+  },
+  {
+   "id": 40065,
+   "roleid": 66
+  },
+  {
+   "id": 40066,
+   "roleid": 67
+  },
+  {
+   "id": 40067,
+   "roleid": 68
+  },
+  {
+   "id": 40068,
+   "roleid": 69
+  },
+  {
+   "id": 40069,
+   "roleid": 70
+  },
+  {
+   "id": 40070,
+   "roleid": 71
+  },
+  {
+   "id": 40071,
+   "roleid": 72
+  },
+  {
+   "id": 40072,
+   "roleid": 73
+  },
+  {
+   "id": 40073,
+   "roleid": 74
+  },
+  {
+   "id": 40074,
+   "roleid": 75
+  },
+  {
+   "id": 40075,
+   "roleid": 76
+  },
+  {
+   "id": 40078,
+   "roleid": 80
+  },
+  {
+   "id": 40079,
+   "roleid": 78
+  },
+  {
+   "id": 40080,
+   "roleid": 79
+  },
+  {
+   "id": 40081,
+   "roleid": 82
+  },
+  {
+   "id": 40082,
+   "roleid": 83
+  },
+  {
+   "id": 40083,
+   "roleid": 84
+  },
+  {
+   "id": 40084,
+   "roleid": 85
+  },
+  {
+   "id": 40085,
+   "roleid": 86
+  },
+  {
+   "id": 40087,
+   "roleid": 88
+  },
+  {
+   "id": 40088,
+   "roleid": 89
+  },
+  {
+   "id": 40089,
+   "roleid": 90
+  },
+  {
+   "id": 40090,
+   "roleid": 91
+  },
+  {
+   "id": 40091,
+   "roleid": 92
+  },
+  {
+   "id": 40094,
+   "roleid": 95
+  },
+  {
+   "id": 40095,
+   "roleid": 94
+  },
+  {
+   "id": 40096,
+   "roleid": 97
+  },
+  {
+   "id": 40097,
+   "roleid": 98
+  },
+  {
+   "id": 40098,
+   "roleid": 99
+  },
+  {
+   "id": 40099,
+   "roleid": 100
+  },
+  {
+   "id": 40100,
+   "roleid": 101
+  },
+  {
+   "id": 40101,
+   "roleid": 102
+  },
+  {
+   "id": 40102,
+   "roleid": 103
+  },
+  {
+   "id": 40103,
+   "roleid": 104
+  },
+  {
+   "id": 40104,
+   "roleid": 105
+  },
+  {
+   "id": 40105,
+   "roleid": 106
+  },
+  {
+   "id": 40106,
+   "roleid": 107
+  },
+  {
+   "id": 40107,
+   "roleid": 108
+  },
+  {
+   "id": 40108,
+   "roleid": 109
+  },
+  {
+   "id": 40109,
+   "roleid": 110
+  },
+  {
+   "id": 40110,
+   "roleid": 111
+  },
+  {
+   "id": 40111,
+   "roleid": 112
+  },
+  {
+   "id": 40112,
+   "roleid": 113
+  },
+  {
+   "id": 40114,
+   "roleid": 115
+  },
+  {
+   "id": 40116,
+   "roleid": 117
+  },
+  {
+   "id": 40118,
+   "roleid": 119
+  },
+  {
+   "id": 40119,
+   "roleid": 120
+  },
+  {
+   "id": 40120,
+   "roleid": 121
+  },
+  {
+   "id": 40121,
+   "roleid": 122
+  },
+  {
+   "id": 40122,
+   "roleid": 123
+  },
+  {
+   "id": 40123,
+   "roleid": 124
+  }
+ ],
+ "skins": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9,
+  10,
+  11,
+  12,
+  13,
+  14,
+  15,
+  16,
+  17,
+  18,
+  19,
+  20,
+  21,
+  22,
+  23,
+  24,
+  25,
+  26,
+  27,
+  28,
+  29,
+  30,
+  31,
+  32,
+  33,
+  34,
+  35,
+  36,
+  37,
+  38,
+  39,
+  40,
+  41,
+  42,
+  43,
+  44,
+  45,
+  46,
+  47,
+  48,
+  49,
+  50,
+  51,
+  52,
+  53,
+  54,
+  55,
+  56,
+  57,
+  58,
+  59,
+  60,
+  61,
+  62,
+  63,
+  64,
+  65,
+  66,
+  67,
+  68,
+  69,
+  70,
+  71,
+  72,
+  73,
+  74,
+  75,
+  76,
+  77,
+  78,
+  79,
+  80,
+  81,
+  82,
+  83,
+  84,
+  85,
+  86,
+  88,
+  89,
+  90,
+  91,
+  92,
+  94,
+  95,
+  97,
+  98,
+  99,
+  100,
+  101,
+  102,
+  103,
+  104,
+  105,
+  106,
+  107,
+  108,
+  109,
+  110,
+  111,
+  112,
+  113,
+  115,
+  117,
+  119,
+  120,
+  121,
+  122,
+  123,
+  124
+ ],
+ "cardGetItem": [
+  {
+   "id": 1,
+   "item1": 35012,
+   "num1": 1,
+   "item2": 35011,
+   "num2": 3
+  },
+  {
+   "id": 2,
+   "item1": 35012,
+   "num1": 1,
+   "item2": 35011,
+   "num2": 5
+  },
+  {
+   "id": 3,
+   "item1": 35012,
+   "num1": 1,
+   "item2": 35012,
+   "num2": 3
+  },
+  {
+   "id": 4,
+   "item1": 35012,
+   "num1": 1,
+   "item2": 35012,
+   "num2": 5
+  },
+  {
+   "id": 5,
+   "item1": 35012,
+   "num1": 1,
+   "item2": 35012,
+   "num2": 5
+  }
+ ],
+ "resolve": {
+  "40000": {
+   "items": [
+    0,
+    0
+   ],
+   "nums": [
+    0,
+    0
+   ]
+  },
+  "40001": {
+   "items": [
+    78100,
+    0
+   ],
+   "nums": [
+    1,
+    0
+   ]
+  },
+  "40002": {
+   "items": [
+    78101,
+    0
+   ],
+   "nums": [
+    1,
+    0
+   ]
+  },
+  "40003": {
+   "items": [
+    78102,
+    0
+   ],
+   "nums": [
+    1,
+    0
+   ]
+  },
+  "40004": {
+   "items": [
+    78103,
+    0
+   ],
+   "nums": [
+    1,
+    0
+   ]
+  },
+  "40005": {
+   "items": [
+    78104,
+    0
+   ],
+   "nums": [
+    1,
+    0
+   ]
+  },
+  "40006": {
+   "items": [
+    78105,
+    0
+   ],
+   "nums": [
+    1,
+    0
+   ]
+  },
+  "40007": {
+   "items": [
+    78106,
+    0
+   ],
+   "nums": [
+    1,
+    0
+   ]
+  },
+  "40008": {
+   "items": [
+    78107,
+    0
+   ],
+   "nums": [
+    1,
+    0
+   ]
+  },
+  "40009": {
+   "items": [
+    78108,
+    0
+   ],
+   "nums": [
+    1,
+    0
+   ]
+  },
+  "40010": {
+   "items": [
+    78109,
+    0
+   ],
+   "nums": [
+    1,
+    0
+   ]
+  },
+  "40011": {
+   "items": [
+    78110,
+    0
+   ],
+   "nums": [
+    1,
+    0
+   ]
+  },
+  "40012": {
+   "items": [
+    78111,
+    0
+   ],
+   "nums": [
+    1,
+    0
+   ]
+  },
+  "40013": {
+   "items": [
+    78112,
+    0
+   ],
+   "nums": [
+    1,
+    0
+   ]
+  },
+  "40014": {
+   "items": [
+    78113,
+    0
+   ],
+   "nums": [
+    1,
+    0
+   ]
+  },
+  "40015": {
+   "items": [
+    78114,
+    0
+   ],
+   "nums": [
+    1,
+    0
+   ]
+  },
+  "40016": {
+   "items": [
+    78115,
+    0
+   ],
+   "nums": [
+    1,
+    0
+   ]
+  },
+  "40017": {
+   "items": [
+    78116,
+    0
+   ],
+   "nums": [
+    1,
+    0
+   ]
+  },
+  "40018": {
+   "items": [
+    78117,
+    0
+   ],
+   "nums": [
+    1,
+    0
+   ]
+  },
+  "40019": {
+   "items": [
+    78118,
+    0
+   ],
+   "nums": [
+    1,
+    0
+   ]
+  },
+  "40020": {
+   "items": [
+    78119,
+    0
+   ],
+   "nums": [
+    1,
+    0
+   ]
+  },
+  "40021": {
+   "items": [
+    78120,
+    0
+   ],
+   "nums": [
+    1,
+    0
+   ]
+  },
+  "40022": {
+   "items": [
+    78121,
+    0
+   ],
+   "nums": [
+    1,
+    0
+   ]
+  },
+  "40023": {
+   "items": [
+    78122,
+    0
+   ],
+   "nums": [
+    1,
+    0
+   ]
+  },
+  "40024": {
+   "items": [
+    78123,
+    0
+   ],
+   "nums": [
+    1,
+    0
+   ]
+  },
+  "40025": {
+   "items": [
+    78124,
+    0
+   ],
+   "nums": [
+    1,
+    0
+   ]
+  },
+  "40026": {
+   "items": [
+    78125,
+    0
+   ],
+   "nums": [
+    1,
+    0
+   ]
+  },
+  "40027": {
+   "items": [
+    78126,
+    0
+   ],
+   "nums": [
+    1,
+    0
+   ]
+  },
+  "40028": {
+   "items": [
+    78127,
+    0
+   ],
+   "nums": [
+    1,
+    0
+   ]
+  },
+  "40029": {
+   "items": [
+    78128,
+    0
+   ],
+   "nums": [
+    1,
+    0
+   ]
+  },
+  "40030": {
+   "items": [
+    78129,
+    0
+   ],
+   "nums": [
+    1,
+    0
+   ]
+  },
+  "40031": {
+   "items": [
+    78130,
+    0
+   ],
+   "nums": [
+    1,
+    0
+   ]
+  },
+  "40032": {
+   "items": [
+    78131,
+    0
+   ],
+   "nums": [
+    1,
+    0
+   ]
+  },
+  "40033": {
+   "items": [
+    78132,
+    0
+   ],
+   "nums": [
+    1,
+    0
+   ]
+  },
+  "40034": {
+   "items": [
+    78133,
+    0
+   ],
+   "nums": [
+    1,
+    0
+   ]
+  },
+  "40035": {
+   "items": [
+    78134,
+    0
+   ],
+   "nums": [
+    1,
+    0
+   ]
+  },
+  "40037": {
+   "items": [
+    78136,
+    0
+   ],
+   "nums": [
+    1,
+    0
+   ]
+  },
+  "40038": {
+   "items": [
+    78137,
+    0
+   ],
+   "nums": [
+    1,
+    0
+   ]
+  },
+  "40039": {
+   "items": [
+    78138,
+    0
+   ],
+   "nums": [
+    1,
+    0
+   ]
+  },
+  "40040": {
+   "items": [
+    78139,
+    0
+   ],
+   "nums": [
+    1,
+    0
+   ]
+  },
+  "40041": {
+   "items": [
+    78140,
+    0
+   ],
+   "nums": [
+    1,
+    0
+   ]
+  },
+  "40042": {
+   "items": [
+    78141,
+    0
+   ],
+   "nums": [
+    1,
+    0
+   ]
+  },
+  "40043": {
+   "items": [
+    78142,
+    0
+   ],
+   "nums": [
+    1,
+    0
+   ]
+  },
+  "40045": {
+   "items": [
+    78144,
+    0
+   ],
+   "nums": [
+    1,
+    0
+   ]
+  },
+  "40046": {
+   "items": [
+    78145,
+    0
+   ],
+   "nums": [
+    1,
+    0
+   ]
+  },
+  "40047": {
+   "items": [
+    78146,
+    0
+   ],
+   "nums": [
+    1,
+    0
+   ]
+  },
+  "40048": {
+   "items": [
+    78147,
+    0
+   ],
+   "nums": [
+    1,
+    0
+   ]
+  },
+  "40049": {
+   "items": [
+    78148,
+    0
+   ],
+   "nums": [
+    1,
+    0
+   ]
+  },
+  "40050": {
+   "items": [
+    78149,
+    0
+   ],
+   "nums": [
+    1,
+    0
+   ]
+  },
+  "40051": {
+   "items": [
+    78150,
+    0
+   ],
+   "nums": [
+    1,
+    0
+   ]
+  },
+  "40052": {
+   "items": [
+    78151,
+    0
+   ],
+   "nums": [
+    1,
+    0
+   ]
+  },
+  "40053": {
+   "items": [
+    78152,
+    0
+   ],
+   "nums": [
+    1,
+    0
+   ]
+  },
+  "40054": {
+   "items": [
+    78153,
+    0
+   ],
+   "nums": [
+    1,
+    0
+   ]
+  },
+  "40055": {
+   "items": [
+    78154,
+    0
+   ],
+   "nums": [
+    1,
+    0
+   ]
+  },
+  "40057": {
+   "items": [
+    78156,
+    0
+   ],
+   "nums": [
+    1,
+    0
+   ]
+  },
+  "40058": {
+   "items": [
+    78157,
+    0
+   ],
+   "nums": [
+    1,
+    0
+   ]
+  },
+  "40059": {
+   "items": [
+    78181,
+    0
+   ],
+   "nums": [
+    1,
+    0
+   ]
+  },
+  "40060": {
+   "items": [
+    78159,
+    0
+   ],
+   "nums": [
+    1,
+    0
+   ]
+  },
+  "40061": {
+   "items": [
+    78160,
+    0
+   ],
+   "nums": [
+    1,
+    0
+   ]
+  },
+  "40062": {
+   "items": [
+    78161,
+    0
+   ],
+   "nums": [
+    1,
+    0
+   ]
+  },
+  "40063": {
+   "items": [
+    78162,
+    0
+   ],
+   "nums": [
+    1,
+    0
+   ]
+  },
+  "40064": {
+   "items": [
+    78163,
+    0
+   ],
+   "nums": [
+    1,
+    0
+   ]
+  },
+  "40065": {
+   "items": [
+    78164,
+    0
+   ],
+   "nums": [
+    1,
+    0
+   ]
+  },
+  "40066": {
+   "items": [
+    78129,
+    0
+   ],
+   "nums": [
+    1,
+    0
+   ]
+  },
+  "40067": {
+   "items": [
+    78166,
+    0
+   ],
+   "nums": [
+    1,
+    0
+   ]
+  },
+  "40068": {
+   "items": [
+    78167,
+    0
+   ],
+   "nums": [
+    1,
+    0
+   ]
+  },
+  "40069": {
+   "items": [
+    78168,
+    0
+   ],
+   "nums": [
+    1,
+    0
+   ]
+  },
+  "40070": {
+   "items": [
+    78169,
+    0
+   ],
+   "nums": [
+    1,
+    0
+   ]
+  },
+  "40071": {
+   "items": [
+    78170,
+    0
+   ],
+   "nums": [
+    1,
+    0
+   ]
+  },
+  "40072": {
+   "items": [
+    78171,
+    0
+   ],
+   "nums": [
+    1,
+    0
+   ]
+  },
+  "40073": {
+   "items": [
+    78172,
+    0
+   ],
+   "nums": [
+    1,
+    0
+   ]
+  },
+  "40074": {
+   "items": [
+    78173,
+    0
+   ],
+   "nums": [
+    1,
+    0
+   ]
+  },
+  "40075": {
+   "items": [
+    78174,
+    0
+   ],
+   "nums": [
+    1,
+    0
+   ]
+  },
+  "40078": {
+   "items": [
+    78160,
+    0
+   ],
+   "nums": [
+    1,
+    0
+   ]
+  },
+  "40079": {
+   "items": [
+    78178,
+    0
+   ],
+   "nums": [
+    1,
+    0
+   ]
+  },
+  "40080": {
+   "items": [
+    78179,
+    0
+   ],
+   "nums": [
+    1,
+    0
+   ]
+  },
+  "40081": {
+   "items": [
+    781082,
+    0
+   ],
+   "nums": [
+    1,
+    0
+   ]
+  },
+  "40082": {
+   "items": [
+    78183,
+    0
+   ],
+   "nums": [
+    1,
+    0
+   ]
+  },
+  "40083": {
+   "items": [
+    78184,
+    0
+   ],
+   "nums": [
+    1,
+    0
+   ]
+  },
+  "40084": {
+   "items": [
+    78185,
+    0
+   ],
+   "nums": [
+    1,
+    0
+   ]
+  },
+  "40085": {
+   "items": [
+    78186,
+    0
+   ],
+   "nums": [
+    1,
+    0
+   ]
+  },
+  "40087": {
+   "items": [
+    78188,
+    0
+   ],
+   "nums": [
+    1,
+    0
+   ]
+  },
+  "40088": {
+   "items": [
+    78189,
+    0
+   ],
+   "nums": [
+    1,
+    0
+   ]
+  },
+  "40089": {
+   "items": [
+    78190,
+    0
+   ],
+   "nums": [
+    1,
+    0
+   ]
+  },
+  "40090": {
+   "items": [
+    78191,
+    0
+   ],
+   "nums": [
+    1,
+    0
+   ]
+  },
+  "40091": {
+   "items": [
+    78192,
+    0
+   ],
+   "nums": [
+    1,
+    0
+   ]
+  },
+  "40094": {
+   "items": [
+    78195,
+    0
+   ],
+   "nums": [
+    1,
+    0
+   ]
+  },
+  "40095": {
+   "items": [
+    78194,
+    0
+   ],
+   "nums": [
+    1,
+    0
+   ]
+  },
+  "40096": {
+   "items": [
+    78197,
+    0
+   ],
+   "nums": [
+    1,
+    0
+   ]
+  },
+  "40097": {
+   "items": [
+    78198,
+    0
+   ],
+   "nums": [
+    1,
+    0
+   ]
+  },
+  "40098": {
+   "items": [
+    78199,
+    0
+   ],
+   "nums": [
+    1,
+    0
+   ]
+  },
+  "40099": {
+   "items": [
+    781100,
+    0
+   ],
+   "nums": [
+    1,
+    0
+   ]
+  },
+  "40100": {
+   "items": [
+    781101,
+    0
+   ],
+   "nums": [
+    1,
+    0
+   ]
+  },
+  "40101": {
+   "items": [
+    781102,
+    0
+   ],
+   "nums": [
+    1,
+    0
+   ]
+  },
+  "40102": {
+   "items": [
+    781103,
+    0
+   ],
+   "nums": [
+    1,
+    0
+   ]
+  },
+  "40103": {
+   "items": [
+    781104,
+    0
+   ],
+   "nums": [
+    1,
+    0
+   ]
+  },
+  "40104": {
+   "items": [
+    781105,
+    0
+   ],
+   "nums": [
+    1,
+    0
+   ]
+  },
+  "40105": {
+   "items": [
+    781106,
+    0
+   ],
+   "nums": [
+    1,
+    0
+   ]
+  },
+  "40106": {
+   "items": [
+    781107,
+    0
+   ],
+   "nums": [
+    1,
+    0
+   ]
+  },
+  "40107": {
+   "items": [
+    781108,
+    0
+   ],
+   "nums": [
+    1,
+    0
+   ]
+  },
+  "40108": {
+   "items": [
+    781109,
+    0
+   ],
+   "nums": [
+    1,
+    0
+   ]
+  },
+  "40109": {
+   "items": [
+    781110,
+    0
+   ],
+   "nums": [
+    1,
+    0
+   ]
+  },
+  "40110": {
+   "items": [
+    781111,
+    0
+   ],
+   "nums": [
+    1,
+    0
+   ]
+  },
+  "40111": {
+   "items": [
+    781112,
+    0
+   ],
+   "nums": [
+    1,
+    0
+   ]
+  },
+  "40112": {
+   "items": [
+    781113,
+    0
+   ],
+   "nums": [
+    1,
+    0
+   ]
+  },
+  "40114": {
+   "items": [
+    781115,
+    0
+   ],
+   "nums": [
+    1,
+    0
+   ]
+  },
+  "40116": {
+   "items": [
+    781117,
+    0
+   ],
+   "nums": [
+    1,
+    0
+   ]
+  },
+  "40118": {
+   "items": [
+    781119,
+    0
+   ],
+   "nums": [
+    1,
+    0
+   ]
+  },
+  "40119": {
+   "items": [
+    781120,
+    0
+   ],
+   "nums": [
+    1,
+    0
+   ]
+  },
+  "40120": {
+   "items": [
+    781121,
+    0
+   ],
+   "nums": [
+    1,
+    0
+   ]
+  },
+  "40121": {
+   "items": [
+    781122,
+    0
+   ],
+   "nums": [
+    1,
+    0
+   ]
+  },
+  "40122": {
+   "items": [
+    781123,
+    0
+   ],
+   "nums": [
+    1,
+    0
+   ]
+  },
+  "40123": {
+   "items": [
+    781124,
+    0
+   ],
+   "nums": [
+    1,
+    0
+   ]
+  }
+ }
+}

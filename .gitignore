@@ -1,0 +1,32 @@
+# зависимости
+node_modules/
+__pycache__/
+*.pyc
+
+# данные игроков этого сервера (создаются при запуске)
+src/data/Accounts.json
+src/data/Arena.json
+src/data/Guilds.json
+src/SpringFestival.json
+src/data/*.tmp
+*.tmp
+
+# резервные копии, снимки и удалённые аккаунты — тоже данные игроков
+backups/
+settings/backup/
+settings/deleted/
+settings/snapshots/
+settings/player_sessions.json
+
+# большие файлы, которые заново выгружаются из клиента игры
+settings/cache/apk_ui.nekodata
+settings/cache/phone_*.json
+
+# локальное
+.env
+*.log
+tests/story/expected/*.actual.txt
+
+# исходники nekofs (Haskell, отдельный проект) — у нас его порт tools/nekotool.py
+tools/nekofs/
+tools/files.meta.before-rwanim

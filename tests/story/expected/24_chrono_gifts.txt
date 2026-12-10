@@ -1,0 +1,32 @@
+--- выключено: slittlebattlepass | act 0
+--- неделя 1, вход: slittlebattlepass sreturnagainstbossinfo | act 39011 ур.0 0/20 high 0 строк 30 | задания 1:3 2:4 3:4 4:4 5:4 6:4 7:4 8:4 9:4
+    противников 20 | текущий 201 | ведьма 1 | наград за победы 7
+    магазин недели 1: 481:31363:0=35058x10+35002x20000 488:31414:6=35058x30+35002x50000+35060x20 495:31418:30=35058x100+74002x5+35008x30+35060x60 496:31419:98=35058x300+79002x10+35008x100+35060x120
+--- бой 1: sreqcoinnum slittlebattlepass sendagainstbossbattle sreturnagainstbossinfo | {"bossID":201,"result":1,"bassPassExpRewards":20} | act 39011 ур.1 0/20 high 0 строк 30
+    до поражения: побед 1 | проиграл 202 | act 39011 ур.1 0/20 high 0 строк 30
+    награды за победы (все): sadditem sreceiveitems sreqcoinnum sreturnagainstbossinfo | статусы 2000000 | маны + 500000
+    ведьма без Mana Coin: sreturnagainstbossinfo | ур. 1
+--- задание «вход»: sreceiveitems sadditem sreqcoinnum sbpcointasks | 1:1 | Mana Coin + 10
+    подарок кукле: sbpcointasks | 4:3
+    60 выносливости: sbpcointasks | 2:3
+    сдать подарок: sadditem sreceiveitems sreqcoinnum sbpcointasks | Mana Coin 20
+    ведьма: sadditem sreqcoinnum switchinagainstbossuplv sreturnagainstbossinfo | ур. 2 | Mana Coin 0
+--- +45 Chrono Crystal: act 39011 ур.3 5/20 high 0 строк 30 | награды 10 10 10 00 00 | в сумке 0
+    обычная ур.1: sadditem sreceiveitems sreqcoinnum slittlebattlepass | 20 10 10 00 00 | маны + 50000
+    улучшенная ур.1 до разблокировки: slittlebattlepass | 20 10 10 00 00
+    ур.9 (не достигнут): slittlebattlepass | 20 10 10 00 00
+    разблокировка: sadditem sreqcoinnum slittlebattlepass scancelloading | алмазов − 680 | 21 11 11 00 00
+    получить всё: sadditem sadditem sadditem sadditem sreceiveitems sreqcoinnum slittlebattlepass | 22 22 22 00 00
+    +2000: act 39011 ур.50 5/50 high 1 строк 57 | строка 31 {"level":31,"state":1,"itemId":35002,"itemNum":100000}
+--- магазин: бесплатный 1 осталось 0 | повтор 0 осталось - | Value 1 осталось 0 | Deluxe 1 осталось 0 | алмазов − 104 | Mana Coin + 140
+    чужой товар: 0 осталось -
+--- неделя 2, вход: slittlebattlepass sopenbppuzzle | пазл 2 | задания 11:3 12:4 13:4 14:4 15:4 16:4 17:4 18:4 19:4 20:4 | act 39011 ур.56 45/50 high 1 строк 63 | боссов 1 | в магазине 497:1 504:1 511:1 512:1
+    кусочек 1 без печатей: ssendmsgnotify | сообщение 100482
+    кусочки 1–4: печатей − 10 | повтор 4: sopenbppuzzle
+    награда 1 (ряд 1–4): sreceiveitems sreqcoinnum slittlebattlepass sreceivedbpaward | награда 5 (столбец): sopenbppuzzle
+    всё собрано, последняя награда: sadditem sreceiveitems sreqcoinnum sreceivedbpaward sopenbppuzzle | пазл 2 -> 3 | кусочков 0 | act 39011 ур.58 45/50 high 1 строк 66
+--- неделя 3, вход: slittlebattlepass sopenlabyrinth | клетка 1 | карты 1,4,2 | клеток 18 | типы 022212222122221222
+    ход без купона: sopenlabyrinth
+    карта не из руки: sopenlabyrinth
+    ходы до круга: 1→2+35058x10 2→4+74001x3 4→8+74002x2 2→10+79002x3 1→11+35002x30000 4→15+35008x30 1→16+74002x2 6→4+35008x40+35058x50+35002x30000 | купонов 22 | получено клеток 1
+--- выключено: slittlebattlepass | act 0 | бой: sreturnagainstbossinfo

@@ -1,0 +1,5074 @@
+{
+ "entries": [
+  {
+   "id": 1,
+   "type": 3,
+   "name": 701706,
+   "destribe": 0,
+   "posId": 0,
+   "functionList": "27001301",
+   "itemID": [],
+   "itemAmount": []
+  },
+  {
+   "id": 2,
+   "type": 3,
+   "name": 701709,
+   "destribe": 0,
+   "posId": 0,
+   "functionList": "27001501",
+   "itemID": [],
+   "itemAmount": []
+  },
+  {
+   "id": 3,
+   "type": 3,
+   "name": 701707,
+   "destribe": 0,
+   "posId": 0,
+   "functionList": "27001701",
+   "itemID": [],
+   "itemAmount": []
+  },
+  {
+   "id": 4,
+   "type": 3,
+   "name": 701708,
+   "destribe": 0,
+   "posId": 0,
+   "functionList": "27001601",
+   "itemID": [],
+   "itemAmount": []
+  },
+  {
+   "id": 5,
+   "type": 1,
+   "name": 1901453,
+   "destribe": 0,
+   "posId": 1,
+   "functionList": "27001201",
+   "itemID": [],
+   "itemAmount": []
+  },
+  {
+   "id": 6,
+   "type": 1,
+   "name": 1901454,
+   "destribe": 0,
+   "posId": 1,
+   "functionList": "27001101",
+   "itemID": [],
+   "itemAmount": []
+  },
+  {
+   "id": 7,
+   "type": 1,
+   "name": 1901455,
+   "destribe": 0,
+   "posId": 2,
+   "functionList": "27001202",
+   "itemID": [],
+   "itemAmount": []
+  },
+  {
+   "id": 8,
+   "type": 1,
+   "name": 1901456,
+   "destribe": 0,
+   "posId": 2,
+   "functionList": "27001102",
+   "itemID": [],
+   "itemAmount": []
+  },
+  {
+   "id": 9,
+   "type": 1,
+   "name": 1901457,
+   "destribe": 0,
+   "posId": 3,
+   "functionList": "27001203",
+   "itemID": [],
+   "itemAmount": []
+  },
+  {
+   "id": 10,
+   "type": 1,
+   "name": 1901458,
+   "destribe": 0,
+   "posId": 4,
+   "functionList": "27001204",
+   "itemID": [],
+   "itemAmount": []
+  },
+  {
+   "id": 11,
+   "type": 1,
+   "name": 1901459,
+   "destribe": 0,
+   "posId": 4,
+   "functionList": "27001103",
+   "itemID": [],
+   "itemAmount": []
+  },
+  {
+   "id": 12,
+   "type": 1,
+   "name": 1901460,
+   "destribe": 0,
+   "posId": 5,
+   "functionList": "27001205",
+   "itemID": [],
+   "itemAmount": []
+  },
+  {
+   "id": 13,
+   "type": 1,
+   "name": 1901461,
+   "destribe": 0,
+   "posId": 5,
+   "functionList": "27001104",
+   "itemID": [],
+   "itemAmount": []
+  },
+  {
+   "id": 14,
+   "type": 1,
+   "name": 1901462,
+   "destribe": 0,
+   "posId": 6,
+   "functionList": "27001206",
+   "itemID": [],
+   "itemAmount": []
+  },
+  {
+   "id": 15,
+   "type": 1,
+   "name": 1901463,
+   "destribe": 0,
+   "posId": 6,
+   "functionList": "27001207",
+   "itemID": [],
+   "itemAmount": []
+  },
+  {
+   "id": 16,
+   "type": 1,
+   "name": 1901464,
+   "destribe": 0,
+   "posId": 6,
+   "functionList": "27001105",
+   "itemID": [],
+   "itemAmount": []
+  },
+  {
+   "id": 17,
+   "type": 1,
+   "name": 1901465,
+   "destribe": 0,
+   "posId": 7,
+   "functionList": "27001208",
+   "itemID": [],
+   "itemAmount": []
+  },
+  {
+   "id": 18,
+   "type": 1,
+   "name": 1901466,
+   "destribe": 0,
+   "posId": 7,
+   "functionList": "27001106",
+   "itemID": [],
+   "itemAmount": []
+  },
+  {
+   "id": 19,
+   "type": 1,
+   "name": 1901467,
+   "destribe": 0,
+   "posId": 8,
+   "functionList": "27001209",
+   "itemID": [],
+   "itemAmount": []
+  },
+  {
+   "id": 20,
+   "type": 1,
+   "name": 1901468,
+   "destribe": 0,
+   "posId": 8,
+   "functionList": "27001107",
+   "itemID": [],
+   "itemAmount": []
+  },
+  {
+   "id": 21,
+   "type": 1,
+   "name": 1901469,
+   "destribe": 0,
+   "posId": 8,
+   "functionList": "27001210",
+   "itemID": [],
+   "itemAmount": []
+  },
+  {
+   "id": 22,
+   "type": 1,
+   "name": 1901470,
+   "destribe": 0,
+   "posId": 9,
+   "functionList": "27001211",
+   "itemID": [],
+   "itemAmount": []
+  },
+  {
+   "id": 23,
+   "type": 1,
+   "name": 1901471,
+   "destribe": 0,
+   "posId": 9,
+   "functionList": "27001108",
+   "itemID": [],
+   "itemAmount": []
+  },
+  {
+   "id": 24,
+   "type": 1,
+   "name": 1901472,
+   "destribe": 0,
+   "posId": 10,
+   "functionList": "27001401;27001402;27001403;27001404",
+   "itemID": [],
+   "itemAmount": []
+  },
+  {
+   "id": 25,
+   "type": 1,
+   "name": 1901473,
+   "destribe": 0,
+   "posId": 11,
+   "functionList": "27001405;27001406;27001407;27001408",
+   "itemID": [],
+   "itemAmount": []
+  },
+  {
+   "id": 26,
+   "type": 1,
+   "name": 1901474,
+   "destribe": 0,
+   "posId": 12,
+   "functionList": "27001409;27001410;27001411;27001412",
+   "itemID": [],
+   "itemAmount": []
+  },
+  {
+   "id": 27,
+   "type": 1,
+   "name": 1901475,
+   "destribe": 0,
+   "posId": 13,
+   "functionList": "27001413;27001414;27001415;27001416",
+   "itemID": [],
+   "itemAmount": []
+  },
+  {
+   "id": 28,
+   "type": 1,
+   "name": 1901476,
+   "destribe": 0,
+   "posId": 14,
+   "functionList": "27001417;27001418;27001419;27001420",
+   "itemID": [],
+   "itemAmount": []
+  },
+  {
+   "id": 29,
+   "type": 1,
+   "name": 1901477,
+   "destribe": 0,
+   "posId": 15,
+   "functionList": "27001421;27001422;27001423;27001424",
+   "itemID": [],
+   "itemAmount": []
+  },
+  {
+   "id": 30,
+   "type": 1,
+   "name": 1901478,
+   "destribe": 0,
+   "posId": 16,
+   "functionList": "27001425;27001426;27001427;27001428",
+   "itemID": [],
+   "itemAmount": []
+  },
+  {
+   "id": 31,
+   "type": 1,
+   "name": 1901479,
+   "destribe": 0,
+   "posId": 17,
+   "functionList": "27001429;27001430;27001431;27001432",
+   "itemID": [],
+   "itemAmount": []
+  }
+ ],
+ "funcs": [
+  {
+   "id": 27001101,
+   "type": 1,
+   "tagType": 2,
+   "tagName": 1901454,
+   "condition": 27001201,
+   "sectionID": 0,
+   "itemID": [
+    0,
+    0
+   ],
+   "itemNum": [
+    0,
+    0
+   ],
+   "buffID": "0",
+   "battleID": 27101,
+   "difficulty": 0,
+   "bubbleItem": 0
+  },
+  {
+   "id": 27001102,
+   "type": 1,
+   "tagType": 2,
+   "tagName": 1901456,
+   "condition": 27001202,
+   "sectionID": 0,
+   "itemID": [
+    0,
+    0
+   ],
+   "itemNum": [
+    0,
+    0
+   ],
+   "buffID": "0",
+   "battleID": 27102,
+   "difficulty": 0,
+   "bubbleItem": 0
+  },
+  {
+   "id": 27001103,
+   "type": 1,
+   "tagType": 2,
+   "tagName": 1901459,
+   "condition": 27001204,
+   "sectionID": 0,
+   "itemID": [
+    0,
+    0
+   ],
+   "itemNum": [
+    0,
+    0
+   ],
+   "buffID": "0",
+   "battleID": 27103,
+   "difficulty": 0,
+   "bubbleItem": 0
+  },
+  {
+   "id": 27001104,
+   "type": 1,
+   "tagType": 2,
+   "tagName": 1901461,
+   "condition": 27001205,
+   "sectionID": 0,
+   "itemID": [
+    0,
+    0
+   ],
+   "itemNum": [
+    0,
+    0
+   ],
+   "buffID": "0",
+   "battleID": 27104,
+   "difficulty": 0,
+   "bubbleItem": 0
+  },
+  {
+   "id": 27001105,
+   "type": 1,
+   "tagType": 2,
+   "tagName": 1901464,
+   "condition": 27001207,
+   "sectionID": 0,
+   "itemID": [
+    0,
+    0
+   ],
+   "itemNum": [
+    0,
+    0
+   ],
+   "buffID": "0",
+   "battleID": 27105,
+   "difficulty": 0,
+   "bubbleItem": 0
+  },
+  {
+   "id": 27001106,
+   "type": 1,
+   "tagType": 2,
+   "tagName": 1901466,
+   "condition": 27001208,
+   "sectionID": 0,
+   "itemID": [
+    0,
+    0
+   ],
+   "itemNum": [
+    0,
+    0
+   ],
+   "buffID": "0",
+   "battleID": 27106,
+   "difficulty": 0,
+   "bubbleItem": 0
+  },
+  {
+   "id": 27001107,
+   "type": 1,
+   "tagType": 2,
+   "tagName": 1901468,
+   "condition": 27001209,
+   "sectionID": 0,
+   "itemID": [
+    0,
+    0
+   ],
+   "itemNum": [
+    0,
+    0
+   ],
+   "buffID": "0",
+   "battleID": 27107,
+   "difficulty": 0,
+   "bubbleItem": 0
+  },
+  {
+   "id": 27001108,
+   "type": 1,
+   "tagType": 2,
+   "tagName": 1901471,
+   "condition": 27001211,
+   "sectionID": 0,
+   "itemID": [
+    0,
+    0
+   ],
+   "itemNum": [
+    0,
+    0
+   ],
+   "buffID": "0",
+   "battleID": 27108,
+   "difficulty": 0,
+   "bubbleItem": 0
+  },
+  {
+   "id": 27001201,
+   "type": 2,
+   "tagType": 1,
+   "tagName": 1901453,
+   "condition": 0,
+   "sectionID": 1,
+   "itemID": [
+    35008,
+    35002
+   ],
+   "itemNum": [
+    50,
+    1000
+   ],
+   "buffID": "0",
+   "battleID": 0,
+   "difficulty": 0,
+   "bubbleItem": 0
+  },
+  {
+   "id": 27001202,
+   "type": 2,
+   "tagType": 1,
+   "tagName": 1901455,
+   "condition": 27001101,
+   "sectionID": 2,
+   "itemID": [
+    35008,
+    35002
+   ],
+   "itemNum": [
+    50,
+    1000
+   ],
+   "buffID": "0",
+   "battleID": 0,
+   "difficulty": 0,
+   "bubbleItem": 0
+  },
+  {
+   "id": 27001203,
+   "type": 2,
+   "tagType": 1,
+   "tagName": 1901457,
+   "condition": 27001102,
+   "sectionID": 3,
+   "itemID": [
+    35008,
+    35002
+   ],
+   "itemNum": [
+    50,
+    1000
+   ],
+   "buffID": "0",
+   "battleID": 0,
+   "difficulty": 0,
+   "bubbleItem": 0
+  },
+  {
+   "id": 27001204,
+   "type": 2,
+   "tagType": 1,
+   "tagName": 1901458,
+   "condition": 27001203,
+   "sectionID": 4,
+   "itemID": [
+    35008,
+    35002
+   ],
+   "itemNum": [
+    50,
+    1000
+   ],
+   "buffID": "0",
+   "battleID": 0,
+   "difficulty": 0,
+   "bubbleItem": 0
+  },
+  {
+   "id": 27001205,
+   "type": 2,
+   "tagType": 1,
+   "tagName": 1901460,
+   "condition": 27001103,
+   "sectionID": 5,
+   "itemID": [
+    35008,
+    35002
+   ],
+   "itemNum": [
+    50,
+    1000
+   ],
+   "buffID": "0",
+   "battleID": 0,
+   "difficulty": 0,
+   "bubbleItem": 0
+  },
+  {
+   "id": 27001206,
+   "type": 2,
+   "tagType": 1,
+   "tagName": 1901462,
+   "condition": 27001104,
+   "sectionID": 6,
+   "itemID": [
+    35008,
+    35002
+   ],
+   "itemNum": [
+    50,
+    1000
+   ],
+   "buffID": "0",
+   "battleID": 0,
+   "difficulty": 0,
+   "bubbleItem": 0
+  },
+  {
+   "id": 27001207,
+   "type": 2,
+   "tagType": 1,
+   "tagName": 1901463,
+   "condition": 27001206,
+   "sectionID": 7,
+   "itemID": [
+    35008,
+    35002
+   ],
+   "itemNum": [
+    50,
+    1000
+   ],
+   "buffID": "0",
+   "battleID": 0,
+   "difficulty": 0,
+   "bubbleItem": 0
+  },
+  {
+   "id": 27001208,
+   "type": 2,
+   "tagType": 1,
+   "tagName": 1901465,
+   "condition": 27001105,
+   "sectionID": 8,
+   "itemID": [
+    35008,
+    35002
+   ],
+   "itemNum": [
+    50,
+    1000
+   ],
+   "buffID": "0",
+   "battleID": 0,
+   "difficulty": 0,
+   "bubbleItem": 0
+  },
+  {
+   "id": 27001209,
+   "type": 2,
+   "tagType": 1,
+   "tagName": 1901467,
+   "condition": 27001106,
+   "sectionID": 9,
+   "itemID": [
+    35008,
+    35002
+   ],
+   "itemNum": [
+    50,
+    1000
+   ],
+   "buffID": "0",
+   "battleID": 0,
+   "difficulty": 0,
+   "bubbleItem": 0
+  },
+  {
+   "id": 27001210,
+   "type": 2,
+   "tagType": 1,
+   "tagName": 1901469,
+   "condition": 27001107,
+   "sectionID": 10,
+   "itemID": [
+    35008,
+    35002
+   ],
+   "itemNum": [
+    50,
+    1000
+   ],
+   "buffID": "0",
+   "battleID": 0,
+   "difficulty": 0,
+   "bubbleItem": 0
+  },
+  {
+   "id": 27001211,
+   "type": 2,
+   "tagType": 1,
+   "tagName": 1901470,
+   "condition": 27001210,
+   "sectionID": 11,
+   "itemID": [
+    35008,
+    35002
+   ],
+   "itemNum": [
+    50,
+    1000
+   ],
+   "buffID": "0",
+   "battleID": 0,
+   "difficulty": 0,
+   "bubbleItem": 0
+  },
+  {
+   "id": 27001301,
+   "type": 3,
+   "tagType": -1,
+   "tagName": 701706,
+   "condition": 27001101,
+   "sectionID": 0,
+   "itemID": [
+    0,
+    0
+   ],
+   "itemNum": [
+    0,
+    0
+   ],
+   "buffID": "0",
+   "battleID": 0,
+   "difficulty": 0,
+   "bubbleItem": 0
+  },
+  {
+   "id": 27001401,
+   "type": 4,
+   "tagType": 3,
+   "tagName": 1901472,
+   "condition": 27001101,
+   "sectionID": 0,
+   "itemID": [
+    0,
+    0
+   ],
+   "itemNum": [
+    0,
+    0
+   ],
+   "buffID": "0",
+   "battleID": 27001,
+   "difficulty": 1,
+   "bubbleItem": 74000
+  },
+  {
+   "id": 27001402,
+   "type": 4,
+   "tagType": 3,
+   "tagName": 1901472,
+   "condition": 27001401,
+   "sectionID": 0,
+   "itemID": [
+    0,
+    0
+   ],
+   "itemNum": [
+    0,
+    0
+   ],
+   "buffID": "0",
+   "battleID": 27002,
+   "difficulty": 2,
+   "bubbleItem": 74000
+  },
+  {
+   "id": 27001403,
+   "type": 4,
+   "tagType": 3,
+   "tagName": 1901472,
+   "condition": 27001402,
+   "sectionID": 0,
+   "itemID": [
+    0,
+    0
+   ],
+   "itemNum": [
+    0,
+    0
+   ],
+   "buffID": "0",
+   "battleID": 27003,
+   "difficulty": 3,
+   "bubbleItem": 74000
+  },
+  {
+   "id": 27001404,
+   "type": 4,
+   "tagType": 3,
+   "tagName": 1901472,
+   "condition": 27001403,
+   "sectionID": 0,
+   "itemID": [
+    0,
+    0
+   ],
+   "itemNum": [
+    0,
+    0
+   ],
+   "buffID": "0",
+   "battleID": 27004,
+   "difficulty": 4,
+   "bubbleItem": 74000
+  },
+  {
+   "id": 27001405,
+   "type": 4,
+   "tagType": 3,
+   "tagName": 1901473,
+   "condition": 27001102,
+   "sectionID": 0,
+   "itemID": [
+    0,
+    0
+   ],
+   "itemNum": [
+    0,
+    0
+   ],
+   "buffID": "0",
+   "battleID": 27005,
+   "difficulty": 1,
+   "bubbleItem": 75002
+  },
+  {
+   "id": 27001406,
+   "type": 4,
+   "tagType": 3,
+   "tagName": 1901473,
+   "condition": 27001405,
+   "sectionID": 0,
+   "itemID": [
+    0,
+    0
+   ],
+   "itemNum": [
+    0,
+    0
+   ],
+   "buffID": "0",
+   "battleID": 27006,
+   "difficulty": 2,
+   "bubbleItem": 75002
+  },
+  {
+   "id": 27001407,
+   "type": 4,
+   "tagType": 3,
+   "tagName": 1901473,
+   "condition": 27001406,
+   "sectionID": 0,
+   "itemID": [
+    0,
+    0
+   ],
+   "itemNum": [
+    0,
+    0
+   ],
+   "buffID": "0",
+   "battleID": 27007,
+   "difficulty": 3,
+   "bubbleItem": 75002
+  },
+  {
+   "id": 27001408,
+   "type": 4,
+   "tagType": 3,
+   "tagName": 1901473,
+   "condition": 27001407,
+   "sectionID": 0,
+   "itemID": [
+    0,
+    0
+   ],
+   "itemNum": [
+    0,
+    0
+   ],
+   "buffID": "0",
+   "battleID": 27008,
+   "difficulty": 4,
+   "bubbleItem": 75002
+  },
+  {
+   "id": 27001409,
+   "type": 4,
+   "tagType": 3,
+   "tagName": 1901474,
+   "condition": 27001103,
+   "sectionID": 0,
+   "itemID": [
+    0,
+    0
+   ],
+   "itemNum": [
+    0,
+    0
+   ],
+   "buffID": "0",
+   "battleID": 27009,
+   "difficulty": 1,
+   "bubbleItem": 75017
+  },
+  {
+   "id": 27001410,
+   "type": 4,
+   "tagType": 3,
+   "tagName": 1901474,
+   "condition": 27001409,
+   "sectionID": 0,
+   "itemID": [
+    0,
+    0
+   ],
+   "itemNum": [
+    0,
+    0
+   ],
+   "buffID": "0",
+   "battleID": 27010,
+   "difficulty": 2,
+   "bubbleItem": 75017
+  },
+  {
+   "id": 27001411,
+   "type": 4,
+   "tagType": 3,
+   "tagName": 1901474,
+   "condition": 27001410,
+   "sectionID": 0,
+   "itemID": [
+    0,
+    0
+   ],
+   "itemNum": [
+    0,
+    0
+   ],
+   "buffID": "0",
+   "battleID": 27011,
+   "difficulty": 3,
+   "bubbleItem": 75017
+  },
+  {
+   "id": 27001412,
+   "type": 4,
+   "tagType": 3,
+   "tagName": 1901474,
+   "condition": 27001411,
+   "sectionID": 0,
+   "itemID": [
+    0,
+    0
+   ],
+   "itemNum": [
+    0,
+    0
+   ],
+   "buffID": "0",
+   "battleID": 27012,
+   "difficulty": 4,
+   "bubbleItem": 75017
+  },
+  {
+   "id": 27001413,
+   "type": 4,
+   "tagType": 3,
+   "tagName": 1901475,
+   "condition": 27001104,
+   "sectionID": 0,
+   "itemID": [
+    0,
+    0
+   ],
+   "itemNum": [
+    0,
+    0
+   ],
+   "buffID": "0",
+   "battleID": 27013,
+   "difficulty": 1,
+   "bubbleItem": 75011
+  },
+  {
+   "id": 27001414,
+   "type": 4,
+   "tagType": 3,
+   "tagName": 1901475,
+   "condition": 27001413,
+   "sectionID": 0,
+   "itemID": [
+    0,
+    0
+   ],
+   "itemNum": [
+    0,
+    0
+   ],
+   "buffID": "0",
+   "battleID": 27014,
+   "difficulty": 2,
+   "bubbleItem": 75011
+  },
+  {
+   "id": 27001415,
+   "type": 4,
+   "tagType": 3,
+   "tagName": 1901475,
+   "condition": 27001414,
+   "sectionID": 0,
+   "itemID": [
+    0,
+    0
+   ],
+   "itemNum": [
+    0,
+    0
+   ],
+   "buffID": "0",
+   "battleID": 27015,
+   "difficulty": 3,
+   "bubbleItem": 75011
+  },
+  {
+   "id": 27001416,
+   "type": 4,
+   "tagType": 3,
+   "tagName": 1901475,
+   "condition": 27001415,
+   "sectionID": 0,
+   "itemID": [
+    0,
+    0
+   ],
+   "itemNum": [
+    0,
+    0
+   ],
+   "buffID": "0",
+   "battleID": 27016,
+   "difficulty": 4,
+   "bubbleItem": 75011
+  },
+  {
+   "id": 27001417,
+   "type": 4,
+   "tagType": 3,
+   "tagName": 1901476,
+   "condition": 27001105,
+   "sectionID": 0,
+   "itemID": [
+    0,
+    0
+   ],
+   "itemNum": [
+    0,
+    0
+   ],
+   "buffID": "0",
+   "battleID": 27017,
+   "difficulty": 1,
+   "bubbleItem": 75005
+  },
+  {
+   "id": 27001418,
+   "type": 4,
+   "tagType": 3,
+   "tagName": 1901476,
+   "condition": 27001417,
+   "sectionID": 0,
+   "itemID": [
+    0,
+    0
+   ],
+   "itemNum": [
+    0,
+    0
+   ],
+   "buffID": "0",
+   "battleID": 27018,
+   "difficulty": 2,
+   "bubbleItem": 75005
+  },
+  {
+   "id": 27001419,
+   "type": 4,
+   "tagType": 3,
+   "tagName": 1901476,
+   "condition": 27001418,
+   "sectionID": 0,
+   "itemID": [
+    0,
+    0
+   ],
+   "itemNum": [
+    0,
+    0
+   ],
+   "buffID": "0",
+   "battleID": 27019,
+   "difficulty": 3,
+   "bubbleItem": 75005
+  },
+  {
+   "id": 27001420,
+   "type": 4,
+   "tagType": 3,
+   "tagName": 1901476,
+   "condition": 27001419,
+   "sectionID": 0,
+   "itemID": [
+    0,
+    0
+   ],
+   "itemNum": [
+    0,
+    0
+   ],
+   "buffID": "0",
+   "battleID": 27020,
+   "difficulty": 4,
+   "bubbleItem": 75005
+  },
+  {
+   "id": 27001421,
+   "type": 4,
+   "tagType": 3,
+   "tagName": 1901477,
+   "condition": 27001106,
+   "sectionID": 0,
+   "itemID": [
+    0,
+    0
+   ],
+   "itemNum": [
+    0,
+    0
+   ],
+   "buffID": "0",
+   "battleID": 27021,
+   "difficulty": 1,
+   "bubbleItem": 75014
+  },
+  {
+   "id": 27001422,
+   "type": 4,
+   "tagType": 3,
+   "tagName": 1901477,
+   "condition": 27001421,
+   "sectionID": 0,
+   "itemID": [
+    0,
+    0
+   ],
+   "itemNum": [
+    0,
+    0
+   ],
+   "buffID": "0",
+   "battleID": 27022,
+   "difficulty": 2,
+   "bubbleItem": 75014
+  },
+  {
+   "id": 27001423,
+   "type": 4,
+   "tagType": 3,
+   "tagName": 1901477,
+   "condition": 27001422,
+   "sectionID": 0,
+   "itemID": [
+    0,
+    0
+   ],
+   "itemNum": [
+    0,
+    0
+   ],
+   "buffID": "0",
+   "battleID": 27023,
+   "difficulty": 3,
+   "bubbleItem": 75014
+  },
+  {
+   "id": 27001424,
+   "type": 4,
+   "tagType": 3,
+   "tagName": 1901477,
+   "condition": 27001423,
+   "sectionID": 0,
+   "itemID": [
+    0,
+    0
+   ],
+   "itemNum": [
+    0,
+    0
+   ],
+   "buffID": "0",
+   "battleID": 27024,
+   "difficulty": 4,
+   "bubbleItem": 75014
+  },
+  {
+   "id": 27001425,
+   "type": 4,
+   "tagType": 3,
+   "tagName": 1901478,
+   "condition": 27001107,
+   "sectionID": 0,
+   "itemID": [
+    0,
+    0
+   ],
+   "itemNum": [
+    0,
+    0
+   ],
+   "buffID": "0",
+   "battleID": 27025,
+   "difficulty": 1,
+   "bubbleItem": 75008
+  },
+  {
+   "id": 27001426,
+   "type": 4,
+   "tagType": 3,
+   "tagName": 1901478,
+   "condition": 27001425,
+   "sectionID": 0,
+   "itemID": [
+    0,
+    0
+   ],
+   "itemNum": [
+    0,
+    0
+   ],
+   "buffID": "0",
+   "battleID": 27026,
+   "difficulty": 2,
+   "bubbleItem": 75008
+  },
+  {
+   "id": 27001427,
+   "type": 4,
+   "tagType": 3,
+   "tagName": 1901478,
+   "condition": 27001426,
+   "sectionID": 0,
+   "itemID": [
+    0,
+    0
+   ],
+   "itemNum": [
+    0,
+    0
+   ],
+   "buffID": "0",
+   "battleID": 27027,
+   "difficulty": 3,
+   "bubbleItem": 75008
+  },
+  {
+   "id": 27001428,
+   "type": 4,
+   "tagType": 3,
+   "tagName": 1901478,
+   "condition": 27001427,
+   "sectionID": 0,
+   "itemID": [
+    0,
+    0
+   ],
+   "itemNum": [
+    0,
+    0
+   ],
+   "buffID": "0",
+   "battleID": 27028,
+   "difficulty": 4,
+   "bubbleItem": 75008
+  },
+  {
+   "id": 27001429,
+   "type": 4,
+   "tagType": 3,
+   "tagName": 1901479,
+   "condition": 27001108,
+   "sectionID": 0,
+   "itemID": [
+    0,
+    0
+   ],
+   "itemNum": [
+    0,
+    0
+   ],
+   "buffID": "0",
+   "battleID": 27029,
+   "difficulty": 1,
+   "bubbleItem": 74002
+  },
+  {
+   "id": 27001430,
+   "type": 4,
+   "tagType": 3,
+   "tagName": 1901479,
+   "condition": 27001429,
+   "sectionID": 0,
+   "itemID": [
+    0,
+    0
+   ],
+   "itemNum": [
+    0,
+    0
+   ],
+   "buffID": "0",
+   "battleID": 27030,
+   "difficulty": 2,
+   "bubbleItem": 74002
+  },
+  {
+   "id": 27001431,
+   "type": 4,
+   "tagType": 3,
+   "tagName": 1901479,
+   "condition": 27001430,
+   "sectionID": 0,
+   "itemID": [
+    0,
+    0
+   ],
+   "itemNum": [
+    0,
+    0
+   ],
+   "buffID": "0",
+   "battleID": 27031,
+   "difficulty": 3,
+   "bubbleItem": 74002
+  },
+  {
+   "id": 27001432,
+   "type": 4,
+   "tagType": 3,
+   "tagName": 1901479,
+   "condition": 27001431,
+   "sectionID": 0,
+   "itemID": [
+    0,
+    0
+   ],
+   "itemNum": [
+    0,
+    0
+   ],
+   "buffID": "0",
+   "battleID": 27032,
+   "difficulty": 4,
+   "bubbleItem": 74002
+  },
+  {
+   "id": 27001501,
+   "type": 5,
+   "tagType": -1,
+   "tagName": 701709,
+   "condition": 0,
+   "sectionID": 0,
+   "itemID": [
+    0,
+    0
+   ],
+   "itemNum": [
+    0,
+    0
+   ],
+   "buffID": "0",
+   "battleID": 0,
+   "difficulty": 0,
+   "bubbleItem": 0
+  },
+  {
+   "id": 27001601,
+   "type": 6,
+   "tagType": -1,
+   "tagName": 701708,
+   "condition": 27001211,
+   "sectionID": 0,
+   "itemID": [
+    0,
+    0
+   ],
+   "itemNum": [
+    0,
+    0
+   ],
+   "buffID": "0",
+   "battleID": 0,
+   "difficulty": 0,
+   "bubbleItem": 0
+  },
+  {
+   "id": 27001701,
+   "type": 7,
+   "tagType": -1,
+   "tagName": 701707,
+   "condition": 27001203,
+   "sectionID": 0,
+   "itemID": [
+    0,
+    0
+   ],
+   "itemNum": [
+    0,
+    0
+   ],
+   "buffID": "0",
+   "battleID": 0,
+   "difficulty": 0,
+   "bubbleItem": 0
+  }
+ ],
+ "battles": [
+  {
+   "id": 27001,
+   "eventid": 27001,
+   "type": 2,
+   "leveltitle": 1901496,
+   "levelname": 0,
+   "levelinfo": 1901504,
+   "addition": -1,
+   "suggestlevel": 150,
+   "monsterformid": 20194,
+   "monsterbookid": [
+    10038
+   ],
+   "battleid": 11167,
+   "battlesceneid": 20047,
+   "spirit": 10,
+   "firstItems": [
+    35008,
+    35044
+   ],
+   "firstItemNums": [
+    50,
+    10
+   ],
+   "mayDropItems": [
+    74003
+   ],
+   "mayDropItemsNums": [
+    3
+   ],
+   "sureDropItems": [
+    35044
+   ],
+   "sureDropItemsNums": [
+    10
+   ]
+  },
+  {
+   "id": 27002,
+   "eventid": 27001,
+   "type": 2,
+   "leveltitle": 1901496,
+   "levelname": 0,
+   "levelinfo": 1901504,
+   "addition": -1,
+   "suggestlevel": 190,
+   "monsterformid": 20195,
+   "monsterbookid": [
+    10038,
+    10040
+   ],
+   "battleid": 11168,
+   "battlesceneid": 20047,
+   "spirit": 20,
+   "firstItems": [
+    35008,
+    35044
+   ],
+   "firstItemNums": [
+    50,
+    20
+   ],
+   "mayDropItems": [
+    74003
+   ],
+   "mayDropItemsNums": [
+    6
+   ],
+   "sureDropItems": [
+    35044
+   ],
+   "sureDropItemsNums": [
+    20
+   ]
+  },
+  {
+   "id": 27003,
+   "eventid": 27001,
+   "type": 2,
+   "leveltitle": 1901496,
+   "levelname": 0,
+   "levelinfo": 1901504,
+   "addition": -1,
+   "suggestlevel": 230,
+   "monsterformid": 20195,
+   "monsterbookid": [
+    10039,
+    10040
+   ],
+   "battleid": 11169,
+   "battlesceneid": 20048,
+   "spirit": 30,
+   "firstItems": [
+    35008,
+    35044
+   ],
+   "firstItemNums": [
+    50,
+    30
+   ],
+   "mayDropItems": [
+    74000
+   ],
+   "mayDropItemsNums": [
+    8
+   ],
+   "sureDropItems": [
+    35044
+   ],
+   "sureDropItemsNums": [
+    30
+   ]
+  },
+  {
+   "id": 27004,
+   "eventid": 27001,
+   "type": 2,
+   "leveltitle": 1901496,
+   "levelname": 0,
+   "levelinfo": 1901504,
+   "addition": -1,
+   "suggestlevel": 270,
+   "monsterformid": 20192,
+   "monsterbookid": [
+    10040,
+    10037
+   ],
+   "battleid": 11170,
+   "battlesceneid": 20048,
+   "spirit": 40,
+   "firstItems": [
+    35008,
+    35044
+   ],
+   "firstItemNums": [
+    50,
+    40
+   ],
+   "mayDropItems": [
+    74000
+   ],
+   "mayDropItemsNums": [
+    8
+   ],
+   "sureDropItems": [
+    35044
+   ],
+   "sureDropItemsNums": [
+    44
+   ]
+  },
+  {
+   "id": 27005,
+   "eventid": 27001,
+   "type": 2,
+   "leveltitle": 1901497,
+   "levelname": 0,
+   "levelinfo": 1901505,
+   "addition": -1,
+   "suggestlevel": 150,
+   "monsterformid": 20194,
+   "monsterbookid": [
+    10038
+   ],
+   "battleid": 11171,
+   "battlesceneid": 20047,
+   "spirit": 10,
+   "firstItems": [
+    35008,
+    35044
+   ],
+   "firstItemNums": [
+    50,
+    10
+   ],
+   "mayDropItems": [
+    75000
+   ],
+   "mayDropItemsNums": [
+    3
+   ],
+   "sureDropItems": [
+    35044
+   ],
+   "sureDropItemsNums": [
+    10
+   ]
+  },
+  {
+   "id": 27006,
+   "eventid": 27001,
+   "type": 2,
+   "leveltitle": 1901497,
+   "levelname": 0,
+   "levelinfo": 1901505,
+   "addition": -1,
+   "suggestlevel": 190,
+   "monsterformid": 20195,
+   "monsterbookid": [
+    10038,
+    10040
+   ],
+   "battleid": 11172,
+   "battlesceneid": 20047,
+   "spirit": 20,
+   "firstItems": [
+    35008,
+    35044
+   ],
+   "firstItemNums": [
+    50,
+    20
+   ],
+   "mayDropItems": [
+    75000
+   ],
+   "mayDropItemsNums": [
+    3
+   ],
+   "sureDropItems": [
+    35044
+   ],
+   "sureDropItemsNums": [
+    20
+   ]
+  },
+  {
+   "id": 27007,
+   "eventid": 27001,
+   "type": 2,
+   "leveltitle": 1901497,
+   "levelname": 0,
+   "levelinfo": 1901505,
+   "addition": -1,
+   "suggestlevel": 230,
+   "monsterformid": 20195,
+   "monsterbookid": [
+    10039,
+    10040
+   ],
+   "battleid": 11173,
+   "battlesceneid": 20048,
+   "spirit": 30,
+   "firstItems": [
+    35008,
+    35044
+   ],
+   "firstItemNums": [
+    50,
+    30
+   ],
+   "mayDropItems": [
+    75001
+   ],
+   "mayDropItemsNums": [
+    2
+   ],
+   "sureDropItems": [
+    35044
+   ],
+   "sureDropItemsNums": [
+    30
+   ]
+  },
+  {
+   "id": 27008,
+   "eventid": 27001,
+   "type": 2,
+   "leveltitle": 1901497,
+   "levelname": 0,
+   "levelinfo": 1901505,
+   "addition": -1,
+   "suggestlevel": 270,
+   "monsterformid": 20192,
+   "monsterbookid": [
+    10040,
+    10037
+   ],
+   "battleid": 11174,
+   "battlesceneid": 20048,
+   "spirit": 40,
+   "firstItems": [
+    35008,
+    35044
+   ],
+   "firstItemNums": [
+    50,
+    40
+   ],
+   "mayDropItems": [
+    75002
+   ],
+   "mayDropItemsNums": [
+    1
+   ],
+   "sureDropItems": [
+    35044
+   ],
+   "sureDropItemsNums": [
+    44
+   ]
+  },
+  {
+   "id": 27009,
+   "eventid": 27001,
+   "type": 2,
+   "leveltitle": 1901498,
+   "levelname": 0,
+   "levelinfo": 1901506,
+   "addition": -1,
+   "suggestlevel": 150,
+   "monsterformid": 20194,
+   "monsterbookid": [
+    10038
+   ],
+   "battleid": 11175,
+   "battlesceneid": 20047,
+   "spirit": 10,
+   "firstItems": [
+    35008,
+    35044
+   ],
+   "firstItemNums": [
+    50,
+    10
+   ],
+   "mayDropItems": [
+    75015
+   ],
+   "mayDropItemsNums": [
+    3
+   ],
+   "sureDropItems": [
+    35044
+   ],
+   "sureDropItemsNums": [
+    10
+   ]
+  },
+  {
+   "id": 27010,
+   "eventid": 27001,
+   "type": 2,
+   "leveltitle": 1901498,
+   "levelname": 0,
+   "levelinfo": 1901506,
+   "addition": -1,
+   "suggestlevel": 190,
+   "monsterformid": 20195,
+   "monsterbookid": [
+    10038,
+    10040
+   ],
+   "battleid": 11176,
+   "battlesceneid": 20047,
+   "spirit": 20,
+   "firstItems": [
+    35008,
+    35044
+   ],
+   "firstItemNums": [
+    50,
+    20
+   ],
+   "mayDropItems": [
+    75015
+   ],
+   "mayDropItemsNums": [
+    3
+   ],
+   "sureDropItems": [
+    35044
+   ],
+   "sureDropItemsNums": [
+    20
+   ]
+  },
+  {
+   "id": 27011,
+   "eventid": 27001,
+   "type": 2,
+   "leveltitle": 1901498,
+   "levelname": 0,
+   "levelinfo": 1901506,
+   "addition": -1,
+   "suggestlevel": 230,
+   "monsterformid": 20195,
+   "monsterbookid": [
+    10039,
+    10040
+   ],
+   "battleid": 11177,
+   "battlesceneid": 20048,
+   "spirit": 30,
+   "firstItems": [
+    35008,
+    35044
+   ],
+   "firstItemNums": [
+    50,
+    30
+   ],
+   "mayDropItems": [
+    75016
+   ],
+   "mayDropItemsNums": [
+    2
+   ],
+   "sureDropItems": [
+    35044
+   ],
+   "sureDropItemsNums": [
+    30
+   ]
+  },
+  {
+   "id": 27012,
+   "eventid": 27001,
+   "type": 2,
+   "leveltitle": 1901498,
+   "levelname": 0,
+   "levelinfo": 1901506,
+   "addition": -1,
+   "suggestlevel": 270,
+   "monsterformid": 20192,
+   "monsterbookid": [
+    10040,
+    10037
+   ],
+   "battleid": 11178,
+   "battlesceneid": 20048,
+   "spirit": 40,
+   "firstItems": [
+    35008,
+    35044
+   ],
+   "firstItemNums": [
+    50,
+    40
+   ],
+   "mayDropItems": [
+    75017
+   ],
+   "mayDropItemsNums": [
+    1
+   ],
+   "sureDropItems": [
+    35044
+   ],
+   "sureDropItemsNums": [
+    44
+   ]
+  },
+  {
+   "id": 27013,
+   "eventid": 27001,
+   "type": 2,
+   "leveltitle": 1901499,
+   "levelname": 0,
+   "levelinfo": 1901507,
+   "addition": -1,
+   "suggestlevel": 150,
+   "monsterformid": 20194,
+   "monsterbookid": [
+    10038
+   ],
+   "battleid": 11179,
+   "battlesceneid": 20047,
+   "spirit": 10,
+   "firstItems": [
+    35008,
+    35044
+   ],
+   "firstItemNums": [
+    50,
+    10
+   ],
+   "mayDropItems": [
+    75009
+   ],
+   "mayDropItemsNums": [
+    3
+   ],
+   "sureDropItems": [
+    35044
+   ],
+   "sureDropItemsNums": [
+    10
+   ]
+  },
+  {
+   "id": 27014,
+   "eventid": 27001,
+   "type": 2,
+   "leveltitle": 1901499,
+   "levelname": 0,
+   "levelinfo": 1901507,
+   "addition": -1,
+   "suggestlevel": 190,
+   "monsterformid": 20195,
+   "monsterbookid": [
+    10038,
+    10040
+   ],
+   "battleid": 11180,
+   "battlesceneid": 20047,
+   "spirit": 20,
+   "firstItems": [
+    35008,
+    35044
+   ],
+   "firstItemNums": [
+    50,
+    20
+   ],
+   "mayDropItems": [
+    75009
+   ],
+   "mayDropItemsNums": [
+    3
+   ],
+   "sureDropItems": [
+    35044
+   ],
+   "sureDropItemsNums": [
+    20
+   ]
+  },
+  {
+   "id": 27015,
+   "eventid": 27001,
+   "type": 2,
+   "leveltitle": 1901499,
+   "levelname": 0,
+   "levelinfo": 1901507,
+   "addition": -1,
+   "suggestlevel": 230,
+   "monsterformid": 20195,
+   "monsterbookid": [
+    10039,
+    10040
+   ],
+   "battleid": 11181,
+   "battlesceneid": 20048,
+   "spirit": 30,
+   "firstItems": [
+    35008,
+    35044
+   ],
+   "firstItemNums": [
+    50,
+    30
+   ],
+   "mayDropItems": [
+    75010
+   ],
+   "mayDropItemsNums": [
+    2
+   ],
+   "sureDropItems": [
+    35044
+   ],
+   "sureDropItemsNums": [
+    30
+   ]
+  },
+  {
+   "id": 27016,
+   "eventid": 27001,
+   "type": 2,
+   "leveltitle": 1901499,
+   "levelname": 0,
+   "levelinfo": 1901507,
+   "addition": -1,
+   "suggestlevel": 270,
+   "monsterformid": 20192,
+   "monsterbookid": [
+    10040,
+    10037
+   ],
+   "battleid": 11182,
+   "battlesceneid": 20048,
+   "spirit": 40,
+   "firstItems": [
+    35008,
+    35044
+   ],
+   "firstItemNums": [
+    50,
+    40
+   ],
+   "mayDropItems": [
+    75011
+   ],
+   "mayDropItemsNums": [
+    1
+   ],
+   "sureDropItems": [
+    35044
+   ],
+   "sureDropItemsNums": [
+    44
+   ]
+  },
+  {
+   "id": 27017,
+   "eventid": 27001,
+   "type": 2,
+   "leveltitle": 1901500,
+   "levelname": 0,
+   "levelinfo": 1901508,
+   "addition": -1,
+   "suggestlevel": 150,
+   "monsterformid": 20194,
+   "monsterbookid": [
+    10038
+   ],
+   "battleid": 11183,
+   "battlesceneid": 20047,
+   "spirit": 10,
+   "firstItems": [
+    35008,
+    35044
+   ],
+   "firstItemNums": [
+    50,
+    10
+   ],
+   "mayDropItems": [
+    75003
+   ],
+   "mayDropItemsNums": [
+    3
+   ],
+   "sureDropItems": [
+    35044
+   ],
+   "sureDropItemsNums": [
+    10
+   ]
+  },
+  {
+   "id": 27018,
+   "eventid": 27001,
+   "type": 2,
+   "leveltitle": 1901500,
+   "levelname": 0,
+   "levelinfo": 1901508,
+   "addition": -1,
+   "suggestlevel": 190,
+   "monsterformid": 20195,
+   "monsterbookid": [
+    10038,
+    10040
+   ],
+   "battleid": 11184,
+   "battlesceneid": 20047,
+   "spirit": 20,
+   "firstItems": [
+    35008,
+    35044
+   ],
+   "firstItemNums": [
+    50,
+    20
+   ],
+   "mayDropItems": [
+    75003
+   ],
+   "mayDropItemsNums": [
+    3
+   ],
+   "sureDropItems": [
+    35044
+   ],
+   "sureDropItemsNums": [
+    20
+   ]
+  },
+  {
+   "id": 27019,
+   "eventid": 27001,
+   "type": 2,
+   "leveltitle": 1901500,
+   "levelname": 0,
+   "levelinfo": 1901508,
+   "addition": -1,
+   "suggestlevel": 230,
+   "monsterformid": 20195,
+   "monsterbookid": [
+    10039,
+    10040
+   ],
+   "battleid": 11185,
+   "battlesceneid": 20048,
+   "spirit": 30,
+   "firstItems": [
+    35008,
+    35044
+   ],
+   "firstItemNums": [
+    50,
+    30
+   ],
+   "mayDropItems": [
+    75004
+   ],
+   "mayDropItemsNums": [
+    2
+   ],
+   "sureDropItems": [
+    35044
+   ],
+   "sureDropItemsNums": [
+    30
+   ]
+  },
+  {
+   "id": 27020,
+   "eventid": 27001,
+   "type": 2,
+   "leveltitle": 1901500,
+   "levelname": 0,
+   "levelinfo": 1901508,
+   "addition": -1,
+   "suggestlevel": 270,
+   "monsterformid": 20192,
+   "monsterbookid": [
+    10040,
+    10037
+   ],
+   "battleid": 11186,
+   "battlesceneid": 20048,
+   "spirit": 40,
+   "firstItems": [
+    35008,
+    35044
+   ],
+   "firstItemNums": [
+    50,
+    40
+   ],
+   "mayDropItems": [
+    75005
+   ],
+   "mayDropItemsNums": [
+    1
+   ],
+   "sureDropItems": [
+    35044
+   ],
+   "sureDropItemsNums": [
+    44
+   ]
+  },
+  {
+   "id": 27021,
+   "eventid": 27001,
+   "type": 2,
+   "leveltitle": 1901501,
+   "levelname": 0,
+   "levelinfo": 1901509,
+   "addition": -1,
+   "suggestlevel": 150,
+   "monsterformid": 20194,
+   "monsterbookid": [
+    10038
+   ],
+   "battleid": 11187,
+   "battlesceneid": 20047,
+   "spirit": 10,
+   "firstItems": [
+    35008,
+    35044
+   ],
+   "firstItemNums": [
+    50,
+    10
+   ],
+   "mayDropItems": [
+    75012
+   ],
+   "mayDropItemsNums": [
+    3
+   ],
+   "sureDropItems": [
+    35044
+   ],
+   "sureDropItemsNums": [
+    10
+   ]
+  },
+  {
+   "id": 27022,
+   "eventid": 27001,
+   "type": 2,
+   "leveltitle": 1901501,
+   "levelname": 0,
+   "levelinfo": 1901509,
+   "addition": -1,
+   "suggestlevel": 190,
+   "monsterformid": 20195,
+   "monsterbookid": [
+    10038,
+    10040
+   ],
+   "battleid": 11188,
+   "battlesceneid": 20047,
+   "spirit": 20,
+   "firstItems": [
+    35008,
+    35044
+   ],
+   "firstItemNums": [
+    50,
+    20
+   ],
+   "mayDropItems": [
+    75012
+   ],
+   "mayDropItemsNums": [
+    3
+   ],
+   "sureDropItems": [
+    35044
+   ],
+   "sureDropItemsNums": [
+    20
+   ]
+  },
+  {
+   "id": 27023,
+   "eventid": 27001,
+   "type": 2,
+   "leveltitle": 1901501,
+   "levelname": 0,
+   "levelinfo": 1901509,
+   "addition": -1,
+   "suggestlevel": 230,
+   "monsterformid": 20195,
+   "monsterbookid": [
+    10039,
+    10040
+   ],
+   "battleid": 11189,
+   "battlesceneid": 20048,
+   "spirit": 30,
+   "firstItems": [
+    35008,
+    35044
+   ],
+   "firstItemNums": [
+    50,
+    30
+   ],
+   "mayDropItems": [
+    75013
+   ],
+   "mayDropItemsNums": [
+    2
+   ],
+   "sureDropItems": [
+    35044
+   ],
+   "sureDropItemsNums": [
+    30
+   ]
+  },
+  {
+   "id": 27024,
+   "eventid": 27001,
+   "type": 2,
+   "leveltitle": 1901501,
+   "levelname": 0,
+   "levelinfo": 1901509,
+   "addition": -1,
+   "suggestlevel": 270,
+   "monsterformid": 20192,
+   "monsterbookid": [
+    10040,
+    10037
+   ],
+   "battleid": 11190,
+   "battlesceneid": 20048,
+   "spirit": 40,
+   "firstItems": [
+    35008,
+    35044
+   ],
+   "firstItemNums": [
+    50,
+    40
+   ],
+   "mayDropItems": [
+    75014
+   ],
+   "mayDropItemsNums": [
+    1
+   ],
+   "sureDropItems": [
+    35044
+   ],
+   "sureDropItemsNums": [
+    44
+   ]
+  },
+  {
+   "id": 27025,
+   "eventid": 27001,
+   "type": 2,
+   "leveltitle": 1901502,
+   "levelname": 0,
+   "levelinfo": 1901510,
+   "addition": -1,
+   "suggestlevel": 150,
+   "monsterformid": 20194,
+   "monsterbookid": [
+    10038
+   ],
+   "battleid": 11191,
+   "battlesceneid": 20047,
+   "spirit": 10,
+   "firstItems": [
+    35008,
+    35044
+   ],
+   "firstItemNums": [
+    50,
+    10
+   ],
+   "mayDropItems": [
+    75006
+   ],
+   "mayDropItemsNums": [
+    3
+   ],
+   "sureDropItems": [
+    35044
+   ],
+   "sureDropItemsNums": [
+    10
+   ]
+  },
+  {
+   "id": 27026,
+   "eventid": 27001,
+   "type": 2,
+   "leveltitle": 1901502,
+   "levelname": 0,
+   "levelinfo": 1901510,
+   "addition": -1,
+   "suggestlevel": 190,
+   "monsterformid": 20195,
+   "monsterbookid": [
+    10038,
+    10040
+   ],
+   "battleid": 11192,
+   "battlesceneid": 20047,
+   "spirit": 20,
+   "firstItems": [
+    35008,
+    35044
+   ],
+   "firstItemNums": [
+    50,
+    20
+   ],
+   "mayDropItems": [
+    75006
+   ],
+   "mayDropItemsNums": [
+    3
+   ],
+   "sureDropItems": [
+    35044
+   ],
+   "sureDropItemsNums": [
+    20
+   ]
+  },
+  {
+   "id": 27027,
+   "eventid": 27001,
+   "type": 2,
+   "leveltitle": 1901502,
+   "levelname": 0,
+   "levelinfo": 1901510,
+   "addition": -1,
+   "suggestlevel": 230,
+   "monsterformid": 20195,
+   "monsterbookid": [
+    10039,
+    10040
+   ],
+   "battleid": 11193,
+   "battlesceneid": 20048,
+   "spirit": 30,
+   "firstItems": [
+    35008,
+    35044
+   ],
+   "firstItemNums": [
+    50,
+    30
+   ],
+   "mayDropItems": [
+    75007
+   ],
+   "mayDropItemsNums": [
+    2
+   ],
+   "sureDropItems": [
+    35044
+   ],
+   "sureDropItemsNums": [
+    30
+   ]
+  },
+  {
+   "id": 27028,
+   "eventid": 27001,
+   "type": 2,
+   "leveltitle": 1901502,
+   "levelname": 0,
+   "levelinfo": 1901510,
+   "addition": -1,
+   "suggestlevel": 270,
+   "monsterformid": 20192,
+   "monsterbookid": [
+    10040,
+    10037
+   ],
+   "battleid": 11194,
+   "battlesceneid": 20048,
+   "spirit": 40,
+   "firstItems": [
+    35008,
+    35044
+   ],
+   "firstItemNums": [
+    50,
+    40
+   ],
+   "mayDropItems": [
+    75008
+   ],
+   "mayDropItemsNums": [
+    1
+   ],
+   "sureDropItems": [
+    35044
+   ],
+   "sureDropItemsNums": [
+    44
+   ]
+  },
+  {
+   "id": 27029,
+   "eventid": 27001,
+   "type": 2,
+   "leveltitle": 1901503,
+   "levelname": 0,
+   "levelinfo": 1901511,
+   "addition": -1,
+   "suggestlevel": 150,
+   "monsterformid": 20194,
+   "monsterbookid": [
+    10038
+   ],
+   "battleid": 11195,
+   "battlesceneid": 20047,
+   "spirit": 10,
+   "firstItems": [
+    35008,
+    35044
+   ],
+   "firstItemNums": [
+    50,
+    10
+   ],
+   "mayDropItems": [
+    74001
+   ],
+   "mayDropItemsNums": [
+    2
+   ],
+   "sureDropItems": [
+    35044
+   ],
+   "sureDropItemsNums": [
+    10
+   ]
+  },
+  {
+   "id": 27030,
+   "eventid": 27001,
+   "type": 2,
+   "leveltitle": 1901503,
+   "levelname": 0,
+   "levelinfo": 1901511,
+   "addition": -1,
+   "suggestlevel": 190,
+   "monsterformid": 20195,
+   "monsterbookid": [
+    10038,
+    10040
+   ],
+   "battleid": 11196,
+   "battlesceneid": 20047,
+   "spirit": 20,
+   "firstItems": [
+    35008,
+    35044
+   ],
+   "firstItemNums": [
+    50,
+    20
+   ],
+   "mayDropItems": [
+    74001
+   ],
+   "mayDropItemsNums": [
+    3
+   ],
+   "sureDropItems": [
+    35044
+   ],
+   "sureDropItemsNums": [
+    20
+   ]
+  },
+  {
+   "id": 27031,
+   "eventid": 27001,
+   "type": 2,
+   "leveltitle": 1901503,
+   "levelname": 0,
+   "levelinfo": 1901511,
+   "addition": -1,
+   "suggestlevel": 230,
+   "monsterformid": 20195,
+   "monsterbookid": [
+    10039,
+    10040
+   ],
+   "battleid": 11197,
+   "battlesceneid": 20048,
+   "spirit": 30,
+   "firstItems": [
+    35008,
+    35044
+   ],
+   "firstItemNums": [
+    50,
+    30
+   ],
+   "mayDropItems": [
+    74002
+   ],
+   "mayDropItemsNums": [
+    4
+   ],
+   "sureDropItems": [
+    35044
+   ],
+   "sureDropItemsNums": [
+    30
+   ]
+  },
+  {
+   "id": 27032,
+   "eventid": 27001,
+   "type": 2,
+   "leveltitle": 1901503,
+   "levelname": 0,
+   "levelinfo": 1901511,
+   "addition": -1,
+   "suggestlevel": 270,
+   "monsterformid": 20192,
+   "monsterbookid": [
+    10040,
+    10037
+   ],
+   "battleid": 11198,
+   "battlesceneid": 20048,
+   "spirit": 40,
+   "firstItems": [
+    35008,
+    35044
+   ],
+   "firstItemNums": [
+    50,
+    40
+   ],
+   "mayDropItems": [
+    74002
+   ],
+   "mayDropItemsNums": [
+    5
+   ],
+   "sureDropItems": [
+    35044
+   ],
+   "sureDropItemsNums": [
+    44
+   ]
+  },
+  {
+   "id": 27101,
+   "eventid": 27001,
+   "type": 1,
+   "leveltitle": 1901480,
+   "levelname": 0,
+   "levelinfo": 1901488,
+   "addition": -1,
+   "suggestlevel": 135,
+   "monsterformid": 20179,
+   "monsterbookid": [
+    10038
+   ],
+   "battleid": 11159,
+   "battlesceneid": 20047,
+   "spirit": 20,
+   "firstItems": [
+    35008
+   ],
+   "firstItemNums": [
+    50
+   ],
+   "mayDropItems": [],
+   "mayDropItemsNums": [],
+   "sureDropItems": [],
+   "sureDropItemsNums": []
+  },
+  {
+   "id": 27102,
+   "eventid": 27001,
+   "type": 1,
+   "leveltitle": 1901481,
+   "levelname": 0,
+   "levelinfo": 1901489,
+   "addition": -1,
+   "suggestlevel": 135,
+   "monsterformid": 20180,
+   "monsterbookid": [
+    10040
+   ],
+   "battleid": 11160,
+   "battlesceneid": 20047,
+   "spirit": 20,
+   "firstItems": [
+    35008
+   ],
+   "firstItemNums": [
+    50
+   ],
+   "mayDropItems": [],
+   "mayDropItemsNums": [],
+   "sureDropItems": [],
+   "sureDropItemsNums": []
+  },
+  {
+   "id": 27103,
+   "eventid": 27001,
+   "type": 1,
+   "leveltitle": 1901482,
+   "levelname": 0,
+   "levelinfo": 1901490,
+   "addition": -1,
+   "suggestlevel": 145,
+   "monsterformid": 20182,
+   "monsterbookid": [
+    10038
+   ],
+   "battleid": 11161,
+   "battlesceneid": 20047,
+   "spirit": 20,
+   "firstItems": [
+    35008
+   ],
+   "firstItemNums": [
+    50
+   ],
+   "mayDropItems": [],
+   "mayDropItemsNums": [],
+   "sureDropItems": [],
+   "sureDropItemsNums": []
+  },
+  {
+   "id": 27104,
+   "eventid": 27001,
+   "type": 1,
+   "leveltitle": 1901483,
+   "levelname": 0,
+   "levelinfo": 1901491,
+   "addition": -1,
+   "suggestlevel": 145,
+   "monsterformid": 20182,
+   "monsterbookid": [
+    10040
+   ],
+   "battleid": 11162,
+   "battlesceneid": 20047,
+   "spirit": 20,
+   "firstItems": [
+    35008
+   ],
+   "firstItemNums": [
+    50
+   ],
+   "mayDropItems": [],
+   "mayDropItemsNums": [],
+   "sureDropItems": [],
+   "sureDropItemsNums": []
+  },
+  {
+   "id": 27105,
+   "eventid": 27001,
+   "type": 1,
+   "leveltitle": 1901484,
+   "levelname": 0,
+   "levelinfo": 1901492,
+   "addition": -1,
+   "suggestlevel": 145,
+   "monsterformid": 20183,
+   "monsterbookid": [
+    10038
+   ],
+   "battleid": 11163,
+   "battlesceneid": 20047,
+   "spirit": 20,
+   "firstItems": [
+    35008
+   ],
+   "firstItemNums": [
+    50
+   ],
+   "mayDropItems": [],
+   "mayDropItemsNums": [],
+   "sureDropItems": [],
+   "sureDropItemsNums": []
+  },
+  {
+   "id": 27106,
+   "eventid": 27001,
+   "type": 1,
+   "leveltitle": 1901485,
+   "levelname": 0,
+   "levelinfo": 1901493,
+   "addition": -1,
+   "suggestlevel": 155,
+   "monsterformid": 20181,
+   "monsterbookid": [
+    10040
+   ],
+   "battleid": 11164,
+   "battlesceneid": 20047,
+   "spirit": 20,
+   "firstItems": [
+    35008
+   ],
+   "firstItemNums": [
+    50
+   ],
+   "mayDropItems": [],
+   "mayDropItemsNums": [],
+   "sureDropItems": [],
+   "sureDropItemsNums": []
+  },
+  {
+   "id": 27107,
+   "eventid": 27001,
+   "type": 1,
+   "leveltitle": 1901486,
+   "levelname": 0,
+   "levelinfo": 1901494,
+   "addition": -1,
+   "suggestlevel": 165,
+   "monsterformid": 20181,
+   "monsterbookid": [
+    10037
+   ],
+   "battleid": 11165,
+   "battlesceneid": 20048,
+   "spirit": 20,
+   "firstItems": [
+    35008
+   ],
+   "firstItemNums": [
+    50
+   ],
+   "mayDropItems": [],
+   "mayDropItemsNums": [],
+   "sureDropItems": [],
+   "sureDropItemsNums": []
+  },
+  {
+   "id": 27108,
+   "eventid": 27001,
+   "type": 1,
+   "leveltitle": 1901487,
+   "levelname": 0,
+   "levelinfo": 1901495,
+   "addition": -1,
+   "suggestlevel": 165,
+   "monsterformid": 20184,
+   "monsterbookid": [
+    10039
+   ],
+   "battleid": 11166,
+   "battlesceneid": 20047,
+   "spirit": 20,
+   "firstItems": [
+    35008
+   ],
+   "firstItemNums": [
+    50
+   ],
+   "mayDropItems": [],
+   "mayDropItemsNums": [],
+   "sureDropItems": [],
+   "sureDropItemsNums": []
+  }
+ ],
+ "boost": [
+  {
+   "id": 29,
+   "roleid": 100,
+   "sort": 1,
+   "eventid": 27001,
+   "boostcoin": [
+    35044
+   ],
+   "boostpercentage": 20
+  },
+  {
+   "id": 30,
+   "roleid": 1,
+   "sort": 4,
+   "eventid": 27001,
+   "boostcoin": [
+    35044
+   ],
+   "boostpercentage": 10
+  },
+  {
+   "id": 31,
+   "roleid": 33,
+   "sort": 3,
+   "eventid": 27001,
+   "boostcoin": [
+    35044
+   ],
+   "boostpercentage": 10
+  },
+  {
+   "id": 32,
+   "roleid": 106,
+   "sort": 2,
+   "eventid": 27001,
+   "boostcoin": [
+    35044
+   ],
+   "boostpercentage": 20
+  }
+ ],
+ "store": [
+  {
+   "id": 1,
+   "itemId1": 35044,
+   "itemNum1": 20,
+   "itemId2": 35045,
+   "itemNum2": 3,
+   "itemId3": 35046,
+   "itemNum3": 1,
+   "item3Probability": 20,
+   "buyNum": 1
+  },
+  {
+   "id": 2,
+   "itemId1": 35044,
+   "itemNum1": 20,
+   "itemId2": 35045,
+   "itemNum2": 3,
+   "itemId3": 35046,
+   "itemNum3": 1,
+   "item3Probability": 20,
+   "buyNum": 10
+  },
+  {
+   "id": 3,
+   "itemId1": 35044,
+   "itemNum1": 20,
+   "itemId2": 35045,
+   "itemNum2": 2,
+   "itemId3": 35046,
+   "itemNum3": 1,
+   "item3Probability": 80,
+   "buyNum": 1
+  },
+  {
+   "id": 4,
+   "itemId1": 35044,
+   "itemNum1": 20,
+   "itemId2": 35045,
+   "itemNum2": 2,
+   "itemId3": 35046,
+   "itemNum3": 1,
+   "item3Probability": 80,
+   "buyNum": 10
+  }
+ ],
+ "flower": [
+  {
+   "id": 101,
+   "popularity": 0,
+   "flowerId": 35046,
+   "flowerNum": 0,
+   "rewardId": 35046,
+   "rewardNum": 1
+  },
+  {
+   "id": 102,
+   "popularity": 375000,
+   "flowerId": 35046,
+   "flowerNum": 9375,
+   "rewardId": 31038,
+   "rewardNum": 2
+  },
+  {
+   "id": 103,
+   "popularity": 750000,
+   "flowerId": 35046,
+   "flowerNum": 18750,
+   "rewardId": 31010,
+   "rewardNum": 2
+  },
+  {
+   "id": 104,
+   "popularity": 1125000,
+   "flowerId": 35046,
+   "flowerNum": 28125,
+   "rewardId": 75008,
+   "rewardNum": 40
+  },
+  {
+   "id": 105,
+   "popularity": 1500000,
+   "flowerId": 35046,
+   "flowerNum": 37500,
+   "rewardId": 75014,
+   "rewardNum": 40
+  },
+  {
+   "id": 106,
+   "popularity": 1875000,
+   "flowerId": 35046,
+   "flowerNum": 46875,
+   "rewardId": 31016,
+   "rewardNum": 2
+  },
+  {
+   "id": 107,
+   "popularity": 2250000,
+   "flowerId": 35046,
+   "flowerNum": 56250,
+   "rewardId": 35008,
+   "rewardNum": 100
+  },
+  {
+   "id": 108,
+   "popularity": 2625000,
+   "flowerId": 35046,
+   "flowerNum": 65625,
+   "rewardId": 75018,
+   "rewardNum": 20
+  },
+  {
+   "id": 109,
+   "popularity": 3000000,
+   "flowerId": 35046,
+   "flowerNum": 75000,
+   "rewardId": 75019,
+   "rewardNum": 20
+  },
+  {
+   "id": 110,
+   "popularity": 3375000,
+   "flowerId": 35046,
+   "flowerNum": 84375,
+   "rewardId": 35008,
+   "rewardNum": 100
+  },
+  {
+   "id": 111,
+   "popularity": 3750000,
+   "flowerId": 35046,
+   "flowerNum": 93750,
+   "rewardId": 31013,
+   "rewardNum": 2
+  },
+  {
+   "id": 112,
+   "popularity": 4125000,
+   "flowerId": 35046,
+   "flowerNum": 103125,
+   "rewardId": 74002,
+   "rewardNum": 20
+  },
+  {
+   "id": 113,
+   "popularity": 4500000,
+   "flowerId": 35046,
+   "flowerNum": 112500,
+   "rewardId": 70001,
+   "rewardNum": 10
+  },
+  {
+   "id": 114,
+   "popularity": 4875000,
+   "flowerId": 35046,
+   "flowerNum": 121875,
+   "rewardId": 70002,
+   "rewardNum": 4
+  },
+  {
+   "id": 115,
+   "popularity": 5250000,
+   "flowerId": 35046,
+   "flowerNum": 131250,
+   "rewardId": 31019,
+   "rewardNum": 2
+  },
+  {
+   "id": 116,
+   "popularity": 5625000,
+   "flowerId": 35046,
+   "flowerNum": 140625,
+   "rewardId": 30076,
+   "rewardNum": 1
+  },
+  {
+   "id": 117,
+   "popularity": 6000000,
+   "flowerId": 35046,
+   "flowerNum": 150000,
+   "rewardId": 80203,
+   "rewardNum": 1
+  },
+  {
+   "id": 201,
+   "popularity": 0,
+   "flowerId": 35046,
+   "flowerNum": 0,
+   "rewardId": 35046,
+   "rewardNum": 1
+  },
+  {
+   "id": 202,
+   "popularity": 375000,
+   "flowerId": 35046,
+   "flowerNum": 9375,
+   "rewardId": 31038,
+   "rewardNum": 2
+  },
+  {
+   "id": 203,
+   "popularity": 750000,
+   "flowerId": 35046,
+   "flowerNum": 18750,
+   "rewardId": 31010,
+   "rewardNum": 2
+  },
+  {
+   "id": 204,
+   "popularity": 1125000,
+   "flowerId": 35046,
+   "flowerNum": 28125,
+   "rewardId": 75008,
+   "rewardNum": 40
+  },
+  {
+   "id": 205,
+   "popularity": 1500000,
+   "flowerId": 35046,
+   "flowerNum": 37500,
+   "rewardId": 75014,
+   "rewardNum": 40
+  },
+  {
+   "id": 206,
+   "popularity": 1875000,
+   "flowerId": 35046,
+   "flowerNum": 46875,
+   "rewardId": 31016,
+   "rewardNum": 2
+  },
+  {
+   "id": 207,
+   "popularity": 2250000,
+   "flowerId": 35046,
+   "flowerNum": 56250,
+   "rewardId": 35008,
+   "rewardNum": 100
+  },
+  {
+   "id": 208,
+   "popularity": 2625000,
+   "flowerId": 35046,
+   "flowerNum": 65625,
+   "rewardId": 75018,
+   "rewardNum": 20
+  },
+  {
+   "id": 209,
+   "popularity": 3000000,
+   "flowerId": 35046,
+   "flowerNum": 75000,
+   "rewardId": 75019,
+   "rewardNum": 20
+  },
+  {
+   "id": 210,
+   "popularity": 3375000,
+   "flowerId": 35046,
+   "flowerNum": 84375,
+   "rewardId": 35008,
+   "rewardNum": 100
+  },
+  {
+   "id": 211,
+   "popularity": 3750000,
+   "flowerId": 35046,
+   "flowerNum": 93750,
+   "rewardId": 31013,
+   "rewardNum": 2
+  },
+  {
+   "id": 212,
+   "popularity": 4125000,
+   "flowerId": 35046,
+   "flowerNum": 103125,
+   "rewardId": 74002,
+   "rewardNum": 20
+  },
+  {
+   "id": 213,
+   "popularity": 4500000,
+   "flowerId": 35046,
+   "flowerNum": 112500,
+   "rewardId": 70001,
+   "rewardNum": 10
+  },
+  {
+   "id": 214,
+   "popularity": 4875000,
+   "flowerId": 35046,
+   "flowerNum": 121875,
+   "rewardId": 70002,
+   "rewardNum": 4
+  },
+  {
+   "id": 215,
+   "popularity": 5250000,
+   "flowerId": 35046,
+   "flowerNum": 131250,
+   "rewardId": 31019,
+   "rewardNum": 2
+  },
+  {
+   "id": 216,
+   "popularity": 5625000,
+   "flowerId": 35046,
+   "flowerNum": 140625,
+   "rewardId": 30076,
+   "rewardNum": 1
+  },
+  {
+   "id": 217,
+   "popularity": 6000000,
+   "flowerId": 35046,
+   "flowerNum": 150000,
+   "rewardId": 80204,
+   "rewardNum": 1
+  }
+ ],
+ "chocoReward": [
+  {
+   "id": 1,
+   "roleNum": 1,
+   "reward": 35026,
+   "rewardNum": 200
+  },
+  {
+   "id": 2,
+   "roleNum": 5,
+   "reward": 79001,
+   "rewardNum": 30
+  },
+  {
+   "id": 3,
+   "roleNum": 10,
+   "reward": 79002,
+   "rewardNum": 20
+  },
+  {
+   "id": 4,
+   "roleNum": 15,
+   "reward": 79004,
+   "rewardNum": 3
+  },
+  {
+   "id": 5,
+   "roleNum": 20,
+   "reward": 30076,
+   "rewardNum": 2
+  }
+ ],
+ "chocoItem": [
+  {
+   "id": 1,
+   "itemId": 35047,
+   "itemNum": 1,
+   "BlackOpenTime": "2023-02-14 03:00:00",
+   "BlackCloseTime": "2023-02-21 03:59:59"
+  }
+ ],
+ "shopCurrency": [
+  {
+   "id": 1,
+   "Sort": 1,
+   "shopLevel": 1,
+   "Items": 35008,
+   "Nums": 200,
+   "Stock": 5,
+   "MoneyType": 35044,
+   "Price": 100,
+   "Discount": -1,
+   "DiscountPrice": 100,
+   "OpenTime": "2023-02-14 03:00:00",
+   "CloseTime": "2023-03-07 03:59:59"
+  },
+  {
+   "id": 2,
+   "Sort": 3,
+   "shopLevel": 1,
+   "Items": 74002,
+   "Nums": 20,
+   "Stock": 2,
+   "MoneyType": 35044,
+   "Price": 40,
+   "Discount": -1,
+   "DiscountPrice": 40,
+   "OpenTime": "2023-02-14 03:00:00",
+   "CloseTime": "2023-03-07 03:59:59"
+  },
+  {
+   "id": 3,
+   "Sort": 4,
+   "shopLevel": 1,
+   "Items": 70003,
+   "Nums": 1,
+   "Stock": 5,
+   "MoneyType": 35044,
+   "Price": 120,
+   "Discount": -1,
+   "DiscountPrice": 120,
+   "OpenTime": "2023-02-14 03:00:00",
+   "CloseTime": "2023-03-07 03:59:59"
+  },
+  {
+   "id": 4,
+   "Sort": 5,
+   "shopLevel": 1,
+   "Items": 35011,
+   "Nums": 5,
+   "Stock": 10,
+   "MoneyType": 35044,
+   "Price": 80,
+   "Discount": -1,
+   "DiscountPrice": 80,
+   "OpenTime": "2023-02-14 03:00:00",
+   "CloseTime": "2023-03-07 03:59:59"
+  },
+  {
+   "id": 5,
+   "Sort": 6,
+   "shopLevel": 1,
+   "Items": 79001,
+   "Nums": 20,
+   "Stock": 5,
+   "MoneyType": 35044,
+   "Price": 10,
+   "Discount": -1,
+   "DiscountPrice": 10,
+   "OpenTime": "2023-02-14 03:00:00",
+   "CloseTime": "2023-03-07 03:59:59"
+  },
+  {
+   "id": 6,
+   "Sort": 7,
+   "shopLevel": 1,
+   "Items": 79002,
+   "Nums": 5,
+   "Stock": 5,
+   "MoneyType": 35044,
+   "Price": 20,
+   "Discount": -1,
+   "DiscountPrice": 20,
+   "OpenTime": "2023-02-14 03:00:00",
+   "CloseTime": "2023-03-07 03:59:59"
+  },
+  {
+   "id": 7,
+   "Sort": 8,
+   "shopLevel": 1,
+   "Items": 75017,
+   "Nums": 4,
+   "Stock": 15,
+   "MoneyType": 35044,
+   "Price": 8,
+   "Discount": -1,
+   "DiscountPrice": 8,
+   "OpenTime": "2023-02-14 03:00:00",
+   "CloseTime": "2023-03-07 03:59:59"
+  },
+  {
+   "id": 8,
+   "Sort": 9,
+   "shopLevel": 1,
+   "Items": 75002,
+   "Nums": 4,
+   "Stock": 15,
+   "MoneyType": 35044,
+   "Price": 8,
+   "Discount": -1,
+   "DiscountPrice": 8,
+   "OpenTime": "2023-02-14 03:00:00",
+   "CloseTime": "2023-03-07 03:59:59"
+  },
+  {
+   "id": 9,
+   "Sort": 10,
+   "shopLevel": 1,
+   "Items": 75011,
+   "Nums": 4,
+   "Stock": 15,
+   "MoneyType": 35044,
+   "Price": 8,
+   "Discount": -1,
+   "DiscountPrice": 8,
+   "OpenTime": "2023-02-14 03:00:00",
+   "CloseTime": "2023-03-07 03:59:59"
+  },
+  {
+   "id": 10,
+   "Sort": 11,
+   "shopLevel": 1,
+   "Items": 75005,
+   "Nums": 4,
+   "Stock": 15,
+   "MoneyType": 35044,
+   "Price": 8,
+   "Discount": -1,
+   "DiscountPrice": 8,
+   "OpenTime": "2023-02-14 03:00:00",
+   "CloseTime": "2023-03-07 03:59:59"
+  },
+  {
+   "id": 11,
+   "Sort": 12,
+   "shopLevel": 1,
+   "Items": 75008,
+   "Nums": 4,
+   "Stock": 15,
+   "MoneyType": 35044,
+   "Price": 8,
+   "Discount": -1,
+   "DiscountPrice": 8,
+   "OpenTime": "2023-02-14 03:00:00",
+   "CloseTime": "2023-03-07 03:59:59"
+  },
+  {
+   "id": 12,
+   "Sort": 13,
+   "shopLevel": 1,
+   "Items": 75014,
+   "Nums": 4,
+   "Stock": 15,
+   "MoneyType": 35044,
+   "Price": 8,
+   "Discount": -1,
+   "DiscountPrice": 8,
+   "OpenTime": "2023-02-14 03:00:00",
+   "CloseTime": "2023-03-07 03:59:59"
+  },
+  {
+   "id": 13,
+   "Sort": 14,
+   "shopLevel": 1,
+   "Items": 70002,
+   "Nums": 2,
+   "Stock": 10,
+   "MoneyType": 35044,
+   "Price": 30,
+   "Discount": -1,
+   "DiscountPrice": 30,
+   "OpenTime": "2023-02-14 03:00:00",
+   "CloseTime": "2023-03-07 03:59:59"
+  },
+  {
+   "id": 14,
+   "Sort": 2,
+   "shopLevel": 1,
+   "Items": 35002,
+   "Nums": 200000,
+   "Stock": 40,
+   "MoneyType": 35044,
+   "Price": 10,
+   "Discount": -1,
+   "DiscountPrice": 10,
+   "OpenTime": "2023-02-14 03:00:00",
+   "CloseTime": "2023-03-07 03:59:59"
+  },
+  {
+   "id": 15,
+   "Sort": 15,
+   "shopLevel": 1,
+   "Items": 35002,
+   "Nums": 15000,
+   "Stock": -1,
+   "MoneyType": 35044,
+   "Price": 1,
+   "Discount": -1,
+   "DiscountPrice": 1,
+   "OpenTime": "2023-02-14 03:00:00",
+   "CloseTime": "2023-03-07 03:59:59"
+  }
+ ],
+ "shopChocolate": [
+  {
+   "id": 1,
+   "Sort": 1,
+   "shopLevel": 1,
+   "Items": 35047,
+   "Nums": 1,
+   "Stock": -1,
+   "MoneyType": 35045,
+   "Price": 2,
+   "Discount": -1,
+   "DiscountPrice": 2,
+   "OpenTime": "2023-02-14 03:00:00",
+   "CloseTime": "2023-03-07 03:59:59"
+  },
+  {
+   "id": 2,
+   "Sort": 2,
+   "shopLevel": 1,
+   "Items": 79004,
+   "Nums": 1,
+   "Stock": 5,
+   "MoneyType": 35045,
+   "Price": 20,
+   "Discount": -1,
+   "DiscountPrice": 20,
+   "OpenTime": "2023-02-14 03:00:00",
+   "CloseTime": "2023-03-07 03:59:59"
+  },
+  {
+   "id": 3,
+   "Sort": 3,
+   "shopLevel": 1,
+   "Items": 74004,
+   "Nums": 4,
+   "Stock": 15,
+   "MoneyType": 35045,
+   "Price": 2,
+   "Discount": -1,
+   "DiscountPrice": 2,
+   "OpenTime": "2023-02-14 03:00:00",
+   "CloseTime": "2023-03-07 03:59:59"
+  },
+  {
+   "id": 4,
+   "Sort": 4,
+   "shopLevel": 1,
+   "Items": 74005,
+   "Nums": 4,
+   "Stock": 15,
+   "MoneyType": 35045,
+   "Price": 2,
+   "Discount": -1,
+   "DiscountPrice": 2,
+   "OpenTime": "2023-02-14 03:00:00",
+   "CloseTime": "2023-03-07 03:59:59"
+  },
+  {
+   "id": 5,
+   "Sort": 5,
+   "shopLevel": 1,
+   "Items": 75018,
+   "Nums": 4,
+   "Stock": 15,
+   "MoneyType": 35045,
+   "Price": 2,
+   "Discount": -1,
+   "DiscountPrice": 2,
+   "OpenTime": "2023-02-14 03:00:00",
+   "CloseTime": "2023-03-07 03:59:59"
+  },
+  {
+   "id": 6,
+   "Sort": 6,
+   "shopLevel": 1,
+   "Items": 75019,
+   "Nums": 4,
+   "Stock": 15,
+   "MoneyType": 35045,
+   "Price": 2,
+   "Discount": -1,
+   "DiscountPrice": 2,
+   "OpenTime": "2023-02-14 03:00:00",
+   "CloseTime": "2023-03-07 03:59:59"
+  },
+  {
+   "id": 7,
+   "Sort": 7,
+   "shopLevel": 1,
+   "Items": 35045,
+   "Nums": 2,
+   "Stock": -1,
+   "MoneyType": 35047,
+   "Price": 1,
+   "Discount": -1,
+   "DiscountPrice": 1,
+   "OpenTime": "2023-02-14 03:00:00",
+   "CloseTime": "2023-03-07 03:59:59"
+  },
+  {
+   "id": 8,
+   "Sort": 8,
+   "shopLevel": 1,
+   "Items": 35002,
+   "Nums": 150000,
+   "Stock": -1,
+   "MoneyType": 35045,
+   "Price": 1,
+   "Discount": -1,
+   "DiscountPrice": 1,
+   "OpenTime": "2023-02-14 03:00:00",
+   "CloseTime": "2023-03-07 03:59:59"
+  }
+ ],
+ "chat": [
+  {
+   "id": 1,
+   "roleid": -1,
+   "nameTextID": 206315,
+   "destribeTextID": 206278,
+   "dialogList": "2-29",
+   "nextDialog": 0,
+   "bgImage": 13930,
+   "itemID": [
+    0,
+    0
+   ],
+   "itemNum": [
+    0,
+    0
+   ],
+   "skipTime": -1,
+   "canSkip": 1
+  },
+  {
+   "id": 2,
+   "roleid": -1,
+   "nameTextID": 206316,
+   "destribeTextID": 206279,
+   "dialogList": "30-37,1,38-39",
+   "nextDialog": 0,
+   "bgImage": 13930,
+   "itemID": [
+    0,
+    0
+   ],
+   "itemNum": [
+    0,
+    0
+   ],
+   "skipTime": -1,
+   "canSkip": 1
+  },
+  {
+   "id": 3,
+   "roleid": -1,
+   "nameTextID": 206317,
+   "destribeTextID": 206280,
+   "dialogList": "40-51,1,52-67",
+   "nextDialog": 0,
+   "bgImage": 13930,
+   "itemID": [
+    0,
+    0
+   ],
+   "itemNum": [
+    0,
+    0
+   ],
+   "skipTime": -1,
+   "canSkip": 1
+  },
+  {
+   "id": 4,
+   "roleid": -1,
+   "nameTextID": 206318,
+   "destribeTextID": 206281,
+   "dialogList": "69-80,1,81-91",
+   "nextDialog": 0,
+   "bgImage": 13930,
+   "itemID": [
+    0,
+    0
+   ],
+   "itemNum": [
+    0,
+    0
+   ],
+   "skipTime": -1,
+   "canSkip": 1
+  },
+  {
+   "id": 5,
+   "roleid": -1,
+   "nameTextID": 206319,
+   "destribeTextID": 206282,
+   "dialogList": "98-100,1,101-113",
+   "nextDialog": 0,
+   "bgImage": 13930,
+   "itemID": [
+    0,
+    0
+   ],
+   "itemNum": [
+    0,
+    0
+   ],
+   "skipTime": -1,
+   "canSkip": 1
+  },
+  {
+   "id": 6,
+   "roleid": -1,
+   "nameTextID": 206320,
+   "destribeTextID": 206283,
+   "dialogList": "114-115,1,116-121,1,122-147",
+   "nextDialog": 0,
+   "bgImage": 13930,
+   "itemID": [
+    0,
+    0
+   ],
+   "itemNum": [
+    0,
+    0
+   ],
+   "skipTime": -1,
+   "canSkip": 1
+  },
+  {
+   "id": 7,
+   "roleid": -1,
+   "nameTextID": 206321,
+   "destribeTextID": 206284,
+   "dialogList": "148-170",
+   "nextDialog": 0,
+   "bgImage": 13930,
+   "itemID": [
+    0,
+    0
+   ],
+   "itemNum": [
+    0,
+    0
+   ],
+   "skipTime": -1,
+   "canSkip": 1
+  },
+  {
+   "id": 8,
+   "roleid": -1,
+   "nameTextID": 206322,
+   "destribeTextID": 206285,
+   "dialogList": "171-186",
+   "nextDialog": 0,
+   "bgImage": 13930,
+   "itemID": [
+    0,
+    0
+   ],
+   "itemNum": [
+    0,
+    0
+   ],
+   "skipTime": -1,
+   "canSkip": 1
+  },
+  {
+   "id": 9,
+   "roleid": -1,
+   "nameTextID": 206323,
+   "destribeTextID": 206286,
+   "dialogList": "187-195,1,196-207",
+   "nextDialog": 0,
+   "bgImage": 13930,
+   "itemID": [
+    0,
+    0
+   ],
+   "itemNum": [
+    0,
+    0
+   ],
+   "skipTime": -1,
+   "canSkip": 1
+  },
+  {
+   "id": 10,
+   "roleid": -1,
+   "nameTextID": 206324,
+   "destribeTextID": 206287,
+   "dialogList": "211-226,349,227,350,228-230,351,231-233",
+   "nextDialog": 0,
+   "bgImage": 13930,
+   "itemID": [
+    0,
+    0
+   ],
+   "itemNum": [
+    0,
+    0
+   ],
+   "skipTime": -1,
+   "canSkip": 1
+  },
+  {
+   "id": 11,
+   "roleid": -1,
+   "nameTextID": 206325,
+   "destribeTextID": 206288,
+   "dialogList": "234-239,1,240-255,1,256-263,1,264-281",
+   "nextDialog": 0,
+   "bgImage": 13930,
+   "itemID": [
+    0,
+    0
+   ],
+   "itemNum": [
+    0,
+    0
+   ],
+   "skipTime": -1,
+   "canSkip": 1
+  },
+  {
+   "id": 12,
+   "roleid": -1,
+   "nameTextID": -1,
+   "destribeTextID": -1,
+   "dialogList": "92",
+   "nextDialog": 16,
+   "bgImage": 13930,
+   "itemID": [
+    0,
+    0
+   ],
+   "itemNum": [
+    0,
+    0
+   ],
+   "skipTime": -1,
+   "canSkip": 1
+  },
+  {
+   "id": 13,
+   "roleid": -1,
+   "nameTextID": -1,
+   "destribeTextID": -1,
+   "dialogList": "93",
+   "nextDialog": 16,
+   "bgImage": 13930,
+   "itemID": [
+    0,
+    0
+   ],
+   "itemNum": [
+    0,
+    0
+   ],
+   "skipTime": -1,
+   "canSkip": 1
+  },
+  {
+   "id": 14,
+   "roleid": -1,
+   "nameTextID": -1,
+   "destribeTextID": -1,
+   "dialogList": "208",
+   "nextDialog": 17,
+   "bgImage": 13930,
+   "itemID": [
+    0,
+    0
+   ],
+   "itemNum": [
+    0,
+    0
+   ],
+   "skipTime": -1,
+   "canSkip": 1
+  },
+  {
+   "id": 15,
+   "roleid": -1,
+   "nameTextID": -1,
+   "destribeTextID": -1,
+   "dialogList": "209",
+   "nextDialog": 17,
+   "bgImage": 13930,
+   "itemID": [
+    0,
+    0
+   ],
+   "itemNum": [
+    0,
+    0
+   ],
+   "skipTime": -1,
+   "canSkip": 1
+  },
+  {
+   "id": 16,
+   "roleid": -1,
+   "nameTextID": -1,
+   "destribeTextID": -1,
+   "dialogList": "94-97",
+   "nextDialog": 0,
+   "bgImage": 13930,
+   "itemID": [
+    0,
+    0
+   ],
+   "itemNum": [
+    0,
+    0
+   ],
+   "skipTime": -1,
+   "canSkip": 1
+  },
+  {
+   "id": 17,
+   "roleid": -1,
+   "nameTextID": -1,
+   "destribeTextID": -1,
+   "dialogList": "210",
+   "nextDialog": 0,
+   "bgImage": 13930,
+   "itemID": [
+    0,
+    0
+   ],
+   "itemNum": [
+    0,
+    0
+   ],
+   "skipTime": -1,
+   "canSkip": 1
+  },
+  {
+   "id": 1001,
+   "roleid": 2,
+   "nameTextID": -1,
+   "destribeTextID": -1,
+   "dialogList": "282",
+   "nextDialog": 0,
+   "bgImage": 13930,
+   "itemID": [
+    0,
+    0
+   ],
+   "itemNum": [
+    0,
+    0
+   ],
+   "skipTime": -1,
+   "canSkip": 1
+  },
+  {
+   "id": 1002,
+   "roleid": 3,
+   "nameTextID": -1,
+   "destribeTextID": -1,
+   "dialogList": "283",
+   "nextDialog": 0,
+   "bgImage": 13930,
+   "itemID": [
+    0,
+    0
+   ],
+   "itemNum": [
+    0,
+    0
+   ],
+   "skipTime": -1,
+   "canSkip": 1
+  },
+  {
+   "id": 1003,
+   "roleid": 4,
+   "nameTextID": -1,
+   "destribeTextID": -1,
+   "dialogList": "284",
+   "nextDialog": 0,
+   "bgImage": 13930,
+   "itemID": [
+    0,
+    0
+   ],
+   "itemNum": [
+    0,
+    0
+   ],
+   "skipTime": -1,
+   "canSkip": 1
+  },
+  {
+   "id": 1004,
+   "roleid": 8,
+   "nameTextID": -1,
+   "destribeTextID": -1,
+   "dialogList": "285",
+   "nextDialog": 0,
+   "bgImage": 13930,
+   "itemID": [
+    0,
+    0
+   ],
+   "itemNum": [
+    0,
+    0
+   ],
+   "skipTime": -1,
+   "canSkip": 1
+  },
+  {
+   "id": 1005,
+   "roleid": 9,
+   "nameTextID": -1,
+   "destribeTextID": -1,
+   "dialogList": "286",
+   "nextDialog": 0,
+   "bgImage": 13930,
+   "itemID": [
+    0,
+    0
+   ],
+   "itemNum": [
+    0,
+    0
+   ],
+   "skipTime": -1,
+   "canSkip": 1
+  },
+  {
+   "id": 1006,
+   "roleid": 10,
+   "nameTextID": -1,
+   "destribeTextID": -1,
+   "dialogList": "287",
+   "nextDialog": 0,
+   "bgImage": 13930,
+   "itemID": [
+    0,
+    0
+   ],
+   "itemNum": [
+    0,
+    0
+   ],
+   "skipTime": -1,
+   "canSkip": 1
+  },
+  {
+   "id": 1007,
+   "roleid": 11,
+   "nameTextID": -1,
+   "destribeTextID": -1,
+   "dialogList": "288",
+   "nextDialog": 0,
+   "bgImage": 13930,
+   "itemID": [
+    0,
+    0
+   ],
+   "itemNum": [
+    0,
+    0
+   ],
+   "skipTime": -1,
+   "canSkip": 1
+  },
+  {
+   "id": 1008,
+   "roleid": 12,
+   "nameTextID": -1,
+   "destribeTextID": -1,
+   "dialogList": "289",
+   "nextDialog": 0,
+   "bgImage": 13930,
+   "itemID": [
+    0,
+    0
+   ],
+   "itemNum": [
+    0,
+    0
+   ],
+   "skipTime": -1,
+   "canSkip": 1
+  },
+  {
+   "id": 1009,
+   "roleid": 13,
+   "nameTextID": -1,
+   "destribeTextID": -1,
+   "dialogList": "290",
+   "nextDialog": 0,
+   "bgImage": 13930,
+   "itemID": [
+    0,
+    0
+   ],
+   "itemNum": [
+    0,
+    0
+   ],
+   "skipTime": -1,
+   "canSkip": 1
+  },
+  {
+   "id": 1010,
+   "roleid": 14,
+   "nameTextID": -1,
+   "destribeTextID": -1,
+   "dialogList": "291",
+   "nextDialog": 0,
+   "bgImage": 13930,
+   "itemID": [
+    0,
+    0
+   ],
+   "itemNum": [
+    0,
+    0
+   ],
+   "skipTime": -1,
+   "canSkip": 1
+  },
+  {
+   "id": 1011,
+   "roleid": 15,
+   "nameTextID": -1,
+   "destribeTextID": -1,
+   "dialogList": "292",
+   "nextDialog": 0,
+   "bgImage": 13930,
+   "itemID": [
+    0,
+    0
+   ],
+   "itemNum": [
+    0,
+    0
+   ],
+   "skipTime": -1,
+   "canSkip": 1
+  },
+  {
+   "id": 1012,
+   "roleid": 16,
+   "nameTextID": -1,
+   "destribeTextID": -1,
+   "dialogList": "293",
+   "nextDialog": 0,
+   "bgImage": 13930,
+   "itemID": [
+    0,
+    0
+   ],
+   "itemNum": [
+    0,
+    0
+   ],
+   "skipTime": -1,
+   "canSkip": 1
+  },
+  {
+   "id": 1013,
+   "roleid": 17,
+   "nameTextID": -1,
+   "destribeTextID": -1,
+   "dialogList": "294",
+   "nextDialog": 0,
+   "bgImage": 13930,
+   "itemID": [
+    0,
+    0
+   ],
+   "itemNum": [
+    0,
+    0
+   ],
+   "skipTime": -1,
+   "canSkip": 1
+  },
+  {
+   "id": 1014,
+   "roleid": 18,
+   "nameTextID": -1,
+   "destribeTextID": -1,
+   "dialogList": "295",
+   "nextDialog": 0,
+   "bgImage": 13930,
+   "itemID": [
+    0,
+    0
+   ],
+   "itemNum": [
+    0,
+    0
+   ],
+   "skipTime": -1,
+   "canSkip": 1
+  },
+  {
+   "id": 1015,
+   "roleid": 19,
+   "nameTextID": -1,
+   "destribeTextID": -1,
+   "dialogList": "296",
+   "nextDialog": 0,
+   "bgImage": 13930,
+   "itemID": [
+    0,
+    0
+   ],
+   "itemNum": [
+    0,
+    0
+   ],
+   "skipTime": -1,
+   "canSkip": 1
+  },
+  {
+   "id": 1016,
+   "roleid": 22,
+   "nameTextID": -1,
+   "destribeTextID": -1,
+   "dialogList": "297",
+   "nextDialog": 0,
+   "bgImage": 13930,
+   "itemID": [
+    0,
+    0
+   ],
+   "itemNum": [
+    0,
+    0
+   ],
+   "skipTime": -1,
+   "canSkip": 1
+  },
+  {
+   "id": 1017,
+   "roleid": 23,
+   "nameTextID": -1,
+   "destribeTextID": -1,
+   "dialogList": "298",
+   "nextDialog": 0,
+   "bgImage": 13930,
+   "itemID": [
+    0,
+    0
+   ],
+   "itemNum": [
+    0,
+    0
+   ],
+   "skipTime": -1,
+   "canSkip": 1
+  },
+  {
+   "id": 1018,
+   "roleid": 24,
+   "nameTextID": -1,
+   "destribeTextID": -1,
+   "dialogList": "299",
+   "nextDialog": 0,
+   "bgImage": 13930,
+   "itemID": [
+    0,
+    0
+   ],
+   "itemNum": [
+    0,
+    0
+   ],
+   "skipTime": -1,
+   "canSkip": 1
+  },
+  {
+   "id": 1019,
+   "roleid": 25,
+   "nameTextID": -1,
+   "destribeTextID": -1,
+   "dialogList": "300",
+   "nextDialog": 0,
+   "bgImage": 13930,
+   "itemID": [
+    0,
+    0
+   ],
+   "itemNum": [
+    0,
+    0
+   ],
+   "skipTime": -1,
+   "canSkip": 1
+  },
+  {
+   "id": 1020,
+   "roleid": 27,
+   "nameTextID": -1,
+   "destribeTextID": -1,
+   "dialogList": "301",
+   "nextDialog": 0,
+   "bgImage": 13930,
+   "itemID": [
+    0,
+    0
+   ],
+   "itemNum": [
+    0,
+    0
+   ],
+   "skipTime": -1,
+   "canSkip": 1
+  },
+  {
+   "id": 1021,
+   "roleid": 28,
+   "nameTextID": -1,
+   "destribeTextID": -1,
+   "dialogList": "302",
+   "nextDialog": 0,
+   "bgImage": 13930,
+   "itemID": [
+    0,
+    0
+   ],
+   "itemNum": [
+    0,
+    0
+   ],
+   "skipTime": -1,
+   "canSkip": 1
+  },
+  {
+   "id": 1022,
+   "roleid": 29,
+   "nameTextID": -1,
+   "destribeTextID": -1,
+   "dialogList": "303",
+   "nextDialog": 0,
+   "bgImage": 13930,
+   "itemID": [
+    0,
+    0
+   ],
+   "itemNum": [
+    0,
+    0
+   ],
+   "skipTime": -1,
+   "canSkip": 1
+  },
+  {
+   "id": 1023,
+   "roleid": 30,
+   "nameTextID": -1,
+   "destribeTextID": -1,
+   "dialogList": "304",
+   "nextDialog": 0,
+   "bgImage": 13930,
+   "itemID": [
+    0,
+    0
+   ],
+   "itemNum": [
+    0,
+    0
+   ],
+   "skipTime": -1,
+   "canSkip": 1
+  },
+  {
+   "id": 1024,
+   "roleid": 32,
+   "nameTextID": -1,
+   "destribeTextID": -1,
+   "dialogList": "305",
+   "nextDialog": 0,
+   "bgImage": 13930,
+   "itemID": [
+    0,
+    0
+   ],
+   "itemNum": [
+    0,
+    0
+   ],
+   "skipTime": -1,
+   "canSkip": 1
+  },
+  {
+   "id": 1025,
+   "roleid": 33,
+   "nameTextID": -1,
+   "destribeTextID": -1,
+   "dialogList": "306",
+   "nextDialog": 0,
+   "bgImage": 13930,
+   "itemID": [
+    0,
+    0
+   ],
+   "itemNum": [
+    0,
+    0
+   ],
+   "skipTime": -1,
+   "canSkip": 1
+  },
+  {
+   "id": 1026,
+   "roleid": 34,
+   "nameTextID": -1,
+   "destribeTextID": -1,
+   "dialogList": "307",
+   "nextDialog": 0,
+   "bgImage": 13930,
+   "itemID": [
+    0,
+    0
+   ],
+   "itemNum": [
+    0,
+    0
+   ],
+   "skipTime": -1,
+   "canSkip": 1
+  },
+  {
+   "id": 1027,
+   "roleid": 35,
+   "nameTextID": -1,
+   "destribeTextID": -1,
+   "dialogList": "308",
+   "nextDialog": 0,
+   "bgImage": 13930,
+   "itemID": [
+    0,
+    0
+   ],
+   "itemNum": [
+    0,
+    0
+   ],
+   "skipTime": -1,
+   "canSkip": 1
+  },
+  {
+   "id": 1028,
+   "roleid": 36,
+   "nameTextID": -1,
+   "destribeTextID": -1,
+   "dialogList": "309",
+   "nextDialog": 0,
+   "bgImage": 13930,
+   "itemID": [
+    0,
+    0
+   ],
+   "itemNum": [
+    0,
+    0
+   ],
+   "skipTime": -1,
+   "canSkip": 1
+  },
+  {
+   "id": 1029,
+   "roleid": 38,
+   "nameTextID": -1,
+   "destribeTextID": -1,
+   "dialogList": "310",
+   "nextDialog": 0,
+   "bgImage": 13930,
+   "itemID": [
+    0,
+    0
+   ],
+   "itemNum": [
+    0,
+    0
+   ],
+   "skipTime": -1,
+   "canSkip": 1
+  },
+  {
+   "id": 1030,
+   "roleid": 41,
+   "nameTextID": -1,
+   "destribeTextID": -1,
+   "dialogList": "311",
+   "nextDialog": 0,
+   "bgImage": 13930,
+   "itemID": [
+    0,
+    0
+   ],
+   "itemNum": [
+    0,
+    0
+   ],
+   "skipTime": -1,
+   "canSkip": 1
+  },
+  {
+   "id": 1031,
+   "roleid": 42,
+   "nameTextID": -1,
+   "destribeTextID": -1,
+   "dialogList": "312",
+   "nextDialog": 0,
+   "bgImage": 13930,
+   "itemID": [
+    0,
+    0
+   ],
+   "itemNum": [
+    0,
+    0
+   ],
+   "skipTime": -1,
+   "canSkip": 1
+  },
+  {
+   "id": 1032,
+   "roleid": 43,
+   "nameTextID": -1,
+   "destribeTextID": -1,
+   "dialogList": "313",
+   "nextDialog": 0,
+   "bgImage": 13930,
+   "itemID": [
+    0,
+    0
+   ],
+   "itemNum": [
+    0,
+    0
+   ],
+   "skipTime": -1,
+   "canSkip": 1
+  },
+  {
+   "id": 1033,
+   "roleid": 45,
+   "nameTextID": -1,
+   "destribeTextID": -1,
+   "dialogList": "314",
+   "nextDialog": 0,
+   "bgImage": 13930,
+   "itemID": [
+    0,
+    0
+   ],
+   "itemNum": [
+    0,
+    0
+   ],
+   "skipTime": -1,
+   "canSkip": 1
+  },
+  {
+   "id": 1034,
+   "roleid": 47,
+   "nameTextID": -1,
+   "destribeTextID": -1,
+   "dialogList": "315",
+   "nextDialog": 0,
+   "bgImage": 13930,
+   "itemID": [
+    0,
+    0
+   ],
+   "itemNum": [
+    0,
+    0
+   ],
+   "skipTime": -1,
+   "canSkip": 1
+  },
+  {
+   "id": 1035,
+   "roleid": 48,
+   "nameTextID": -1,
+   "destribeTextID": -1,
+   "dialogList": "316",
+   "nextDialog": 0,
+   "bgImage": 13930,
+   "itemID": [
+    0,
+    0
+   ],
+   "itemNum": [
+    0,
+    0
+   ],
+   "skipTime": -1,
+   "canSkip": 1
+  },
+  {
+   "id": 1036,
+   "roleid": 49,
+   "nameTextID": -1,
+   "destribeTextID": -1,
+   "dialogList": "317",
+   "nextDialog": 0,
+   "bgImage": 13930,
+   "itemID": [
+    0,
+    0
+   ],
+   "itemNum": [
+    0,
+    0
+   ],
+   "skipTime": -1,
+   "canSkip": 1
+  },
+  {
+   "id": 1037,
+   "roleid": 51,
+   "nameTextID": -1,
+   "destribeTextID": -1,
+   "dialogList": "318",
+   "nextDialog": 0,
+   "bgImage": 13930,
+   "itemID": [
+    0,
+    0
+   ],
+   "itemNum": [
+    0,
+    0
+   ],
+   "skipTime": -1,
+   "canSkip": 1
+  },
+  {
+   "id": 1038,
+   "roleid": 52,
+   "nameTextID": -1,
+   "destribeTextID": -1,
+   "dialogList": "319",
+   "nextDialog": 0,
+   "bgImage": 13930,
+   "itemID": [
+    0,
+    0
+   ],
+   "itemNum": [
+    0,
+    0
+   ],
+   "skipTime": -1,
+   "canSkip": 1
+  },
+  {
+   "id": 1040,
+   "roleid": 55,
+   "nameTextID": -1,
+   "destribeTextID": -1,
+   "dialogList": "321",
+   "nextDialog": 0,
+   "bgImage": 13930,
+   "itemID": [
+    0,
+    0
+   ],
+   "itemNum": [
+    0,
+    0
+   ],
+   "skipTime": -1,
+   "canSkip": 1
+  },
+  {
+   "id": 1041,
+   "roleid": 56,
+   "nameTextID": -1,
+   "destribeTextID": -1,
+   "dialogList": "322",
+   "nextDialog": 0,
+   "bgImage": 13930,
+   "itemID": [
+    0,
+    0
+   ],
+   "itemNum": [
+    0,
+    0
+   ],
+   "skipTime": -1,
+   "canSkip": 1
+  },
+  {
+   "id": 1042,
+   "roleid": 57,
+   "nameTextID": -1,
+   "destribeTextID": -1,
+   "dialogList": "323",
+   "nextDialog": 0,
+   "bgImage": 13930,
+   "itemID": [
+    0,
+    0
+   ],
+   "itemNum": [
+    0,
+    0
+   ],
+   "skipTime": -1,
+   "canSkip": 1
+  },
+  {
+   "id": 1043,
+   "roleid": 59,
+   "nameTextID": -1,
+   "destribeTextID": -1,
+   "dialogList": "324",
+   "nextDialog": 0,
+   "bgImage": 13930,
+   "itemID": [
+    0,
+    0
+   ],
+   "itemNum": [
+    0,
+    0
+   ],
+   "skipTime": -1,
+   "canSkip": 1
+  },
+  {
+   "id": 1044,
+   "roleid": 60,
+   "nameTextID": -1,
+   "destribeTextID": -1,
+   "dialogList": "325",
+   "nextDialog": 0,
+   "bgImage": 13930,
+   "itemID": [
+    0,
+    0
+   ],
+   "itemNum": [
+    0,
+    0
+   ],
+   "skipTime": -1,
+   "canSkip": 1
+  },
+  {
+   "id": 1045,
+   "roleid": 61,
+   "nameTextID": -1,
+   "destribeTextID": -1,
+   "dialogList": "326",
+   "nextDialog": 0,
+   "bgImage": 13930,
+   "itemID": [
+    0,
+    0
+   ],
+   "itemNum": [
+    0,
+    0
+   ],
+   "skipTime": -1,
+   "canSkip": 1
+  },
+  {
+   "id": 1046,
+   "roleid": 62,
+   "nameTextID": -1,
+   "destribeTextID": -1,
+   "dialogList": "327",
+   "nextDialog": 0,
+   "bgImage": 13930,
+   "itemID": [
+    0,
+    0
+   ],
+   "itemNum": [
+    0,
+    0
+   ],
+   "skipTime": -1,
+   "canSkip": 1
+  },
+  {
+   "id": 1047,
+   "roleid": 63,
+   "nameTextID": -1,
+   "destribeTextID": -1,
+   "dialogList": "328",
+   "nextDialog": 0,
+   "bgImage": 13930,
+   "itemID": [
+    0,
+    0
+   ],
+   "itemNum": [
+    0,
+    0
+   ],
+   "skipTime": -1,
+   "canSkip": 1
+  },
+  {
+   "id": 1048,
+   "roleid": 65,
+   "nameTextID": -1,
+   "destribeTextID": -1,
+   "dialogList": "329",
+   "nextDialog": 0,
+   "bgImage": 13930,
+   "itemID": [
+    0,
+    0
+   ],
+   "itemNum": [
+    0,
+    0
+   ],
+   "skipTime": -1,
+   "canSkip": 1
+  },
+  {
+   "id": 1049,
+   "roleid": 69,
+   "nameTextID": -1,
+   "destribeTextID": -1,
+   "dialogList": "330",
+   "nextDialog": 0,
+   "bgImage": 13930,
+   "itemID": [
+    0,
+    0
+   ],
+   "itemNum": [
+    0,
+    0
+   ],
+   "skipTime": -1,
+   "canSkip": 1
+  },
+  {
+   "id": 1050,
+   "roleid": 70,
+   "nameTextID": -1,
+   "destribeTextID": -1,
+   "dialogList": "331",
+   "nextDialog": 0,
+   "bgImage": 13930,
+   "itemID": [
+    0,
+    0
+   ],
+   "itemNum": [
+    0,
+    0
+   ],
+   "skipTime": -1,
+   "canSkip": 1
+  },
+  {
+   "id": 1051,
+   "roleid": 71,
+   "nameTextID": -1,
+   "destribeTextID": -1,
+   "dialogList": "332",
+   "nextDialog": 0,
+   "bgImage": 13930,
+   "itemID": [
+    0,
+    0
+   ],
+   "itemNum": [
+    0,
+    0
+   ],
+   "skipTime": -1,
+   "canSkip": 1
+  },
+  {
+   "id": 1052,
+   "roleid": 72,
+   "nameTextID": -1,
+   "destribeTextID": -1,
+   "dialogList": "333",
+   "nextDialog": 0,
+   "bgImage": 13930,
+   "itemID": [
+    0,
+    0
+   ],
+   "itemNum": [
+    0,
+    0
+   ],
+   "skipTime": -1,
+   "canSkip": 1
+  },
+  {
+   "id": 1053,
+   "roleid": 73,
+   "nameTextID": -1,
+   "destribeTextID": -1,
+   "dialogList": "334",
+   "nextDialog": 0,
+   "bgImage": 13930,
+   "itemID": [
+    0,
+    0
+   ],
+   "itemNum": [
+    0,
+    0
+   ],
+   "skipTime": -1,
+   "canSkip": 1
+  },
+  {
+   "id": 1054,
+   "roleid": 74,
+   "nameTextID": -1,
+   "destribeTextID": -1,
+   "dialogList": "335",
+   "nextDialog": 0,
+   "bgImage": 13930,
+   "itemID": [
+    0,
+    0
+   ],
+   "itemNum": [
+    0,
+    0
+   ],
+   "skipTime": -1,
+   "canSkip": 1
+  },
+  {
+   "id": 1055,
+   "roleid": 75,
+   "nameTextID": -1,
+   "destribeTextID": -1,
+   "dialogList": "336",
+   "nextDialog": 0,
+   "bgImage": 13930,
+   "itemID": [
+    0,
+    0
+   ],
+   "itemNum": [
+    0,
+    0
+   ],
+   "skipTime": -1,
+   "canSkip": 1
+  },
+  {
+   "id": 1056,
+   "roleid": 76,
+   "nameTextID": -1,
+   "destribeTextID": -1,
+   "dialogList": "337",
+   "nextDialog": 0,
+   "bgImage": 13930,
+   "itemID": [
+    0,
+    0
+   ],
+   "itemNum": [
+    0,
+    0
+   ],
+   "skipTime": -1,
+   "canSkip": 1
+  },
+  {
+   "id": 1059,
+   "roleid": 83,
+   "nameTextID": -1,
+   "destribeTextID": -1,
+   "dialogList": "340",
+   "nextDialog": 0,
+   "bgImage": 13930,
+   "itemID": [
+    0,
+    0
+   ],
+   "itemNum": [
+    0,
+    0
+   ],
+   "skipTime": -1,
+   "canSkip": 1
+  },
+  {
+   "id": 1062,
+   "roleid": 95,
+   "nameTextID": -1,
+   "destribeTextID": -1,
+   "dialogList": "343",
+   "nextDialog": 0,
+   "bgImage": 13930,
+   "itemID": [
+    0,
+    0
+   ],
+   "itemNum": [
+    0,
+    0
+   ],
+   "skipTime": -1,
+   "canSkip": 1
+  },
+  {
+   "id": 1063,
+   "roleid": 106,
+   "nameTextID": -1,
+   "destribeTextID": -1,
+   "dialogList": "344",
+   "nextDialog": 0,
+   "bgImage": 13930,
+   "itemID": [
+    0,
+    0
+   ],
+   "itemNum": [
+    0,
+    0
+   ],
+   "skipTime": -1,
+   "canSkip": 1
+  },
+  {
+   "id": 1064,
+   "roleid": 108,
+   "nameTextID": -1,
+   "destribeTextID": -1,
+   "dialogList": "345",
+   "nextDialog": 0,
+   "bgImage": 13930,
+   "itemID": [
+    0,
+    0
+   ],
+   "itemNum": [
+    0,
+    0
+   ],
+   "skipTime": -1,
+   "canSkip": 1
+  },
+  {
+   "id": 1065,
+   "roleid": 100,
+   "nameTextID": -1,
+   "destribeTextID": -1,
+   "dialogList": "346",
+   "nextDialog": 0,
+   "bgImage": 13930,
+   "itemID": [
+    0,
+    0
+   ],
+   "itemNum": [
+    0,
+    0
+   ],
+   "skipTime": -1,
+   "canSkip": 1
+  },
+  {
+   "id": 1066,
+   "roleid": 110,
+   "nameTextID": -1,
+   "destribeTextID": -1,
+   "dialogList": "347",
+   "nextDialog": 0,
+   "bgImage": 13930,
+   "itemID": [
+    0,
+    0
+   ],
+   "itemNum": [
+    0,
+    0
+   ],
+   "skipTime": -1,
+   "canSkip": 1
+  },
+  {
+   "id": 1067,
+   "roleid": 68,
+   "nameTextID": -1,
+   "destribeTextID": -1,
+   "dialogList": "348",
+   "nextDialog": 0,
+   "bgImage": 13930,
+   "itemID": [
+    0,
+    0
+   ],
+   "itemNum": [
+    0,
+    0
+   ],
+   "skipTime": -1,
+   "canSkip": 1
+  }
+ ]
+}

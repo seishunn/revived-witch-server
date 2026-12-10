@@ -1,0 +1,58 @@
+--- вход в игру: этапы, задания дня, задания за тыквы, припасы, прогресс, шкала наград
+    пакеты: sgetactivitybattlelist sactivitytasks sactivitytasks sanniversarysupply staskfinishprogress sopenanniversarydraw
+    открыты этапы: 40001401 первая сценка: 0
+--- первая сценка (кнопка Go)
+    пакеты: staskfinishprogress
+    drama: 1
+    бой 401 без сценки: false
+--- сценка до боя 401
+    пакеты: supdateactivitybattlelist
+    статусы: 01:5
+--- бой 401 выигран
+    пакеты: srefreshactivitytask srefreshactivitytask srefreshactivitytask sbattlestart supdateactivitybattlelist sactivitytasks sbattleend
+    статусы: 01:3 | энергия - 10 | конфеты 35071×22 Soul 35008×8510
+--- сценка после боя 401
+    пакеты: supdateactivitybattlelist
+    статусы: 01:4 | открыты: 40001401,40001402
+--- 401 ещё раз (повтор)
+    пакеты: srefreshactivitytask srefreshactivitytask srefreshactivitytask sbattlestart supdateactivitybattlelist sactivitytasks sbattleend
+    первая награда повторно? Soul 35008×8510 конфеты 35071×44
+--- Easy 402–407 пройдены
+    статусы: 01:4 02:4 03:4 04:4 05:4 06:4 07:4 | открыты: 40001401,40001402,40001403,40001404,40001405,40001406,40001407,40001408
+--- ежедневный босс 408 (сюжет)
+    пакеты: supdateactivitybattlelist srefreshactivitytask srefreshactivitytask srefreshactivitytask sbattlestart supdateactivitybattlelist sactivitytasks sbattleend supdateactivitybattlelist
+    статусы: 01:4 02:4 03:4 04:4 05:4 06:4 07:4 08:4 | здоровье 408: 0
+    408 ещё раз сегодня: false
+--- Hard закрыт (hardAfterDays 7): 417 открыт? true
+    «повтор» 417 ×2: ступень 3 | открыты: 40001401,40001402,40001403,40001404,40001405,40001406,40001407,40001408,40001417
+--- Hard открыт по времени
+    пакеты: sgetactivitybattlelist
+    открыты: 40001401,40001402,40001403,40001404,40001405,40001406,40001407,40001408,40001409,40001410,40001411,40001412,40001413,40001414,40001415,40001416,40001417
+--- припасы
+    пакеты: sanniversarysupply
+--- взять припасы 1
+    пакеты: srefreshactivitytask srefreshactivitytask srefreshactivitytask sanniversarysupply
+    энергия + 30 | взято раз: 1
+    второй раз: взято раз 1
+--- задания дня: {"401":4,"402":1,"403":1,"404":4,"405":1,"406":1,"407":1,"408":1,"417":2}
+--- сдать задания дня 1 и 2
+    пакеты: srefreshactivitytask staskfinishprogress srefreshactivitytask staskfinishprogress
+    сдано всего: 2 | камни 31386×9775 31383×9765
+    повторно: сдано всего 2
+--- потрачено: {"spirit":230,"candy":0,"dessert":0}
+    «потратить 1000 энергии» рано — тыквы: 0
+--- потрачено 3000 энергии (подставлено)
+    пакеты: srefreshactivitytask srefreshactivitytask srefreshactivitytask
+--- сдать «потратить 1000 / 2000 / 3000 энергии»
+    пакеты: srefreshactivitytask sopenanniversarydraw srefreshactivitytask sopenanniversarydraw srefreshactivitytask sopenanniversarydraw
+    тыквы: 60
+--- награда шкалы 2 (20 тыкв)
+    пакеты: sopenanniversarydraw
+    камни 31380: 31380×9780 | получены: 2
+    награда 3 (50 тыкв): 2,3 | 74002 74002×98523
+    награда 4 (80 тыкв) — рано: 2,3
+--- магазин 44: товар 3
+    пакеты: srefreshactivitytask srefreshactivitytask srefreshactivitytask sbuyshopgood
+    конфеты 35071×540 -> 35071×530 | потрачено конфет 10 | 75017 75017×3446
+--- задания события 7 (ещё не сделано)
+    пакеты: sactivitytasks

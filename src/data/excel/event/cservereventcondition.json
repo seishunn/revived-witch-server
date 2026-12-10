@@ -1,0 +1,2824 @@
+{
+ "Comment": "Сгенерировано из клиентского cconditionconfig.lua: условия событий eventType 8/9, которые запускает сервер",
+ "Data": [
+  {
+   "id": 100208,
+   "scene": 12016,
+   "eventType": 8,
+   "isrepeat": 0,
+   "condition": 184,
+   "op": "and",
+   "triggers": [
+    {
+     "type": "battleend",
+     "battle": 1183,
+     "expect": "Success",
+     "timing": "AfterReturn"
+    }
+   ]
+  },
+  {
+   "id": 100209,
+   "scene": 12024,
+   "eventType": 8,
+   "isrepeat": 0,
+   "condition": 31,
+   "op": "and",
+   "triggers": [
+    {
+     "type": "gridpos",
+     "cells": [
+      [
+       18,
+       23
+      ],
+      [
+       18,
+       24
+      ],
+      [
+       18,
+       25
+      ],
+      [
+       18,
+       26
+      ],
+      [
+       18,
+       27
+      ]
+     ]
+    },
+    {
+     "type": "pretask",
+     "task": 20008
+    },
+    {
+     "type": "pretask",
+     "task": 20001
+    }
+   ]
+  },
+  {
+   "id": 100216,
+   "scene": 10011,
+   "eventType": 8,
+   "isrepeat": 1,
+   "condition": 190,
+   "op": "and",
+   "triggers": [
+    {
+     "type": "battleend",
+     "battle": 1127,
+     "expect": "Fail",
+     "timing": "AfterReturn"
+    },
+    {
+     "type": "gridpos",
+     "cells": [
+      [
+       20,
+       8
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": 100217,
+   "scene": 10011,
+   "eventType": 8,
+   "isrepeat": 0,
+   "condition": 191,
+   "op": "and",
+   "triggers": [
+    {
+     "type": "battleend",
+     "battle": 1127,
+     "expect": "Success",
+     "timing": "AfterReturn"
+    },
+    {
+     "type": "gridpos",
+     "cells": [
+      [
+       17,
+       35
+      ],
+      [
+       17,
+       36
+      ],
+      [
+       18,
+       35
+      ],
+      [
+       18,
+       36
+      ],
+      [
+       19,
+       35
+      ],
+      [
+       19,
+       36
+      ],
+      [
+       20,
+       35
+      ],
+      [
+       20,
+       36
+      ],
+      [
+       21,
+       35
+      ],
+      [
+       21,
+       36
+      ],
+      [
+       22,
+       35
+      ],
+      [
+       22,
+       36
+      ],
+      [
+       23,
+       35
+      ],
+      [
+       23,
+       36
+      ],
+      [
+       24,
+       35
+      ],
+      [
+       24,
+       36
+      ],
+      [
+       25,
+       35
+      ],
+      [
+       25,
+       36
+      ],
+      [
+       26,
+       35
+      ],
+      [
+       26,
+       36
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": 100218,
+   "scene": 10011,
+   "eventType": 8,
+   "isrepeat": 0,
+   "condition": 192,
+   "op": "and",
+   "triggers": [
+    {
+     "type": "battleend",
+     "battle": 1127,
+     "expect": "Fail",
+     "timing": "AfterReturn"
+    },
+    {
+     "type": "gridpos",
+     "cells": [
+      [
+       17,
+       35
+      ],
+      [
+       17,
+       36
+      ],
+      [
+       18,
+       35
+      ],
+      [
+       18,
+       36
+      ],
+      [
+       19,
+       35
+      ],
+      [
+       19,
+       36
+      ],
+      [
+       20,
+       35
+      ],
+      [
+       20,
+       36
+      ],
+      [
+       21,
+       35
+      ],
+      [
+       21,
+       36
+      ],
+      [
+       22,
+       35
+      ],
+      [
+       22,
+       36
+      ],
+      [
+       23,
+       35
+      ],
+      [
+       23,
+       36
+      ],
+      [
+       24,
+       35
+      ],
+      [
+       24,
+       36
+      ],
+      [
+       25,
+       35
+      ],
+      [
+       25,
+       36
+      ],
+      [
+       26,
+       35
+      ],
+      [
+       26,
+       36
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": 100223,
+   "scene": 10004,
+   "eventType": 8,
+   "isrepeat": 0,
+   "condition": 197,
+   "op": "and",
+   "triggers": [
+    {
+     "type": "battleend",
+     "battle": 1186,
+     "expect": "Either",
+     "timing": "AfterReturn"
+    }
+   ]
+  },
+  {
+   "id": 100225,
+   "scene": 12002,
+   "eventType": 8,
+   "isrepeat": 0,
+   "condition": 180,
+   "op": "and",
+   "triggers": [
+    {
+     "type": "battleend",
+     "battle": 1189,
+     "expect": "Success",
+     "timing": "AfterReturn"
+    }
+   ]
+  },
+  {
+   "id": 100226,
+   "scene": 12003,
+   "eventType": 8,
+   "isrepeat": 0,
+   "condition": 180,
+   "op": "and",
+   "triggers": [
+    {
+     "type": "battleend",
+     "battle": 1189,
+     "expect": "Success",
+     "timing": "AfterReturn"
+    }
+   ]
+  },
+  {
+   "id": 100227,
+   "scene": 12004,
+   "eventType": 8,
+   "isrepeat": 0,
+   "condition": 180,
+   "op": "and",
+   "triggers": [
+    {
+     "type": "battleend",
+     "battle": 1189,
+     "expect": "Success",
+     "timing": "AfterReturn"
+    }
+   ]
+  },
+  {
+   "id": 100228,
+   "scene": 12005,
+   "eventType": 8,
+   "isrepeat": 0,
+   "condition": 180,
+   "op": "and",
+   "triggers": [
+    {
+     "type": "battleend",
+     "battle": 1189,
+     "expect": "Success",
+     "timing": "AfterReturn"
+    }
+   ]
+  },
+  {
+   "id": 100229,
+   "scene": 12006,
+   "eventType": 8,
+   "isrepeat": 0,
+   "condition": 180,
+   "op": "and",
+   "triggers": [
+    {
+     "type": "battleend",
+     "battle": 1189,
+     "expect": "Success",
+     "timing": "AfterReturn"
+    }
+   ]
+  },
+  {
+   "id": 100230,
+   "scene": 12007,
+   "eventType": 8,
+   "isrepeat": 0,
+   "condition": 180,
+   "op": "and",
+   "triggers": [
+    {
+     "type": "battleend",
+     "battle": 1189,
+     "expect": "Success",
+     "timing": "AfterReturn"
+    }
+   ]
+  },
+  {
+   "id": 100231,
+   "scene": 12008,
+   "eventType": 8,
+   "isrepeat": 0,
+   "condition": 180,
+   "op": "and",
+   "triggers": [
+    {
+     "type": "battleend",
+     "battle": 1189,
+     "expect": "Success",
+     "timing": "AfterReturn"
+    }
+   ]
+  },
+  {
+   "id": 100232,
+   "scene": 12009,
+   "eventType": 8,
+   "isrepeat": 0,
+   "condition": 180,
+   "op": "and",
+   "triggers": [
+    {
+     "type": "battleend",
+     "battle": 1189,
+     "expect": "Success",
+     "timing": "AfterReturn"
+    }
+   ]
+  },
+  {
+   "id": 100233,
+   "scene": 12010,
+   "eventType": 8,
+   "isrepeat": 0,
+   "condition": 180,
+   "op": "and",
+   "triggers": [
+    {
+     "type": "battleend",
+     "battle": 1189,
+     "expect": "Success",
+     "timing": "AfterReturn"
+    }
+   ]
+  },
+  {
+   "id": 100234,
+   "scene": 12011,
+   "eventType": 8,
+   "isrepeat": 0,
+   "condition": 180,
+   "op": "and",
+   "triggers": [
+    {
+     "type": "battleend",
+     "battle": 1189,
+     "expect": "Success",
+     "timing": "AfterReturn"
+    }
+   ]
+  },
+  {
+   "id": 100235,
+   "scene": 12012,
+   "eventType": 8,
+   "isrepeat": 0,
+   "condition": 180,
+   "op": "and",
+   "triggers": [
+    {
+     "type": "battleend",
+     "battle": 1189,
+     "expect": "Success",
+     "timing": "AfterReturn"
+    }
+   ]
+  },
+  {
+   "id": 100236,
+   "scene": 12013,
+   "eventType": 8,
+   "isrepeat": 0,
+   "condition": 180,
+   "op": "and",
+   "triggers": [
+    {
+     "type": "battleend",
+     "battle": 1189,
+     "expect": "Success",
+     "timing": "AfterReturn"
+    }
+   ]
+  },
+  {
+   "id": 100237,
+   "scene": 12014,
+   "eventType": 8,
+   "isrepeat": 0,
+   "condition": 180,
+   "op": "and",
+   "triggers": [
+    {
+     "type": "battleend",
+     "battle": 1189,
+     "expect": "Success",
+     "timing": "AfterReturn"
+    }
+   ]
+  },
+  {
+   "id": 100238,
+   "scene": 12015,
+   "eventType": 8,
+   "isrepeat": 0,
+   "condition": 180,
+   "op": "and",
+   "triggers": [
+    {
+     "type": "battleend",
+     "battle": 1189,
+     "expect": "Success",
+     "timing": "AfterReturn"
+    }
+   ]
+  },
+  {
+   "id": 100239,
+   "scene": 12016,
+   "eventType": 8,
+   "isrepeat": 0,
+   "condition": 180,
+   "op": "and",
+   "triggers": [
+    {
+     "type": "battleend",
+     "battle": 1189,
+     "expect": "Success",
+     "timing": "AfterReturn"
+    }
+   ]
+  },
+  {
+   "id": 100240,
+   "scene": 12017,
+   "eventType": 8,
+   "isrepeat": 0,
+   "condition": 180,
+   "op": "and",
+   "triggers": [
+    {
+     "type": "battleend",
+     "battle": 1189,
+     "expect": "Success",
+     "timing": "AfterReturn"
+    }
+   ]
+  },
+  {
+   "id": 100241,
+   "scene": 12018,
+   "eventType": 8,
+   "isrepeat": 0,
+   "condition": 180,
+   "op": "and",
+   "triggers": [
+    {
+     "type": "battleend",
+     "battle": 1189,
+     "expect": "Success",
+     "timing": "AfterReturn"
+    }
+   ]
+  },
+  {
+   "id": 100242,
+   "scene": 12019,
+   "eventType": 8,
+   "isrepeat": 0,
+   "condition": 180,
+   "op": "and",
+   "triggers": [
+    {
+     "type": "battleend",
+     "battle": 1189,
+     "expect": "Success",
+     "timing": "AfterReturn"
+    }
+   ]
+  },
+  {
+   "id": 100243,
+   "scene": 12020,
+   "eventType": 8,
+   "isrepeat": 0,
+   "condition": 180,
+   "op": "and",
+   "triggers": [
+    {
+     "type": "battleend",
+     "battle": 1189,
+     "expect": "Success",
+     "timing": "AfterReturn"
+    }
+   ]
+  },
+  {
+   "id": 100244,
+   "scene": 12021,
+   "eventType": 8,
+   "isrepeat": 0,
+   "condition": 180,
+   "op": "and",
+   "triggers": [
+    {
+     "type": "battleend",
+     "battle": 1189,
+     "expect": "Success",
+     "timing": "AfterReturn"
+    }
+   ]
+  },
+  {
+   "id": 100245,
+   "scene": 12022,
+   "eventType": 8,
+   "isrepeat": 0,
+   "condition": 180,
+   "op": "and",
+   "triggers": [
+    {
+     "type": "battleend",
+     "battle": 1189,
+     "expect": "Success",
+     "timing": "AfterReturn"
+    }
+   ]
+  },
+  {
+   "id": 100246,
+   "scene": 12023,
+   "eventType": 8,
+   "isrepeat": 0,
+   "condition": 180,
+   "op": "and",
+   "triggers": [
+    {
+     "type": "battleend",
+     "battle": 1189,
+     "expect": "Success",
+     "timing": "AfterReturn"
+    }
+   ]
+  },
+  {
+   "id": 100247,
+   "scene": 12024,
+   "eventType": 8,
+   "isrepeat": 0,
+   "condition": 180,
+   "op": "and",
+   "triggers": [
+    {
+     "type": "battleend",
+     "battle": 1189,
+     "expect": "Success",
+     "timing": "AfterReturn"
+    }
+   ]
+  },
+  {
+   "id": 100249,
+   "scene": 12003,
+   "eventType": 8,
+   "isrepeat": 0,
+   "condition": 198,
+   "op": "or",
+   "triggers": [
+    {
+     "type": "pretask",
+     "task": 20001
+    }
+   ]
+  },
+  {
+   "id": 100253,
+   "scene": 10011,
+   "eventType": 8,
+   "isrepeat": 0,
+   "condition": 201,
+   "op": "and",
+   "triggers": [
+    {
+     "type": "battleend",
+     "battle": 1127,
+     "expect": "Success",
+     "timing": "AfterReturn"
+    }
+   ]
+  },
+  {
+   "id": 100274,
+   "scene": 13004,
+   "eventType": 8,
+   "isrepeat": 0,
+   "condition": 289,
+   "op": "and",
+   "triggers": [
+    {
+     "type": "pretask",
+     "task": 20010
+    }
+   ]
+  },
+  {
+   "id": 100280,
+   "scene": 13001,
+   "eventType": 8,
+   "isrepeat": 0,
+   "condition": 228,
+   "op": "and",
+   "triggers": [
+    {
+     "type": "pretask",
+     "task": 10022
+    }
+   ]
+  },
+  {
+   "id": 100295,
+   "scene": 13012,
+   "eventType": 9,
+   "isrepeat": 0,
+   "condition": 248,
+   "op": "and",
+   "triggers": [
+    {
+     "type": "gridpos",
+     "cells": [
+      [
+       15,
+       26
+      ],
+      [
+       15,
+       27
+      ],
+      [
+       15,
+       28
+      ],
+      [
+       15,
+       29
+      ],
+      [
+       16,
+       26
+      ],
+      [
+       16,
+       27
+      ],
+      [
+       16,
+       28
+      ],
+      [
+       16,
+       29
+      ],
+      [
+       17,
+       26
+      ],
+      [
+       17,
+       27
+      ],
+      [
+       17,
+       28
+      ],
+      [
+       17,
+       29
+      ],
+      [
+       18,
+       26
+      ],
+      [
+       18,
+       27
+      ],
+      [
+       18,
+       28
+      ],
+      [
+       18,
+       29
+      ],
+      [
+       19,
+       26
+      ],
+      [
+       19,
+       27
+      ],
+      [
+       19,
+       28
+      ],
+      [
+       19,
+       29
+      ],
+      [
+       20,
+       26
+      ],
+      [
+       20,
+       27
+      ],
+      [
+       20,
+       28
+      ],
+      [
+       20,
+       29
+      ],
+      [
+       21,
+       26
+      ],
+      [
+       21,
+       27
+      ],
+      [
+       21,
+       28
+      ],
+      [
+       21,
+       29
+      ],
+      [
+       22,
+       26
+      ],
+      [
+       22,
+       27
+      ],
+      [
+       22,
+       28
+      ],
+      [
+       22,
+       29
+      ],
+      [
+       23,
+       26
+      ],
+      [
+       23,
+       27
+      ],
+      [
+       23,
+       28
+      ],
+      [
+       23,
+       29
+      ]
+     ]
+    },
+    {
+     "type": "pretask",
+     "task": 10025
+    }
+   ]
+  },
+  {
+   "id": 100302,
+   "scene": 10011,
+   "eventType": 8,
+   "isrepeat": 0,
+   "condition": 253,
+   "op": "and",
+   "triggers": [
+    {
+     "type": "battleend",
+     "battle": 1127,
+     "expect": "Success",
+     "timing": "Instant"
+    }
+   ]
+  },
+  {
+   "id": 100308,
+   "scene": 10011,
+   "eventType": 8,
+   "isrepeat": 0,
+   "condition": 259,
+   "op": "and",
+   "triggers": [
+    {
+     "type": "gridpos",
+     "cells": [
+      [
+       19,
+       34
+      ],
+      [
+       20,
+       34
+      ],
+      [
+       21,
+       34
+      ]
+     ]
+    },
+    {
+     "type": "battleend",
+     "battle": 1189,
+     "expect": "Success",
+     "timing": "AfterReturn"
+    }
+   ]
+  },
+  {
+   "id": 100309,
+   "scene": 10011,
+   "eventType": 9,
+   "isrepeat": 0,
+   "condition": 260,
+   "op": "and",
+   "triggers": [
+    {
+     "type": "gridpos",
+     "cells": [
+      [
+       20,
+       37
+      ]
+     ]
+    },
+    {
+     "type": "battleend",
+     "battle": 1189,
+     "expect": "Success",
+     "timing": "AfterReturn"
+    }
+   ]
+  },
+  {
+   "id": 100347,
+   "scene": 12024,
+   "eventType": 8,
+   "isrepeat": 0,
+   "condition": 202,
+   "op": "and",
+   "triggers": []
+  },
+  {
+   "id": 100348,
+   "scene": 13004,
+   "eventType": 9,
+   "isrepeat": 0,
+   "condition": 221,
+   "op": "and",
+   "triggers": [
+    {
+     "type": "gridpos",
+     "cells": [
+      [
+       11,
+       22
+      ],
+      [
+       11,
+       23
+      ],
+      [
+       11,
+       24
+      ],
+      [
+       11,
+       25
+      ],
+      [
+       11,
+       26
+      ]
+     ]
+    },
+    {
+     "type": "pretask",
+     "task": 20010
+    }
+   ]
+  },
+  {
+   "id": 100357,
+   "scene": 12024,
+   "eventType": 8,
+   "isrepeat": 0,
+   "condition": 297,
+   "op": "and",
+   "triggers": [
+    {
+     "type": "gridpos",
+     "cells": [
+      [
+       31,
+       7
+      ],
+      [
+       32,
+       7
+      ],
+      [
+       33,
+       7
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": 100358,
+   "scene": 13001,
+   "eventType": 8,
+   "isrepeat": 0,
+   "condition": 298,
+   "op": "and",
+   "triggers": [
+    {
+     "type": "battleend",
+     "battle": 1295,
+     "expect": "Success",
+     "timing": "AfterReturn"
+    }
+   ]
+  },
+  {
+   "id": 100359,
+   "scene": 13002,
+   "eventType": 8,
+   "isrepeat": 0,
+   "condition": 298,
+   "op": "and",
+   "triggers": [
+    {
+     "type": "battleend",
+     "battle": 1295,
+     "expect": "Success",
+     "timing": "AfterReturn"
+    }
+   ]
+  },
+  {
+   "id": 100360,
+   "scene": 13003,
+   "eventType": 8,
+   "isrepeat": 0,
+   "condition": 298,
+   "op": "and",
+   "triggers": [
+    {
+     "type": "battleend",
+     "battle": 1295,
+     "expect": "Success",
+     "timing": "AfterReturn"
+    }
+   ]
+  },
+  {
+   "id": 100361,
+   "scene": 13004,
+   "eventType": 8,
+   "isrepeat": 0,
+   "condition": 298,
+   "op": "and",
+   "triggers": [
+    {
+     "type": "battleend",
+     "battle": 1295,
+     "expect": "Success",
+     "timing": "AfterReturn"
+    }
+   ]
+  },
+  {
+   "id": 100362,
+   "scene": 13005,
+   "eventType": 8,
+   "isrepeat": 0,
+   "condition": 298,
+   "op": "and",
+   "triggers": [
+    {
+     "type": "battleend",
+     "battle": 1295,
+     "expect": "Success",
+     "timing": "AfterReturn"
+    }
+   ]
+  },
+  {
+   "id": 100363,
+   "scene": 13006,
+   "eventType": 8,
+   "isrepeat": 0,
+   "condition": 298,
+   "op": "and",
+   "triggers": [
+    {
+     "type": "battleend",
+     "battle": 1295,
+     "expect": "Success",
+     "timing": "AfterReturn"
+    }
+   ]
+  },
+  {
+   "id": 100364,
+   "scene": 13007,
+   "eventType": 8,
+   "isrepeat": 0,
+   "condition": 298,
+   "op": "and",
+   "triggers": [
+    {
+     "type": "battleend",
+     "battle": 1295,
+     "expect": "Success",
+     "timing": "AfterReturn"
+    }
+   ]
+  },
+  {
+   "id": 100365,
+   "scene": 13008,
+   "eventType": 8,
+   "isrepeat": 0,
+   "condition": 298,
+   "op": "and",
+   "triggers": [
+    {
+     "type": "battleend",
+     "battle": 1295,
+     "expect": "Success",
+     "timing": "AfterReturn"
+    }
+   ]
+  },
+  {
+   "id": 100366,
+   "scene": 13009,
+   "eventType": 8,
+   "isrepeat": 0,
+   "condition": 298,
+   "op": "and",
+   "triggers": [
+    {
+     "type": "battleend",
+     "battle": 1295,
+     "expect": "Success",
+     "timing": "AfterReturn"
+    }
+   ]
+  },
+  {
+   "id": 100367,
+   "scene": 13010,
+   "eventType": 8,
+   "isrepeat": 0,
+   "condition": 298,
+   "op": "and",
+   "triggers": [
+    {
+     "type": "battleend",
+     "battle": 1295,
+     "expect": "Success",
+     "timing": "AfterReturn"
+    }
+   ]
+  },
+  {
+   "id": 100368,
+   "scene": 13011,
+   "eventType": 8,
+   "isrepeat": 0,
+   "condition": 298,
+   "op": "and",
+   "triggers": [
+    {
+     "type": "battleend",
+     "battle": 1295,
+     "expect": "Success",
+     "timing": "AfterReturn"
+    }
+   ]
+  },
+  {
+   "id": 100369,
+   "scene": 13012,
+   "eventType": 8,
+   "isrepeat": 0,
+   "condition": 298,
+   "op": "and",
+   "triggers": [
+    {
+     "type": "battleend",
+     "battle": 1295,
+     "expect": "Success",
+     "timing": "AfterReturn"
+    }
+   ]
+  },
+  {
+   "id": 100370,
+   "scene": 13013,
+   "eventType": 8,
+   "isrepeat": 0,
+   "condition": 298,
+   "op": "and",
+   "triggers": [
+    {
+     "type": "battleend",
+     "battle": 1295,
+     "expect": "Success",
+     "timing": "AfterReturn"
+    }
+   ]
+  },
+  {
+   "id": 100371,
+   "scene": 13014,
+   "eventType": 8,
+   "isrepeat": 0,
+   "condition": 298,
+   "op": "and",
+   "triggers": [
+    {
+     "type": "battleend",
+     "battle": 1295,
+     "expect": "Success",
+     "timing": "AfterReturn"
+    }
+   ]
+  },
+  {
+   "id": 100372,
+   "scene": 13015,
+   "eventType": 8,
+   "isrepeat": 0,
+   "condition": 298,
+   "op": "and",
+   "triggers": [
+    {
+     "type": "battleend",
+     "battle": 1295,
+     "expect": "Success",
+     "timing": "AfterReturn"
+    }
+   ]
+  },
+  {
+   "id": 100373,
+   "scene": 13016,
+   "eventType": 8,
+   "isrepeat": 0,
+   "condition": 298,
+   "op": "and",
+   "triggers": [
+    {
+     "type": "battleend",
+     "battle": 1295,
+     "expect": "Success",
+     "timing": "AfterReturn"
+    }
+   ]
+  },
+  {
+   "id": 100374,
+   "scene": 13017,
+   "eventType": 8,
+   "isrepeat": 0,
+   "condition": 298,
+   "op": "and",
+   "triggers": [
+    {
+     "type": "battleend",
+     "battle": 1295,
+     "expect": "Success",
+     "timing": "AfterReturn"
+    }
+   ]
+  },
+  {
+   "id": 100375,
+   "scene": 13018,
+   "eventType": 8,
+   "isrepeat": 0,
+   "condition": 298,
+   "op": "and",
+   "triggers": [
+    {
+     "type": "battleend",
+     "battle": 1295,
+     "expect": "Success",
+     "timing": "AfterReturn"
+    }
+   ]
+  },
+  {
+   "id": 100376,
+   "scene": 13019,
+   "eventType": 8,
+   "isrepeat": 0,
+   "condition": 298,
+   "op": "and",
+   "triggers": [
+    {
+     "type": "battleend",
+     "battle": 1295,
+     "expect": "Success",
+     "timing": "AfterReturn"
+    }
+   ]
+  },
+  {
+   "id": 100377,
+   "scene": 13020,
+   "eventType": 8,
+   "isrepeat": 0,
+   "condition": 298,
+   "op": "and",
+   "triggers": [
+    {
+     "type": "battleend",
+     "battle": 1295,
+     "expect": "Success",
+     "timing": "AfterReturn"
+    }
+   ]
+  },
+  {
+   "id": 100378,
+   "scene": 13021,
+   "eventType": 8,
+   "isrepeat": 0,
+   "condition": 298,
+   "op": "and",
+   "triggers": [
+    {
+     "type": "battleend",
+     "battle": 1295,
+     "expect": "Success",
+     "timing": "AfterReturn"
+    }
+   ]
+  },
+  {
+   "id": 100379,
+   "scene": 13022,
+   "eventType": 8,
+   "isrepeat": 0,
+   "condition": 298,
+   "op": "and",
+   "triggers": [
+    {
+     "type": "battleend",
+     "battle": 1295,
+     "expect": "Success",
+     "timing": "AfterReturn"
+    }
+   ]
+  },
+  {
+   "id": 100380,
+   "scene": 13023,
+   "eventType": 8,
+   "isrepeat": 0,
+   "condition": 298,
+   "op": "and",
+   "triggers": [
+    {
+     "type": "battleend",
+     "battle": 1295,
+     "expect": "Success",
+     "timing": "AfterReturn"
+    }
+   ]
+  },
+  {
+   "id": 100381,
+   "scene": 13024,
+   "eventType": 8,
+   "isrepeat": 0,
+   "condition": 298,
+   "op": "and",
+   "triggers": [
+    {
+     "type": "battleend",
+     "battle": 1295,
+     "expect": "Success",
+     "timing": "AfterReturn"
+    }
+   ]
+  },
+  {
+   "id": 100382,
+   "scene": 13025,
+   "eventType": 8,
+   "isrepeat": 0,
+   "condition": 298,
+   "op": "and",
+   "triggers": [
+    {
+     "type": "battleend",
+     "battle": 1295,
+     "expect": "Success",
+     "timing": "AfterReturn"
+    }
+   ]
+  },
+  {
+   "id": 100383,
+   "scene": 13026,
+   "eventType": 8,
+   "isrepeat": 0,
+   "condition": 298,
+   "op": "and",
+   "triggers": [
+    {
+     "type": "battleend",
+     "battle": 1295,
+     "expect": "Success",
+     "timing": "AfterReturn"
+    }
+   ]
+  },
+  {
+   "id": 100384,
+   "scene": 13027,
+   "eventType": 8,
+   "isrepeat": 0,
+   "condition": 298,
+   "op": "and",
+   "triggers": [
+    {
+     "type": "battleend",
+     "battle": 1295,
+     "expect": "Success",
+     "timing": "AfterReturn"
+    }
+   ]
+  },
+  {
+   "id": 100385,
+   "scene": 13028,
+   "eventType": 8,
+   "isrepeat": 0,
+   "condition": 298,
+   "op": "and",
+   "triggers": [
+    {
+     "type": "battleend",
+     "battle": 1295,
+     "expect": "Success",
+     "timing": "AfterReturn"
+    }
+   ]
+  },
+  {
+   "id": 100386,
+   "scene": 13029,
+   "eventType": 8,
+   "isrepeat": 0,
+   "condition": 298,
+   "op": "and",
+   "triggers": [
+    {
+     "type": "battleend",
+     "battle": 1295,
+     "expect": "Success",
+     "timing": "AfterReturn"
+    }
+   ]
+  },
+  {
+   "id": 100387,
+   "scene": 13030,
+   "eventType": 8,
+   "isrepeat": 0,
+   "condition": 298,
+   "op": "and",
+   "triggers": [
+    {
+     "type": "battleend",
+     "battle": 1295,
+     "expect": "Success",
+     "timing": "AfterReturn"
+    }
+   ]
+  },
+  {
+   "id": 100388,
+   "scene": 13031,
+   "eventType": 8,
+   "isrepeat": 0,
+   "condition": 298,
+   "op": "and",
+   "triggers": [
+    {
+     "type": "battleend",
+     "battle": 1295,
+     "expect": "Success",
+     "timing": "AfterReturn"
+    }
+   ]
+  },
+  {
+   "id": 100389,
+   "scene": 13032,
+   "eventType": 8,
+   "isrepeat": 0,
+   "condition": 298,
+   "op": "and",
+   "triggers": [
+    {
+     "type": "battleend",
+     "battle": 1295,
+     "expect": "Success",
+     "timing": "AfterReturn"
+    }
+   ]
+  },
+  {
+   "id": 100390,
+   "scene": 13033,
+   "eventType": 8,
+   "isrepeat": 0,
+   "condition": 298,
+   "op": "and",
+   "triggers": [
+    {
+     "type": "battleend",
+     "battle": 1295,
+     "expect": "Success",
+     "timing": "AfterReturn"
+    }
+   ]
+  },
+  {
+   "id": 100391,
+   "scene": 13034,
+   "eventType": 8,
+   "isrepeat": 0,
+   "condition": 298,
+   "op": "and",
+   "triggers": [
+    {
+     "type": "battleend",
+     "battle": 1295,
+     "expect": "Success",
+     "timing": "AfterReturn"
+    }
+   ]
+  },
+  {
+   "id": 100392,
+   "scene": 13035,
+   "eventType": 8,
+   "isrepeat": 0,
+   "condition": 298,
+   "op": "and",
+   "triggers": [
+    {
+     "type": "battleend",
+     "battle": 1295,
+     "expect": "Success",
+     "timing": "AfterReturn"
+    }
+   ]
+  },
+  {
+   "id": 100403,
+   "scene": 11004,
+   "eventType": 9,
+   "isrepeat": 0,
+   "condition": 119,
+   "op": "and",
+   "triggers": [
+    {
+     "type": "battleend",
+     "battle": 1123,
+     "expect": "Success",
+     "timing": "AfterReturn"
+    },
+    {
+     "type": "battleend",
+     "battle": 1124,
+     "expect": "Success",
+     "timing": "AfterReturn"
+    }
+   ]
+  },
+  {
+   "id": 100426,
+   "scene": 13001,
+   "eventType": 8,
+   "isrepeat": 0,
+   "condition": 227,
+   "op": "and",
+   "triggers": [
+    {
+     "type": "gridpos",
+     "cells": [
+      [
+       16,
+       17
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": 100443,
+   "scene": 14014,
+   "eventType": 9,
+   "isrepeat": 0,
+   "condition": 146,
+   "op": "and",
+   "triggers": [
+    {
+     "type": "gridpos",
+     "cells": [
+      [
+       6,
+       12
+      ],
+      [
+       6,
+       13
+      ],
+      [
+       6,
+       14
+      ],
+      [
+       6,
+       15
+      ],
+      [
+       7,
+       12
+      ],
+      [
+       7,
+       13
+      ],
+      [
+       7,
+       14
+      ],
+      [
+       7,
+       15
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": 100444,
+   "scene": 14014,
+   "eventType": 9,
+   "isrepeat": 0,
+   "condition": 147,
+   "op": "and",
+   "triggers": [
+    {
+     "type": "gridpos",
+     "cells": [
+      [
+       7,
+       4
+      ],
+      [
+       7,
+       5
+      ],
+      [
+       7,
+       6
+      ],
+      [
+       8,
+       4
+      ],
+      [
+       8,
+       5
+      ],
+      [
+       8,
+       6
+      ],
+      [
+       9,
+       4
+      ],
+      [
+       9,
+       5
+      ],
+      [
+       9,
+       6
+      ],
+      [
+       10,
+       4
+      ],
+      [
+       10,
+       5
+      ],
+      [
+       10,
+       6
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": 100470,
+   "scene": 14036,
+   "eventType": 8,
+   "isrepeat": 0,
+   "condition": 164,
+   "op": "and",
+   "triggers": [
+    {
+     "type": "battleend",
+     "battle": 1355,
+     "expect": "Success",
+     "timing": "AfterReturn"
+    }
+   ]
+  },
+  {
+   "id": 100471,
+   "scene": 14036,
+   "eventType": 9,
+   "isrepeat": 0,
+   "condition": 165,
+   "op": "and",
+   "triggers": [
+    {
+     "type": "gridpos",
+     "cells": [
+      [
+       7,
+       15
+      ],
+      [
+       8,
+       15
+      ],
+      [
+       9,
+       15
+      ],
+      [
+       10,
+       15
+      ],
+      [
+       11,
+       15
+      ],
+      [
+       12,
+       15
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": 100472,
+   "scene": 14037,
+   "eventType": 9,
+   "isrepeat": 0,
+   "condition": 166,
+   "op": "and",
+   "triggers": [
+    {
+     "type": "pretask",
+     "task": 10040
+    }
+   ]
+  },
+  {
+   "id": 100474,
+   "scene": 13001,
+   "eventType": 8,
+   "isrepeat": 1,
+   "condition": 308,
+   "op": "and",
+   "triggers": [
+    {
+     "type": "gridpos",
+     "cells": [
+      [
+       32,
+       22
+      ],
+      [
+       33,
+       22
+      ],
+      [
+       34,
+       22
+      ]
+     ]
+    },
+    {
+     "type": "pretask",
+     "task": 10022
+    }
+   ]
+  },
+  {
+   "id": 100475,
+   "scene": 13001,
+   "eventType": 8,
+   "isrepeat": 0,
+   "condition": 300,
+   "op": "and",
+   "triggers": [
+    {
+     "type": "pretask",
+     "task": 10024
+    }
+   ]
+  },
+  {
+   "id": 100478,
+   "scene": 10025,
+   "eventType": 8,
+   "isrepeat": 0,
+   "condition": 311,
+   "op": "and",
+   "triggers": [
+    {
+     "type": "pretask",
+     "task": 10029
+    },
+    {
+     "type": "gridpos",
+     "cells": [
+      [
+       14,
+       24
+      ],
+      [
+       14,
+       25
+      ],
+      [
+       14,
+       26
+      ],
+      [
+       14,
+       27
+      ],
+      [
+       15,
+       24
+      ],
+      [
+       15,
+       25
+      ],
+      [
+       15,
+       26
+      ],
+      [
+       15,
+       27
+      ],
+      [
+       16,
+       24
+      ],
+      [
+       16,
+       25
+      ],
+      [
+       16,
+       26
+      ],
+      [
+       16,
+       27
+      ],
+      [
+       17,
+       24
+      ],
+      [
+       17,
+       25
+      ],
+      [
+       17,
+       26
+      ],
+      [
+       17,
+       27
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": 100480,
+   "scene": 14019,
+   "eventType": 8,
+   "isrepeat": 0,
+   "condition": 313,
+   "op": "and",
+   "triggers": [
+    {
+     "type": "gridpos",
+     "cells": [
+      [
+       21,
+       35
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": 100481,
+   "scene": 14036,
+   "eventType": 8,
+   "isrepeat": 0,
+   "condition": 314,
+   "op": "and",
+   "triggers": [
+    {
+     "type": "pretask",
+     "task": 10040
+    },
+    {
+     "type": "gridpos",
+     "cells": [
+      [
+       8,
+       24
+      ],
+      [
+       8,
+       25
+      ],
+      [
+       9,
+       24
+      ],
+      [
+       9,
+       25
+      ],
+      [
+       10,
+       24
+      ],
+      [
+       10,
+       25
+      ],
+      [
+       11,
+       24
+      ],
+      [
+       11,
+       25
+      ],
+      [
+       12,
+       24
+      ],
+      [
+       12,
+       25
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": 100483,
+   "scene": 10002,
+   "eventType": 9,
+   "isrepeat": 0,
+   "condition": 278,
+   "op": "and",
+   "triggers": [
+    {
+     "type": "gridpos",
+     "cells": [
+      [
+       17,
+       7
+      ],
+      [
+       17,
+       8
+      ],
+      [
+       18,
+       7
+      ],
+      [
+       18,
+       8
+      ],
+      [
+       19,
+       7
+      ],
+      [
+       19,
+       8
+      ],
+      [
+       20,
+       7
+      ],
+      [
+       20,
+       8
+      ],
+      [
+       21,
+       7
+      ],
+      [
+       21,
+       8
+      ],
+      [
+       22,
+       7
+      ],
+      [
+       22,
+       8
+      ],
+      [
+       23,
+       7
+      ],
+      [
+       23,
+       8
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": 100484,
+   "scene": 11004,
+   "eventType": 8,
+   "isrepeat": 0,
+   "condition": 280,
+   "op": "and",
+   "triggers": [
+    {
+     "type": "battleend",
+     "battle": 1123,
+     "expect": "Success",
+     "timing": "AfterReturn"
+    }
+   ]
+  },
+  {
+   "id": 100485,
+   "scene": 11004,
+   "eventType": 8,
+   "isrepeat": 0,
+   "condition": 316,
+   "op": "and",
+   "triggers": [
+    {
+     "type": "battleend",
+     "battle": 1124,
+     "expect": "Success",
+     "timing": "AfterReturn"
+    }
+   ]
+  },
+  {
+   "id": 100486,
+   "scene": 11004,
+   "eventType": 9,
+   "isrepeat": 0,
+   "condition": 279,
+   "op": "and",
+   "triggers": [
+    {
+     "type": "gridpos",
+     "cells": [
+      [
+       20,
+       6
+      ],
+      [
+       20,
+       7
+      ],
+      [
+       20,
+       8
+      ],
+      [
+       20,
+       9
+      ],
+      [
+       20,
+       10
+      ],
+      [
+       20,
+       11
+      ],
+      [
+       20,
+       12
+      ],
+      [
+       20,
+       13
+      ],
+      [
+       20,
+       14
+      ],
+      [
+       20,
+       15
+      ],
+      [
+       21,
+       6
+      ],
+      [
+       21,
+       7
+      ],
+      [
+       21,
+       8
+      ],
+      [
+       21,
+       9
+      ],
+      [
+       21,
+       10
+      ],
+      [
+       21,
+       11
+      ],
+      [
+       21,
+       12
+      ],
+      [
+       21,
+       13
+      ],
+      [
+       21,
+       14
+      ],
+      [
+       21,
+       15
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": 100487,
+   "scene": 11004,
+   "eventType": 9,
+   "isrepeat": 0,
+   "condition": 315,
+   "op": "and",
+   "triggers": [
+    {
+     "type": "battleend",
+     "battle": 1123,
+     "expect": "Success",
+     "timing": "AfterReturn"
+    }
+   ]
+  },
+  {
+   "id": 100488,
+   "scene": 14018,
+   "eventType": 8,
+   "isrepeat": 0,
+   "condition": 317,
+   "op": "and",
+   "triggers": []
+  },
+  {
+   "id": 100490,
+   "scene": 13030,
+   "eventType": 8,
+   "isrepeat": 0,
+   "condition": 318,
+   "op": "and",
+   "triggers": [
+    {
+     "type": "battleend",
+     "battle": 1295,
+     "expect": "Success",
+     "timing": "AfterReturn"
+    }
+   ]
+  },
+  {
+   "id": 100491,
+   "scene": 13001,
+   "eventType": 8,
+   "isrepeat": 0,
+   "condition": 319,
+   "op": "and",
+   "triggers": [
+    {
+     "type": "pretask",
+     "task": 10022
+    },
+    {
+     "type": "gridpos",
+     "cells": [
+      [
+       16,
+       17
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": 100492,
+   "scene": 12007,
+   "eventType": 8,
+   "isrepeat": 0,
+   "condition": 320,
+   "op": "and",
+   "triggers": [
+    {
+     "type": "gridpos",
+     "cells": [
+      [
+       12,
+       29
+      ],
+      [
+       12,
+       30
+      ],
+      [
+       13,
+       29
+      ],
+      [
+       13,
+       30
+      ],
+      [
+       14,
+       29
+      ],
+      [
+       14,
+       30
+      ],
+      [
+       15,
+       29
+      ],
+      [
+       15,
+       30
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": 100493,
+   "scene": 12008,
+   "eventType": 8,
+   "isrepeat": 0,
+   "condition": 321,
+   "op": "and",
+   "triggers": [
+    {
+     "type": "gridpos",
+     "cells": [
+      [
+       12,
+       8
+      ],
+      [
+       13,
+       8
+      ],
+      [
+       14,
+       8
+      ]
+     ]
+    },
+    {
+     "type": "pretask",
+     "task": 20003
+    }
+   ]
+  },
+  {
+   "id": 100494,
+   "scene": 12011,
+   "eventType": 8,
+   "isrepeat": 0,
+   "condition": 322,
+   "op": "and",
+   "triggers": [
+    {
+     "type": "gridpos",
+     "cells": [
+      [
+       15,
+       5
+      ],
+      [
+       15,
+       6
+      ],
+      [
+       15,
+       7
+      ],
+      [
+       16,
+       5
+      ],
+      [
+       16,
+       6
+      ],
+      [
+       16,
+       7
+      ],
+      [
+       17,
+       5
+      ],
+      [
+       17,
+       6
+      ],
+      [
+       17,
+       7
+      ]
+     ]
+    },
+    {
+     "type": "pretask",
+     "task": 20005
+    }
+   ]
+  },
+  {
+   "id": 100495,
+   "scene": 12018,
+   "eventType": 8,
+   "isrepeat": 0,
+   "condition": 323,
+   "op": "and",
+   "triggers": [
+    {
+     "type": "gridpos",
+     "cells": [
+      [
+       23,
+       28
+      ],
+      [
+       23,
+       29
+      ],
+      [
+       24,
+       28
+      ],
+      [
+       24,
+       29
+      ],
+      [
+       25,
+       28
+      ],
+      [
+       25,
+       29
+      ],
+      [
+       26,
+       28
+      ],
+      [
+       26,
+       29
+      ],
+      [
+       27,
+       28
+      ],
+      [
+       27,
+       29
+      ]
+     ]
+    },
+    {
+     "type": "pretask",
+     "task": 20006
+    }
+   ]
+  },
+  {
+   "id": 100496,
+   "scene": 12014,
+   "eventType": 8,
+   "isrepeat": 0,
+   "condition": 324,
+   "op": "and",
+   "triggers": [
+    {
+     "type": "gridpos",
+     "cells": [
+      [
+       13,
+       9
+      ],
+      [
+       13,
+       10
+      ],
+      [
+       13,
+       11
+      ],
+      [
+       13,
+       12
+      ]
+     ]
+    },
+    {
+     "type": "pretask",
+     "task": 20002
+    }
+   ]
+  },
+  {
+   "id": 100497,
+   "scene": 12016,
+   "eventType": 9,
+   "isrepeat": 0,
+   "condition": 325,
+   "op": "and",
+   "triggers": [
+    {
+     "type": "pretask",
+     "task": 20004
+    }
+   ]
+  },
+  {
+   "id": 100502,
+   "scene": 11004,
+   "eventType": 8,
+   "isrepeat": 1,
+   "condition": 329,
+   "op": "and",
+   "triggers": [
+    {
+     "type": "battleend",
+     "battle": 1124,
+     "expect": "Fail",
+     "timing": "AfterReturn"
+    }
+   ]
+  },
+  {
+   "id": 100509,
+   "scene": 11004,
+   "eventType": 8,
+   "isrepeat": 1,
+   "condition": 336,
+   "op": "and",
+   "triggers": [
+    {
+     "type": "battleend",
+     "battle": 1123,
+     "expect": "Fail",
+     "timing": "AfterReturn"
+    }
+   ]
+  },
+  {
+   "id": 100511,
+   "scene": 10033,
+   "eventType": 9,
+   "isrepeat": 0,
+   "condition": 338,
+   "op": "and",
+   "triggers": [
+    {
+     "type": "gridpos",
+     "cells": [
+      [
+       14,
+       10
+      ],
+      [
+       14,
+       11
+      ],
+      [
+       14,
+       12
+      ],
+      [
+       15,
+       10
+      ],
+      [
+       15,
+       11
+      ],
+      [
+       15,
+       12
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": 100546,
+   "scene": 15012,
+   "eventType": 8,
+   "isrepeat": 0,
+   "condition": 389,
+   "op": "and",
+   "triggers": [
+    {
+     "type": "battleend",
+     "battle": 1367,
+     "expect": "Success",
+     "timing": "AfterReturn"
+    }
+   ]
+  },
+  {
+   "id": 100588,
+   "scene": 60001,
+   "eventType": 9,
+   "isrepeat": 0,
+   "condition": 394,
+   "op": "and",
+   "triggers": [
+    {
+     "type": "battleend",
+     "battle": 7002,
+     "expect": "Success",
+     "timing": "AfterReturn"
+    }
+   ]
+  },
+  {
+   "id": 100589,
+   "scene": 60001,
+   "eventType": 9,
+   "isrepeat": 0,
+   "condition": 395,
+   "op": "and",
+   "triggers": [
+    {
+     "type": "battleend",
+     "battle": 7003,
+     "expect": "Success",
+     "timing": "AfterReturn"
+    }
+   ]
+  },
+  {
+   "id": 100591,
+   "scene": 60002,
+   "eventType": 9,
+   "isrepeat": 0,
+   "condition": 397,
+   "op": "and",
+   "triggers": [
+    {
+     "type": "battleend",
+     "battle": 7004,
+     "expect": "Success",
+     "timing": "AfterReturn"
+    }
+   ]
+  },
+  {
+   "id": 100596,
+   "scene": 60003,
+   "eventType": 9,
+   "isrepeat": 0,
+   "condition": 402,
+   "op": "and",
+   "triggers": [
+    {
+     "type": "battleend",
+     "battle": 7007,
+     "expect": "Success",
+     "timing": "AfterReturn"
+    }
+   ]
+  },
+  {
+   "id": 100597,
+   "scene": 60003,
+   "eventType": 9,
+   "isrepeat": 0,
+   "condition": 403,
+   "op": "and",
+   "triggers": [
+    {
+     "type": "battleend",
+     "battle": 7008,
+     "expect": "Success",
+     "timing": "AfterReturn"
+    }
+   ]
+  },
+  {
+   "id": 100600,
+   "scene": 60004,
+   "eventType": 9,
+   "isrepeat": 0,
+   "condition": 406,
+   "op": "and",
+   "triggers": [
+    {
+     "type": "battleend",
+     "battle": 7012,
+     "expect": "Success",
+     "timing": "AfterReturn"
+    }
+   ]
+  },
+  {
+   "id": 100630,
+   "scene": 10004,
+   "eventType": 9,
+   "isrepeat": 0,
+   "condition": 429,
+   "op": "and",
+   "triggers": [
+    {
+     "type": "gridpos",
+     "cells": [
+      [
+       16,
+       46
+      ],
+      [
+       17,
+       46
+      ],
+      [
+       18,
+       46
+      ],
+      [
+       19,
+       46
+      ]
+     ]
+    },
+    {
+     "type": "battleend",
+     "battle": 1186,
+     "expect": "Either",
+     "timing": "AfterReturn"
+    }
+   ]
+  },
+  {
+   "id": 100654,
+   "scene": 30006,
+   "eventType": 9,
+   "isrepeat": 0,
+   "condition": 456,
+   "op": "and",
+   "triggers": [
+    {
+     "type": "gridpos",
+     "cells": [
+      [
+       11,
+       23
+      ],
+      [
+       12,
+       23
+      ],
+      [
+       13,
+       23
+      ],
+      [
+       14,
+       23
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": 100655,
+   "scene": 30006,
+   "eventType": 9,
+   "isrepeat": 0,
+   "condition": 457,
+   "op": "and",
+   "triggers": [
+    {
+     "type": "gridpos",
+     "cells": [
+      [
+       15,
+       7
+      ],
+      [
+       15,
+       8
+      ],
+      [
+       16,
+       7
+      ],
+      [
+       16,
+       8
+      ],
+      [
+       17,
+       7
+      ],
+      [
+       17,
+       8
+      ]
+     ]
+    }
+   ]
+  }
+ ]
+}
