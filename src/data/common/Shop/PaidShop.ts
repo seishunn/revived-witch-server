@@ -46,22 +46,38 @@ export interface PackGood {
     reset: Reset;
     altBack: boolean;     // другой фон карточки (pictureId 1)
 }
-// Наряд в магазине нарядов (вкладка «New», магазин 6, shopclothepage.lua): goodId — ячейка из ccommoditclothes
-// (1…25; 10001+ игра считает «бесплатной выдачей за вознесение»), itemId в ответе — номер наряда (cskin)
+// goodId — ячейка из ccommoditclothes, itemId в ответе — номер наряда (cskin).
 export interface SkinGood { goodId: number; skinId: number; price: number }
 export const SKIN_SHOP = 6;
-export const SKIN_SLOTS = [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 22, 24, 25];
-// Наряды без картинок в файлах английской версии 0.2.2 (нет ни Live2D, ни рисунка — окно покупки пустое) — не продаём
-export const SKINS_WITHOUT_ART = [900311, 903011];
-const ShopSkinIds = (Object.values(require('../../excel/role/cskin.json').Data) as any[])
-    .filter(r => r.getwayID === 502627 && !SKINS_WITHOUT_ART.includes(Number(r.id))).map(r => Number(r.id));
-export interface PaidShopConfig { enabled: boolean; diamonds: DiamondGood[]; packs: PackGood[]; skins: SkinGood[]; nextPackGoodId?: number }
+const ORIGINAL_SKIN_SLOTS = [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 22, 24, 25];
+// В английском клиенте у этих записей отсутствует сам наряд, привязка к кукле или ресурс внешности.
+const UnavailableSkins = new Set([
+    900311, 903011, 903903, 905303, 909302, 909303, 909503, 909903, 910003,
+    910603, 910803, 911602, 911603, 911802, 911803, 912602, 912603, 913002,
+]);
+const ShopSkins = (Object.values(require('../../excel/role/cskin.json').Data) as any[])
+    .filter(r => Number(r.getwayID) > 0 && !UnavailableSkins.has(Number(r.id)));
+const ShopSkinIds = ShopSkins.map(r => Number(r.id));
+// Расширенные ячейки объявлены в клиентском патче recharge.ccommoditclothes.
+export const SKIN_SLOTS = [
+    ...ORIGINAL_SKIN_SLOTS,
+    ...Array.from({ length: Math.max(0, ShopSkinIds.length - ORIGINAL_SKIN_SLOTS.length) }, (_, i) => 31 + i),
+];
+interface SoulOffer { amount: number; price: number }
+export interface PaidShopConfig { enabled: boolean; diamonds: DiamondGood[]; soul: SoulOffer; packs: PackGood[]; skins: SkinGood[]; nextPackGoodId?: number }
+// shoprechargecellsoul.lua выводит количество в ячейках на 1–4 цифры.
+const MAX_SOUL_AMOUNT = 9999, MAX_SOUL_PRICE = 1e8;
+function ValidSoulOffer(offer: any): offer is SoulOffer {
+    return Number.isInteger(offer?.amount) && offer.amount >= 1 && offer.amount <= MAX_SOUL_AMOUNT &&
+        Number.isInteger(offer.price) && offer.price >= 0 && offer.price <= MAX_SOUL_PRICE;
+}
 
 const D = (goodId: number, diamonds: number, bonus: number, price: number, picture: number, name: number): DiamondGood =>
     ({ goodId, diamonds, bonus, price, firstDouble: true, picture, name });
 
 export const DefaultPaidShop: PaidShopConfig = {
     enabled: true,
+    soul: { amount: soulRate.soulNum, price: soulRate.diamondNum },
     diamonds: [
         D(401, 60, 0, 99, 11423, 1700001),
         D(402, 300, 30, 499, 11424, 1700002),
@@ -83,12 +99,13 @@ export const DefaultPaidShop: PaidShopConfig = {
         { goodId: 4605, shopId: 46, label: 31402, items: [[30077, 1]], price: 128, oldPrice: 200, limit: 1, reset: 'weekly', altBack: false },
         { goodId: 4606, shopId: 46, label: 31407, items: [[35018, 1000]], price: 30, oldPrice: 40, limit: 1, reset: 'weekly', altBack: false },
     ],
-    // наряды «Purchase in Shop»: в магазине 22 ячейки, нарядов 28 — первые 22, остальные можно поставить вместо на сайте
-    skins: SKIN_SLOTS.map((goodId, i) => ({ goodId, skinId: ShopSkinIds[i], price: 980 })).filter(g => g.skinId),
+    skins: ShopSkins.filter(r => r.getwayID === 502627).slice(0, ORIGINAL_SKIN_SLOTS.length)
+        .map((skin, i) => ({ goodId: ORIGINAL_SKIN_SLOTS[i], skinId: Number(skin.id), price: 980 })),
 };
 
 const clone = <T>(v: T): T => JSON.parse(JSON.stringify(v));
 export let Config: PaidShopConfig = Object.assign(clone(DefaultPaidShop), ReadSettings<PaidShopConfig>(FILE) || {});
+if (!ValidSoulOffer(Config.soul)) Config.soul = clone(DefaultPaidShop.soul);
 if (!Array.isArray(Config.skins)) Config.skins = clone(DefaultPaidShop.skins); // старый paidshop.json без нарядов
 Config.skins = Config.skins.filter(g => ShopSkinIds.includes(g.skinId)); // убираем наряды без картинок
 export const ShopSkinList = () => ShopSkinIds;
@@ -99,6 +116,8 @@ export function SellingSkins(): number[] { return Config.enabled ? Config.skins.
 const int = (v: any) => Number.isInteger(v);
 export function ValidatePaidShop(c: any): string | null {
     if (!c || typeof c !== 'object' || !Array.isArray(c.diamonds) || !Array.isArray(c.packs)) return 'Неверный формат';
+    if (c.soul !== undefined && !ValidSoulOffer(c.soul))
+        return 'Soul — количество от 1 до 9999, цена от 0 до 100 000 000 алмазов. Оба значения должны быть целыми числами.';
     const ids = new Set<number>();
     for (const [i, d] of c.diamonds.entries()) {
         const at = `Алмазы, строка ${i + 1}`;
@@ -127,21 +146,24 @@ export function ValidatePaidShop(c: any): string | null {
         const at = `Наряды, строка ${i + 1}`;
         if (!SKIN_SLOTS.includes(g.goodId) || slots.has(g.goodId)) return `${at}: неверная ячейка (не больше ${SKIN_SLOTS.length} нарядов)`;
         slots.add(g.goodId);
-        if (!ShopSkinIds.includes(g.skinId) || skins.has(g.skinId)) return `${at}: наряд не из магазина или повторяется`;
+        if (!ShopSkinIds.includes(g.skinId) || skins.has(g.skinId)) return `${at}: наряд недоступен в клиенте или повторяется`;
         skins.add(g.skinId);
         if (!int(g.price) || g.price < 0 || g.price > 1e8) return `${at}: цена — целое от 0`;
     }
     return null;
 }
-export function SavePaidShop(c: PaidShopConfig) {
-    Config = {
+export function SavePaidShop(c: Omit<PaidShopConfig, 'soul'> & { soul?: SoulOffer }) {
+    const { amount, price } = c.soul ?? Config.soul;
+    const next: PaidShopConfig = {
         enabled: !!c.enabled,
+        soul: { amount, price },
         diamonds: c.diamonds.map(d => ({ goodId: d.goodId, diamonds: d.diamonds, bonus: d.bonus, price: d.price, firstDouble: !!d.firstDouble, picture: Number(d.picture) || 11423, name: Number(d.name) || 1700001 })),
         packs: c.packs.map(p => ({ goodId: p.goodId, shopId: p.shopId, label: p.label, items: p.items.map(([a, b]) => [a, b] as [number, number]), price: p.price, oldPrice: p.oldPrice, limit: p.limit, reset: p.reset, altBack: !!p.altBack })),
         skins: c.skins.map(g => ({ goodId: g.goodId, skinId: g.skinId, price: g.price })),
         nextPackGoodId: Math.max(5001, Config.nextPackGoodId || 0, ...Config.packs.map(p => p.goodId + 1), ...c.packs.map(p => p.goodId + 1)),
     };
-    WriteSettings(FILE, Config);
+    WriteSettings(FILE, next);
+    Config = next;
 }
 export function ResetPaidShop() { SavePaidShop(clone(DefaultPaidShop)); }
 
@@ -237,12 +259,14 @@ export function SendShop(socket: any, shopId: number) {
             shopId, goods: [require('./HotDeals').CardInfo(user, 0), ...Config.diamonds.map((d, i) => DiamondInfo(user, d, i + 1))],
         }));
     } else if (shopId === SOUL_SHOP) {
+        const { amount, price } = Config.soul;
+        socket.soulOffer = { amount, price };
         socket.send(CmdID.shop.sgetshopinfo, require('../../def/shop/sgetshopinfo').default.Marshal({
             shopId, goods: [],
             rmtGoods: [Mix({
                 goodId: SOUL_GOOD, sortId: 1, itemId: [SOUL],
-                itemSum: [soulRate.soulNum, 0], // itembuy2dialog читает второй элемент даже без бонуса
-                moneyType: DIAMOND, price: soulRate.diamondNum, discountPrice: soulRate.diamondNum,
+                itemSum: [amount, 0], // itembuy2dialog читает второй элемент даже без бонуса
+                moneyType: DIAMOND, price, discountPrice: price,
                 pictureId: 12442, goodName: 1100064,
             })],
         }));
@@ -303,11 +327,18 @@ export async function BuyPack(socket: any, shopId: number, goods: [number, numbe
     const [goodId, count] = goods[0] || [0, 0];
     const { GetItemCount } = require('./ShopConfig');
     if (shopId === SOUL_SHOP) {
+        const { amount, price } = Config.soul;
+        const shown: SoulOffer | undefined = socket.soulOffer;
+        if (shown && (shown.amount !== amount || shown.price !== price)) {
+            reply(0);
+            SendShop(socket, shopId);
+            return;
+        }
         const valid = goods.length === 1 && goodId === SOUL_GOOD && count === 1 &&
-            GetItemCount(user, DIAMOND) >= soulRate.diamondNum && GetItemCount(user, SOUL) + soulRate.soulNum <= 0x7fffffff;
+            GetItemCount(user, DIAMOND) >= price && GetItemCount(user, SOUL) + amount <= 0x7fffffff;
         if (valid) {
-            await require('../Item/UseItem').default(socket, DIAMOND, soulRate.diamondNum);
-            await require('../Item/AddItem').default(socket, [[SOUL, soulRate.soulNum]]);
+            if (price > 0) await require('../Item/UseItem').default(socket, DIAMOND, price);
+            await require('../Item/AddItem').default(socket, [[SOUL, amount]]);
         }
         reply(valid ? 1 : 0);
         return;

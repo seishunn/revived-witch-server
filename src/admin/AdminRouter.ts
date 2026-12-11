@@ -133,7 +133,7 @@ router.post('/api/hot-deals/reset', (_req, res) => {
 const PACK_LABELS = [31059, 31060, 31061, 31111, 31112, 31072, 31073, 31074, 31075, 31076, 31077, 31078, 31079, 31080, 31081, 31082,
     31039, 31040, 31041, 31042, 31043, 31044, 31045, 31046, 31047, 31048, 31049, 31050, 31051, 31052, 31053, 31054, 31055, 31056, 31057, 31058,
     31399, 31400, 31401, 31402, 31407];
-// Наряды из магазина: номер, кукла, название (английские тексты из таблиц сервера)
+// Доступные наряды: название, кукла и штатный способ получения.
 let shopSkinsCache: any[] | null = null;
 function ShopSkinsView() {
     if (shopSkinsCache) return shopSkinsCache;
@@ -146,6 +146,7 @@ function ShopSkinsView() {
     const cfg = new Map<number, any>((Object.values(require('../data/excel/role/cskin.json').Data) as any[]).map(r => [Number(r.id), r]));
     return (shopSkinsCache = require('../data/common/Shop/PaidShop').ShopSkinList().map((id: number) => ({
         id, roleId: Number(cfg.get(id)?.roleid), name: (words.get(Number(cfg.get(id)?.skinNameTextID)) || '').replace(/<[^>]+>/g, '').trim() || `наряд ${id}`,
+        source: (words.get(Number(cfg.get(id)?.getwayID)) || '').replace(/<[^>]+>/g, '').trim(),
     })));
 }
 function PaidView() {
@@ -631,6 +632,7 @@ const CLIENT_PATCHES = [
     'logic/newbattle/utility/utility.lua',
     'logic/protocolhandler/protocol/notify/sallunlockfunc.lua',
     'logic/protocolhandler/protocol/chat/schangesubchannel.lua',
+    'data/exceldata/recharge/ccommoditclothes.lua',
 ];
 router.post(['/api/game-settings/run-speed/install', '/api/game-settings/client-patch/install'], async (_req, res) => {
     if (applying) return fail(res, 'уже идёт правка файлов игры, подождите');

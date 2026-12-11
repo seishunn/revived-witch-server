@@ -754,6 +754,14 @@ button:disabled { opacity: .5; cursor: default; }
     <div class="actions"><button class="btn" id="psAddDiamond">+ Добавить пакет</button></div>
   </div>
   <div class="card">
+    <h2>Обмен на Soul</h2>
+    <p class="hint">Карточка Soul во вкладке Top Up. Цена 0 делает обмен бесплатным.</p>
+    <div class="row" style="gap:12px">
+      <label class="field">Soul за покупку<input id="psSoulAmount" type="number" min="1" max="9999" step="1" required></label>
+      <label class="field">Цена в алмазах<input id="psSoulPrice" type="number" min="0" max="100000000" step="1" required></label>
+    </div>
+  </div>
+  <div class="card">
     <h2>Наборы</h2>
     <p class="hint">Нажмите на картинку набора, чтобы выбрать другой вид: от него зависят иконка, название и описание в игре. Нажмите на предмет, чтобы заменить его. Лимит -1 — без ограничений; сброс — когда лимит начинается заново (в 4:00). Скидку игра рисует значком с шагом 10% (−10%…−90%) — по отношению цены к старой цене.</p>
     <div class="packs" id="psPacks"></div>
@@ -761,9 +769,9 @@ button:disabled { opacity: .5; cursor: default; }
   </div>
   <div class="card">
     <h2>Магазин нарядов</h2>
-    <p class="hint">Вкладка «New» в магазине: наряды за алмазы. Нажмите на картинку, чтобы выбрать другой наряд. В игре 22 места, а нарядов «Purchase in Shop» — 28. Уже купленный наряд игроку не показывается. Наряды событий выдаются предметом-нарядом во вкладке «Игрок» (например, Dashing Sunglasses).</p>
+    <p class="hint">Вкладка «New» в игре. Здесь доступны все наряды, которые поддерживает клиент, включая событийные и наряды вознесения. Нажмите на картинку, чтобы выбрать наряд. Уже полученные игроком наряды скрываются. Для расширенного ассортимента установите патч клиента.</p>
     <div class="goods skins" id="psSkins"></div>
-    <div class="actions"><button class="btn" id="psAddSkin">+ Добавить наряд</button></div>
+    <div class="actions"><button class="btn" id="psAddSkin">+ Добавить наряд</button><button class="btn" id="psAddAllSkins">Добавить все по 980 алмазов</button></div>
   </div>
   <div class="card">
     <h2>Покупки игрока</h2>
@@ -1640,9 +1648,11 @@ const DIAMOND_PICS = [11423, 11424, 11425, 11426, 11702, 11703, 11704];
 const PACK_TABS = { 5: 'Limited (5)', 20: 'Monthly (20)', 46: 'Weekly Packs (46)' };
 const RESETS = { none: 'никогда', daily: 'каждый день', weekly: 'каждую неделю', monthly: 'каждый месяц' };
 let PS = null, PS_LABELS = [], PS_SKINS = [], PS_SLOTS = [];
-const skinLabel = s => `${s.name} — ${roleName(s.roleId)} (${s.id})`;
+const skinLabel = s => `${s.name} — ${roleName(s.roleId)}${s.source ? ' · ' + s.source : ''} (${s.id})`;
 function renderPaid() {
   $('#psEnabled').checked = !!PS.enabled;
+  $('#psSoulAmount').value = PS.soul.amount;
+  $('#psSoulPrice').value = PS.soul.price;
   $('#psDiamonds').innerHTML = PS.diamonds.map((d, i) => `
     <div class="good" data-d="${i}">
       <button class="icon" title="Убрать пакет" aria-label="Убрать пакет" data-ddel="${i}">✕</button>
@@ -1679,10 +1689,15 @@ function renderPaid() {
         </div>
       </div>
     </div>`; }).join('');
-  $('#psSkins').innerHTML = PS.skins.map((g, i) => { const k = PS_SKINS.find(x => x.id === g.skinId); return `
+  const listedSkins = new Set(PS.skins.map(g => g.skinId));
+  const availableSkins = PS_SKINS.filter(s => !listedSkins.has(s.id));
+  $('#psSkins').innerHTML = PS.skins.map((g, i) => {
+    const k = PS_SKINS.find(x => x.id === g.skinId);
+    const options = k ? [k, ...availableSkins] : availableSkins;
+    return `
     <div class="good" data-s="${i}">
       <button class="icon" title="Убрать наряд" aria-label="Убрать наряд" data-sdel="${i}">✕</button>
-      <div class="pic over">${picImg(ICONS.skins[g.skinId])}<select class="s-skin" aria-label="Наряд">${PS_SKINS.map(k => `<option value="${k.id}" ${k.id === g.skinId ? 'selected' : ''}>${esc(skinLabel(k))}</option>`).join('')}</select></div>
+      <div class="pic over">${picImg(ICONS.skins[g.skinId])}<select class="s-skin" aria-label="Наряд">${options.map(k => `<option value="${k.id}" ${k.id === g.skinId ? 'selected' : ''}>${esc(skinLabel(k))}</option>`).join('')}</select></div>
       <div class="ttl"><b>${esc(k?.name || g.skinId)}</b><small>${esc(CAT.roles[k?.roleId]?.name || '')}</small></div>
       <label class="field"><span>Цена ${itemImg(35001)}</span><input class="s-price" type="number" min="0" value="${g.price}"></label>
     </div>`; }).join('');
@@ -1691,7 +1706,7 @@ function renderPaid() {
     const box = el.closest('[data-p], [data-s], [data-d]'), key = ['p', 's', 'd'].find(k => k in box.dataset), cls = el.classList[0];
     readPaid(); renderPaid(); $(`[data-${key}="${box.dataset[key]}"] .${cls}`)?.focus({ preventScroll: true });
   });
-  $('#psAddSkin').disabled = PS.skins.length >= PS_SLOTS.length;
+  $('#psAddSkin').disabled = $('#psAddAllSkins').disabled = !availableSkins.length || PS.skins.length >= PS_SLOTS.length;
   document.querySelectorAll('#psPacks .p-alt-back').forEach(input => {
     input.onchange = () => input.closest('.pack').classList.toggle('gold-back', input.checked);
   });
@@ -1713,6 +1728,10 @@ function renderPaid() {
 function readPaid() {
   let error = null;
   PS.enabled = $('#psEnabled').checked;
+  const soulAmount = $('#psSoulAmount'), soulPrice = $('#psSoulPrice');
+  PS.soul = { amount: soulAmount.valueAsNumber, price: soulPrice.valueAsNumber };
+  if (!soulAmount.validity.valid || !soulPrice.validity.valid)
+    error = 'Укажите целые значения для обмена на Soul. Количество от 1 до 9999, цена от 0 до 100 000 000 алмазов.';
   PS.diamonds = [...document.querySelectorAll('[data-d]')].map(tr => {
     const old = PS.diamonds[+tr.dataset.d] || {};
     return { goodId: old.goodId || 0, diamonds: +tr.querySelector('.d-sum').value, bonus: +tr.querySelector('.d-bonus').value, price: +tr.querySelector('.d-price').value,
@@ -1730,13 +1749,17 @@ function readPaid() {
       price: +card.querySelector('.p-price').value, oldPrice: +card.querySelector('.p-old').value, limit: once ? 1 : +card.querySelector('.p-limit').value,
       reset: once ? 'none' : card.querySelector('.p-reset').value, altBack: card.querySelector('.p-alt-back').checked };
   });
-  PS.skins = [...document.querySelectorAll('[data-s]')].map(tr => ({ goodId: 0, skinId: +tr.querySelector('.s-skin').value, price: +tr.querySelector('.s-price').value }));
+  PS.skins = [...document.querySelectorAll('[data-s]')].map(tr => ({
+    goodId: PS.skins[+tr.dataset.s].goodId, skinId: +tr.querySelector('.s-skin').value, price: +tr.querySelector('.s-price').value,
+  }));
   const seen = new Set();
   for (const g of PS.skins) { if (seen.has(g.skinId) && !error) error = 'Наряд в магазине повторяется'; seen.add(g.skinId); }
   return error;
 }
 function renumberPaid() {
-  PS.skins.forEach((g, i) => g.goodId = PS_SLOTS[i]);
+  const usedSkinSlots = new Set(PS.skins.map(g => g.goodId));
+  const freeSkinSlots = PS_SLOTS.filter(id => !usedSkinSlots.has(id));
+  PS.skins.forEach(g => { if (!g.goodId) g.goodId = freeSkinSlots.shift(); });
   // Номера наборов остаются прежними: на них ссылается история покупок.
   const pics = [11423, 11424, 11425, 11426, 11702, 11703, 11704];
   PS.diamonds.forEach((d, i) => { d.goodId = 401 + i; if (!d.picture) d.picture = pics[Math.min(i, 6)]; });
@@ -1756,6 +1779,12 @@ $('#psAddSkin').onclick = () => {
   const free = PS_SKINS.find(k => !PS.skins.some(g => g.skinId === k.id));
   if (!free || PS.skins.length >= PS_SLOTS.length) return toast('Больше мест нет', true);
   PS.skins.push({ goodId: 0, skinId: free.id, price: 980 }); renderPaid();
+};
+$('#psAddAllSkins').onclick = () => {
+  readPaid();
+  const listed = new Set(PS.skins.map(g => g.skinId));
+  PS.skins.push(...PS_SKINS.filter(k => !listed.has(k.id)).map(k => ({ goodId: 0, skinId: k.id, price: 980 })));
+  renderPaid();
 };
 $('#psAddPack').onclick = () => { readPaid(); PS.packs.push({ goodId: 0, shopId: 5, label: PS_LABELS[0], items: [[35002, 100000]], price: 100, oldPrice: 0, limit: 1, reset: 'daily', altBack: false }); renderPaid(); };
 $('#psSave').onclick = async () => {

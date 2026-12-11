@@ -19,7 +19,7 @@
 
   python rwtext.py restore GAMEDATA ADB
       Возвращает оригинальный пакет (без перевода) на ПК и в эмулятор — с недостающими английскими текстами
-      из tools/clienttext и правками мирового чата.
+      из tools/clienttext и правками мирового чата и магазина нарядов.
 
   python rwtext.py clienttext GAMEDATA [ADB]
       Кладёт в стоящий сейчас пакет недостающие английские тексты из tools/clienttext (только пустые строки —
@@ -191,9 +191,10 @@ def apply_clienttext(src):
 
 
 CLIENTFIX = os.path.join(os.path.dirname(os.path.abspath(__file__)), "clientfix")
-CHAT_PATCHES = (
+RESTORE_PATCHES = (
     "logic/protocolhandler/protocol/notify/sallunlockfunc.lua",
     "logic/protocolhandler/protocol/chat/schangesubchannel.lua",
+    "data/exceldata/recharge/ccommoditclothes.lua",
 )
 
 
@@ -355,7 +356,7 @@ def cmd_restore(gamedata, adb):
     p = res_paths(gamedata)
     if os.path.exists(p["neko_orig"]):
         shutil.copy2(p["neko_orig"], p["neko"])
-    repack(p, p["neko"], lambda src: apply_clienttext(src) + apply_clientfix(src, CHAT_PATCHES))
+    repack(p, p["neko"], lambda src: apply_clienttext(src) + apply_clientfix(src, RESTORE_PATCHES))
     adb_replace(adb, [p["neko"], p["meta"]])
     print(json.dumps({"ok": True}))
 
