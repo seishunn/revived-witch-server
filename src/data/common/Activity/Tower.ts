@@ -106,7 +106,7 @@ interface TowerState {
     maxEver: number;                     // дальняя точка за всё время (автоисследование)
     got: number[];                       // полученные награды недели (cstairweekaward id)
     lastRewards: [number, number][];     // награда последнего участка (окно после босса)
-    battle: { point: number; index: number; battleId: number } | null;
+    battle: { point: number; index: number; battleId: number; roles?: [number, number][] } | null;
     initial: number[][];                 // благословения на выбор в начале недели (по 3)
     initialDone: number;
     last: { passed: number; group: number } | null;  // прошлая неделя — для выбора точки старта
@@ -346,8 +346,14 @@ export async function ChooseEvent(socket: any, pointId: number, index: number, c
     if (!p || p.id !== Number(pointId)) return deny(`сейчас точка ${p?.id}`);
     const type = p.types[index], id = p.ids[index];
     if (type === undefined) return deny('нет такого события');
+    if (s.battle && (s.battle.point !== p.id || s.battle.index !== index)) return deny('бой уже начат');
     const world = World(s);
     if (type === EV.NORMAL || type === EV.ELITE || type === EV.BOSS) {
+        if (!TeamRoles(user).some(role => Hp(s, role) > 0)) {
+            s.battle = null;
+            s.phase = 'retreat';
+            return SendChoose(socket, s, index, p.id, -1, []);
+        }
         s.battle = { point: p.id, index, battleId: id };
         console.log(`[Tower] точка ${p.id}: бой ${id}`);
         const CBattleStart = require('../../def/battle/cbattlestart').default;
@@ -394,17 +400,27 @@ export function BattleOf(user: any, pointId: number) {
 // здоровье кукол в бою — % из режима
 export function ApplyHp(user: any, left: [number, any][]) {
     const s = GetState(user);
-    for (const [, f] of left) {
+    const alive = new Map(left.filter(([, fighter]) => Hp(s, Number(fighter.id)) > 0));
+    for (const slot of [1, 2, 3]) {
+        const reserve = alive.get(slot + 3);
+        if (!alive.has(slot) && reserve) {
+            alive.set(slot, reserve);
+            alive.delete(slot + 3);
+        }
+    }
+    const roster = [...alive].sort(([a], [b]) => a - b);
+    if (s.battle) s.battle.roles = roster.map(([slot, fighter]) => [slot, Number(fighter.id)]);
+    for (const [, f] of roster) {
         const pct = Hp(s, Number(f?.id));
-        if (pct >= 100 || !Array.isArray(f?.attrs)) continue;
+        if (!Array.isArray(f?.attrs)) continue;
         const attrs = f.attrs.map((a: any) => [a[0], a[1]]);
         const max = Number(attrs.find((a: any) => Number(a[0]) === 20)?.[1]) || 0;
         const i = attrs.findIndex((a: any) => Number(a[0]) === 10);
-        const v = Math.max(pct > 0 ? 1 : 0, Math.floor(max * pct / 100));
+        const v = Math.max(1, Math.floor(max * pct / 100));
         if (i >= 0) attrs[i][1] = v; else attrs.push([10, v]);
         f.attrs = attrs;
     }
-    return left;
+    return roster;
 }
 export function BattleBuffs(user: any) {
     const s = GetState(user);
@@ -416,8 +432,9 @@ export function BattleEnd(socket: any, pointId: number, won: boolean, statuses: 
     const b = s.battle;
     if (!b || b.point !== Number(pointId)) { console.log(`[Tower] конец боя ${pointId} — боя не ждали`); return; }
     s.battle = null;
+    const roles = b.roles ?? lineup?.roles ?? [];
     for (const [key, st] of statuses || []) {
-        const roleId = Number((lineup?.roles || []).find(([k]: any) => Number(k) === Number(key))?.[1]) || 0;
+        const roleId = Number(roles.find(([k]: [number, number]) => Number(k) === Number(key))?.[1]) || 0;
         if (!roleId) continue;
         const hp = Math.max(0, Math.min(100, Math.floor(Number(st?.leftHp) || 0)));
         if (hp >= 100) delete s.hp[roleId]; else s.hp[roleId] = hp;
