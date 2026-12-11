@@ -14,10 +14,13 @@
 import { CmdID } from '../../CmdID';
 import { ReadSettings, WriteSettings } from '../../../admin/SettingsFile';
 import FirstRechargeReward from '../../excel/welfare/cfirstrechargereward.json';
+import SoulExchange from '../../excel/item/csoulexchange.json';
 
 const FILE = 'paidshop.json';
 export const DIAMOND = 35001;
 export const DIAMOND_SHOP = 4;
+const SOUL_SHOP = 19, SOUL = 35008, SOUL_GOOD = 1901;
+const soulRate = SoulExchange.Data.find(row => row.id === 1)!;
 export const PACK_SHOPS = [5, 20, 46];          // Limited / Monthly / Weekly
 const GOOD_NORMAL = 11, GOOD_FIRST_DOUBLE = 12;
 const MSG_NO_REWARD = 100238;                    // «сначала пополните»
@@ -52,7 +55,7 @@ export const SKIN_SLOTS = [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16
 export const SKINS_WITHOUT_ART = [900311, 903011];
 const ShopSkinIds = (Object.values(require('../../excel/role/cskin.json').Data) as any[])
     .filter(r => r.getwayID === 502627 && !SKINS_WITHOUT_ART.includes(Number(r.id))).map(r => Number(r.id));
-export interface PaidShopConfig { enabled: boolean; diamonds: DiamondGood[]; packs: PackGood[]; skins: SkinGood[] }
+export interface PaidShopConfig { enabled: boolean; diamonds: DiamondGood[]; packs: PackGood[]; skins: SkinGood[]; nextPackGoodId?: number }
 
 const D = (goodId: number, diamonds: number, bonus: number, price: number, picture: number, name: number): DiamondGood =>
     ({ goodId, diamonds, bonus, price, firstDouble: true, picture, name });
@@ -74,7 +77,11 @@ export const DefaultPaidShop: PaidShopConfig = {
         { goodId: 2002, shopId: 20, label: 31078, items: [[75002, 10], [75005, 10], [75008, 10], [75011, 10], [75014, 10], [75017, 10]], price: 980, oldPrice: 1480, limit: 1, reset: 'monthly', altBack: false },
         { goodId: 2003, shopId: 20, label: 31079, items: [[74000, 20], [74001, 10], [74002, 5]], price: 680, oldPrice: 980, limit: 1, reset: 'monthly', altBack: false },
         { goodId: 2004, shopId: 20, label: 31081, items: [[35018, 5000]], price: 300, oldPrice: 0, limit: 1, reset: 'monthly', altBack: false },
-        { goodId: 4601, shopId: 46, label: 31039, items: [[35002, 300000], [75001, 5], [75004, 5], [75007, 5]], price: 200, oldPrice: 300, limit: 1, reset: 'weekly', altBack: false },
+        { goodId: 4602, shopId: 46, label: 31399, items: [[35008, 100], [31038, 1]], price: 0, oldPrice: 0, limit: 1, reset: 'weekly', altBack: false },
+        { goodId: 4603, shopId: 46, label: 31400, items: [[30076, 1], [31038, 1]], price: 6, oldPrice: 30, limit: 1, reset: 'weekly', altBack: false },
+        { goodId: 4604, shopId: 46, label: 31401, items: [[30077, 1]], price: 68, oldPrice: 200, limit: 1, reset: 'weekly', altBack: false },
+        { goodId: 4605, shopId: 46, label: 31402, items: [[30077, 1]], price: 128, oldPrice: 200, limit: 1, reset: 'weekly', altBack: false },
+        { goodId: 4606, shopId: 46, label: 31407, items: [[35018, 1000]], price: 30, oldPrice: 40, limit: 1, reset: 'weekly', altBack: false },
     ],
     // наряды «Purchase in Shop»: в магазине 22 ячейки, нарядов 28 — первые 22, остальные можно поставить вместо на сайте
     skins: SKIN_SLOTS.map((goodId, i) => ({ goodId, skinId: ShopSkinIds[i], price: 980 })).filter(g => g.skinId),
@@ -132,6 +139,7 @@ export function SavePaidShop(c: PaidShopConfig) {
         diamonds: c.diamonds.map(d => ({ goodId: d.goodId, diamonds: d.diamonds, bonus: d.bonus, price: d.price, firstDouble: !!d.firstDouble, picture: Number(d.picture) || 11423, name: Number(d.name) || 1700001 })),
         packs: c.packs.map(p => ({ goodId: p.goodId, shopId: p.shopId, label: p.label, items: p.items.map(([a, b]) => [a, b] as [number, number]), price: p.price, oldPrice: p.oldPrice, limit: p.limit, reset: p.reset, altBack: !!p.altBack })),
         skins: c.skins.map(g => ({ goodId: g.goodId, skinId: g.skinId, price: g.price })),
+        nextPackGoodId: Math.max(5001, Config.nextPackGoodId || 0, ...Config.packs.map(p => p.goodId + 1), ...c.packs.map(p => p.goodId + 1)),
     };
     WriteSettings(FILE, Config);
 }
@@ -158,7 +166,8 @@ export function Period(reset: Reset, now = new Date()): string {
 }
 function PackBought(user: any, p: PackGood): number {
     const rec = State(user).packs[p.goodId];
-    return rec && rec.period === Period(p.reset) ? Number(rec.count) || 0 : 0;
+    const once = p.limit === 1 && p.reset === 'none';
+    return rec && (once || rec.period === Period(p.reset)) ? Number(rec.count) || 0 : 0;
 }
 function PackRemain(user: any, p: PackGood) { return p.limit < 0 ? -1 : Math.max(0, p.limit - PackBought(user, p)); }
 // Сколько осталось до сброса лимита (мс) — игра показывает это на карточке как «осталось …» (BM_Shop:GetRemainTimeStr)
@@ -190,8 +199,8 @@ function DiamondInfo(user: any, d: DiamondGood, sortId: number) {
 }
 function PackInfo(user: any, p: PackGood, sortId: number) {
     // скидка в «折»: 1..9 — цена составляет 10..90% старой (картинки «-90%»…«-10%», BM_Shop:GetDiscountAsset); -1 — без скидки
-    const tenth = p.oldPrice > p.price ? Math.min(9, Math.max(1, Math.round((p.price / p.oldPrice) * 10))) : -1;
-    const discount = tenth > 0 && Math.round((p.price / p.oldPrice) * 10) < 10 ? tenth : -1;
+    const discountTenths = p.oldPrice > p.price ? Math.round((p.oldPrice - p.price) * 10 / p.oldPrice) : 0;
+    const discount = p.price > 0 && discountTenths > 0 ? Math.max(1, 10 - discountTenths) : -1;
     return Mix({
         goodId: p.goodId, sortId, giftId: p.label, goodName: p.label,
         itemId: p.items.map(i => i[0]), itemSum: p.items.map(i => i[1]),
@@ -204,10 +213,10 @@ function PackInfo(user: any, p: PackGood, sortId: number) {
 // Вкладки для sopenshop (только включённые и непустые)
 export function OpenShopEntries() {
     if (!Config.enabled) return [];
-    const ids = [DIAMOND_SHOP, ...PACK_SHOPS.filter(s => Config.packs.some(p => p.shopId === s)), ...(Config.skins.length ? [SKIN_SHOP] : [])];
-    return ids.map(shopId => ({ shopId, shopType: shopId === DIAMOND_SHOP ? 2 : shopId === SKIN_SHOP ? 4 : 3, moneyType: String(DIAMOND), openType: 0, openTime: 0n, closeTime: 0n, closeTimeShow: 0n }));
+    const ids = [DIAMOND_SHOP, SOUL_SHOP, ...PACK_SHOPS.filter(s => Config.packs.some(p => p.shopId === s)), ...(Config.skins.length ? [SKIN_SHOP] : [])];
+    return ids.map(shopId => ({ shopId, shopType: shopId === DIAMOND_SHOP || shopId === SOUL_SHOP ? 2 : shopId === SKIN_SHOP ? 4 : 3, moneyType: String(DIAMOND), openType: 0, openTime: 0n, closeTime: 0n, closeTimeShow: 0n }));
 }
-export function IsPaidShop(shopId: number) { return Config.enabled && (shopId === DIAMOND_SHOP || shopId === SKIN_SHOP || PACK_SHOPS.includes(shopId)); }
+export function IsPaidShop(shopId: number) { return Config.enabled && (shopId === DIAMOND_SHOP || shopId === SOUL_SHOP || shopId === SKIN_SHOP || PACK_SHOPS.includes(shopId)); }
 
 export function HasAvailableGood(user: any, shopId: number, goodId: number): boolean {
     if (!IsPaidShop(shopId)) return false;
@@ -226,6 +235,16 @@ export function SendShop(socket: any, shopId: number) {
         socket.send(CmdID.shop.sopendiamondshop, require('../../def/shop/sopendiamondshop').default.Marshal({
             // Monthly Card — первой карточкой (Shop/HotDeals.ts)
             shopId, goods: [require('./HotDeals').CardInfo(user, 0), ...Config.diamonds.map((d, i) => DiamondInfo(user, d, i + 1))],
+        }));
+    } else if (shopId === SOUL_SHOP) {
+        socket.send(CmdID.shop.sgetshopinfo, require('../../def/shop/sgetshopinfo').default.Marshal({
+            shopId, goods: [],
+            rmtGoods: [Mix({
+                goodId: SOUL_GOOD, sortId: 1, itemId: [SOUL],
+                itemSum: [soulRate.soulNum, 0], // itembuy2dialog читает второй элемент даже без бонуса
+                moneyType: DIAMOND, price: soulRate.diamondNum, discountPrice: soulRate.diamondNum,
+                pictureId: 12442, goodName: 1100064,
+            })],
         }));
     } else if (shopId === SKIN_SHOP) {
         socket.send(CmdID.shop.sgetshopinfo, require('../../def/shop/sgetshopinfo').default.Marshal({
@@ -282,8 +301,18 @@ export async function BuyPack(socket: any, shopId: number, goods: [number, numbe
         socket.send(CmdID.notify.scancelloading, SCancelLoading.Marshal({ protocolType: CmdID.shop.cbuyshopgood }));
     };
     const [goodId, count] = goods[0] || [0, 0];
-    const p = Config.packs.find(x => x.goodId === goodId && x.shopId === shopId);
     const { GetItemCount } = require('./ShopConfig');
+    if (shopId === SOUL_SHOP) {
+        const valid = goods.length === 1 && goodId === SOUL_GOOD && count === 1 &&
+            GetItemCount(user, DIAMOND) >= soulRate.diamondNum && GetItemCount(user, SOUL) + soulRate.soulNum <= 0x7fffffff;
+        if (valid) {
+            await require('../Item/UseItem').default(socket, DIAMOND, soulRate.diamondNum);
+            await require('../Item/AddItem').default(socket, [[SOUL, soulRate.soulNum]]);
+        }
+        reply(valid ? 1 : 0);
+        return;
+    }
+    const p = Config.packs.find(x => x.goodId === goodId && x.shopId === shopId);
     const remain = p ? PackRemain(user, p) : 0;
     if (!p || goods.length !== 1 || count < 1 || (remain >= 0 && count > remain) || GetItemCount(user, DIAMOND) < p.price * count) {
         console.log(`[Платный магазин] набор отклонён: магазин ${shopId}, ${JSON.stringify(goods)}`);

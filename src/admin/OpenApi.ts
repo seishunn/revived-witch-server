@@ -52,7 +52,7 @@ export const OpenApi = {
         },
 
         '/api/shop': {
-            get: { tags: ['Магазин'], summary: 'Товары и цены', responses: { 200: ok({ shops: ref('Shops'), defaults: ref('Shops') }) } },
+            get: { tags: ['Магазин'], summary: 'Товары и цены', responses: { 200: ok({ shops: ref('Shops'), defaults: ref('Shops'), headerCurrencies: { type: 'array', items: { type: 'integer' } } }) } },
             put: {
                 tags: ['Магазин'], summary: 'Сохранить товары и цены',
                 requestBody: body({ type: 'object', required: ['shops'], properties: { shops: ref('Shops') } }),
@@ -261,11 +261,15 @@ export const OpenApi = {
                     moneyType: { type: 'integer', description: 'валюта: 35001 алмазы, 35002 мана, 35011/35012 лепестки' },
                     price: { type: 'integer' },
                     limit: { type: 'integer', description: '-1 — без ограничений' },
+                    expiresAt: { type: 'integer', description: 'Конец продажи, Unix в миллисекундах. Без поля товар продаётся бессрочно.' },
                 },
             },
             Shops: {
                 type: 'object', description: 'номер магазина (7 — за ману, 8 — за алмазы) → товары',
-                additionalProperties: { type: 'object', properties: { goods: { type: 'array', items: ref('Good') } } },
+                additionalProperties: { type: 'object', properties: {
+                    moneyType: { type: 'string', description: 'ID валют в шапке через точку с запятой. Пустая строка скрывает валюты.', example: '35011' },
+                    goods: { type: 'array', items: ref('Good') },
+                } },
             },
             Gacha: {
                 type: 'object',

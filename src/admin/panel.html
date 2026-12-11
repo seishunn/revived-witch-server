@@ -431,6 +431,12 @@ button:disabled { opacity: .5; cursor: default; }
 .duo, .duo > div { display: contents; }
 /* витрина магазина */
 .goods { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 160px), 1fr)); gap: 12px; }
+#shopCards .goods { grid-template-columns: repeat(auto-fill, minmax(min(100%, 210px), 1fr)); }
+#shopCards .g-expires { min-width: 0; width: 100%; }
+.shop-wallet { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin: 12px 0 16px; }
+.shop-wallet .btn { display: inline-flex; align-items: center; gap: 6px; }
+.shop-wallet img { width: 20px; height: 20px; object-fit: contain; }
+.shop-wallet select { max-width: 100%; }
 .good, .pack { position: relative; background: var(--chip); border-radius: 12px; padding: 12px; min-width: 0; }
 .good { display: flex; flex-direction: column; gap: 10px; }
 .good > .icon, .pack > .icon { position: absolute; top: 0; right: 0; z-index: 2; background: var(--panel-solid); color: var(--muted); }
@@ -460,11 +466,13 @@ button:disabled { opacity: .5; cursor: default; }
 .packs { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 430px), 1fr)); gap: 12px; }
 .pack { display: grid; grid-template-columns: 128px minmax(0, 1fr); gap: 14px; align-content: start; }
 .pack .pic { align-self: start; padding: 8px 0; } .pack .pic > img { width: 112px; height: 112px; object-fit: contain; }
+.pack.gold-back .pic { background: linear-gradient(150deg, #563a18, #9b722d 65%, #d5af5d); box-shadow: inset 0 0 0 1px #d5af5d; }
 .pack .off { position: absolute; left: 0; top: 0; background: #e0001b; color: #fff; font-weight: 700; font-size: 13px; padding: 2px 7px; pointer-events: none; }
 .pack h3 { margin: 0 34px 8px 0; } .pack-items { display: grid; gap: 6px; margin-bottom: 10px; }
 .pi-row { display: grid; grid-template-columns: minmax(0, 1fr) 100px 30px; gap: 6px; align-items: center; font-size: 14px; }
 .pack-set { grid-column: 1 / -1; display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 10px; align-items: end; }
 .pack-set .field { grid-column: span 2; } .pack-set .field:nth-child(3), .pack-set .field:nth-child(5) { grid-column: span 3; order: 1; }
+.pack-set .pack-options { grid-column: 1 / -1; order: 2; display: flex; flex-wrap: wrap; gap: 8px 20px; }
 @media (max-width: 500px) { .pack { grid-template-columns: minmax(0, 1fr); } .pi-row { grid-template-columns: minmax(0, 1fr) 80px 30px; } }
 .chip > img { width: 20px; height: 20px; object-fit: contain; vertical-align: -5px; margin-right: 3px; }
 .ev-layout { display: grid; grid-template-columns: minmax(0, 1fr) 360px; gap: 16px; align-items: start; }
@@ -713,11 +721,23 @@ button:disabled { opacity: .5; cursor: default; }
 
 <!-- ================= МАГАЗИН ================= -->
 <section id="shop" class="active">
-  <div class="page-head"><div class="grow"><h1>Магазин</h1><p>Что продаётся во вкладке «Supplies» и почём. Изменения сразу действуют в игре — закройте и снова откройте магазин.</p></div></div>
+  <div class="page-head"><div class="grow"><h1>Магазин</h1><p>После сохранения закройте и снова откройте магазин в игре.</p></div></div>
+  <div>
+    <div class="card">
+      <h2>Hot Deals</h2>
+      <label class="field">Цена Monthly Card, центы<input type="number" id="hdCardPrice" min="0" max="100000000"></label>
+      <p class="hint">Длительность и состав Monthly Card заданы в клиенте. Лимиты Daily Pack обновляются в 4:00.</p>
+      <div class="packs" id="hdPacks" style="margin-top:14px"></div>
+    </div>
+    <div class="savebar">
+      <button class="btn primary" id="hdSave">Сохранить Hot Deals</button>
+      <button class="btn danger" id="hdReset">Вернуть как было</button>
+    </div>
+  </div>
   <div><!-- обёртки — чтобы каждая панель сохранения прилипала только у своего магазина -->
   <div id="shopCards"></div>
   <div class="savebar">
-    <button class="btn primary" id="shopSave">Сохранить магазин</button>
+    <button class="btn primary" id="shopSave">Сохранить Supplies и Trials</button>
     <button class="btn danger" id="shopReset">Вернуть как было</button>
   </div>
   </div>
@@ -1304,6 +1324,7 @@ button:disabled { opacity: .5; cursor: default; }
 </section>
 
 <datalist id="itemList"></datalist>
+<datalist id="furnitureItemList"></datalist>
 </main>
 <div id="toast"></div>
 
@@ -1329,7 +1350,7 @@ const picImg = pic => pic ? `<img src="/admin/img/items/${pic}.webp" alt="" load
 const itemImg = id => picImg(ICONS.items[id]);
 // товар: картинка с названием; по нажатию — поле поиска
 const ipFace = id => `${itemImg(id)}<span>${esc(CAT.items[id]?.name || 'Выберите предмет')}</span>`;
-const itemPick = (cls, id) => `<div class="ipick${CAT.items[id] ? '' : ' edit'}"><button type="button" class="ip-btn" title="Заменить">${ipFace(id)}</button><input class="${cls}" list="itemList" value="${id ? esc(itemName(id)) : ''}" placeholder="Название предмета…" aria-label="Предмет"></div>`;
+const itemPick = (cls, id, list = 'itemList') => `<div class="ipick${CAT.items[id] ? '' : ' edit'}"><button type="button" class="ip-btn" title="Заменить">${ipFace(id)}</button><input class="${cls}" list="${list}" value="${id ? esc(itemName(id)) : ''}" placeholder="Название предмета…" aria-label="Предмет"></div>`;
 document.addEventListener('click', e => {
   const btn = e.target.closest('.ip-btn'); if (!btn) return;
   const box = btn.parentElement, inp = box.querySelector('input'); box.classList.add('edit'); inp.focus(); inp.select();
@@ -1417,32 +1438,85 @@ function parseItem(v) {
 }
 
 // ---------- магазин ----------
-const SHOP_NAMES = { 7: 'White Petal — за ману', 8: 'Golden Petal — за алмазы' };
-let SHOPS = {};
+const SHOP_NAMES = { 7: 'White Petal', 8: 'Golden Petal', 9: 'Friendship Point',
+  13: 'Furniture', 24: 'Guild Shop', 16: 'Doll Equipment', 17: 'Chronospace Breach', 25: 'Unique Equipment' };
+let SHOPS = {}, SHOP_HEADER_CURRENCIES = [];
+function isTrialChest(sid, id) { return Number(sid) === 16 && id > 1000 && id < 2000; }
+function shopExpiryInput(time) {
+  if (!time) return '';
+  const date = new Date(time);
+  return new Date(time - date.getTimezoneOffset() * 60000).toISOString().slice(0, 16);
+}
 function renderShop() {
-  $('#shopCards').innerHTML = Object.entries(SHOPS).map(([sid, shop]) => `
-    <div class="card" data-shop="${sid}">
-      <h2>${esc(SHOP_NAMES[sid] || 'Магазин ' + sid)}</h2>
-      <p class="hint">Вкладка «Supplies» в магазине игры. Нажмите на товар, чтобы заменить его.</p>
-      <div class="goods">${shop.goods.map((g, i) => `
+  const furnitureOpen = $('#shopCards details[data-shop="13"]')?.open;
+  $('#shopCards').innerHTML = Object.entries(SHOPS).sort(([, a], [, b]) => a.shopType - b.shopType).map(([sid, shop]) => {
+    const furniture = sid === '13';
+    const wallet = shop.moneyType ? shop.moneyType.split(';').map(Number) : [];
+    const group = shop.shopType === 7 ? 'Trials' : 'Supplies';
+    const currencies = [...new Set([...CURRENCIES, 35009, ...wallet].filter(id => id !== 35003))];
+    const currencyName = id => esc(CAT.items[id]?.name || id);
+    return `
+    ${furniture ? `<details class="card" data-shop="${sid}" ${furnitureOpen ? 'open' : ''}><summary><b>${group} · Furniture</b></summary>`
+      : `<div class="card" data-shop="${sid}"><h2>${group} · ${esc(SHOP_NAMES[sid] || sid)}</h2>`}
+      <p class="hint">${furniture ? 'Мебель продаётся по одной штуке за Furniture Coin. Цены и запас используются и в магазине домика ведьмы.'
+        : 'Остаток считается на аккаунт. Значение −1 даёт «99+». Пустой срок означает бессрочную продажу.'}</p>
+      <div class="shop-wallet">
+        <b>Валюты в шапке</b>
+        ${wallet.map(id => `<button class="btn" type="button" data-wallet-remove="${id}" aria-label="Убрать ${currencyName(id)} из шапки">${itemImg(id)}${currencyName(id)} ×</button>`).join('')}
+        <select class="g-wallet-add" aria-label="Добавить валюту в шапку">
+          <option value="">Добавить валюту</option>
+          ${SHOP_HEADER_CURRENCIES.filter(id => !wallet.includes(id)).map(id => `<option value="${id}">${currencyName(id)}</option>`).join('')}
+        </select>
+      </div>
+      <div class="goods">${shop.goods.map((g, i) => {
+        const chest = isTrialChest(sid, g.goodId);
+        return `
         <div class="good" data-i="${i}">
           <button class="icon" title="Убрать товар" aria-label="Убрать товар" data-del="${i}">✕</button>
-          ${itemPick('g-item', g.itemId)}
-          <label class="field">Сколько<input class="g-sum" type="number" min="1" value="${g.itemSum}"></label>
+          ${chest ? `<div class="ttl">${itemImg(g.itemId)}<b>${currencyName(g.itemId)}</b></div>` : itemPick('g-item', g.itemId, furniture ? 'furnitureItemList' : 'itemList')}
+          <label class="field">Сколько<input class="g-sum" type="number" min="1" value="${g.itemSum}" ${chest || furniture ? 'disabled' : ''}></label>
           <div class="price"><label class="field">Цена<input class="g-price" type="number" min="0" value="${g.price}"></label>
-            <label class="money" title="Валюта">${itemImg(g.moneyType)}<select class="g-money" aria-label="Валюта">${CURRENCIES.filter(c => c !== 35003).map(c => `<option value="${c}" ${c === g.moneyType ? 'selected' : ''}>${esc(CAT.items[c]?.name || c)}</option>`).join('')}</select></label></div>
-        </div>`).join('')}
+            <label class="money" title="Валюта">${itemImg(g.moneyType)}<select class="g-money" aria-label="Валюта" ${furniture ? 'disabled' : ''}>${[...new Set([...currencies, g.moneyType])].map(c => `<option value="${c}" ${c === g.moneyType ? 'selected' : ''}>${currencyName(c)}</option>`).join('')}</select></label></div>
+          <label class="field">Остаток на аккаунт<input class="g-limit" type="number" min="${furniture ? 0 : -1}" max="2147483647" value="${g.limit}"></label>
+          ${furniture ? '' : `<label class="field">Сброс остатка<select class="g-reset">
+            <option value="">Никогда</option><option value="weekly" ${g.reset === 'weekly' ? 'selected' : ''}>Раз в неделю</option><option value="monthly" ${g.reset === 'monthly' ? 'selected' : ''}>Раз в месяц</option>
+          </select></label>
+          <label class="field">Продавать до<input class="g-expires" type="datetime-local" value="${shopExpiryInput(g.expiresAt)}"></label>
+          <button class="btn g-15days" type="button">15 дней</button>`}
+        </div>`; }).join('')}
       </div>
       <div class="actions"><button class="btn" data-add="${sid}">+ Добавить товар</button></div>
-    </div>`).join('');
+    ${furniture ? '</details>' : '</div>'}`; }).join('');
+  document.querySelectorAll('#shopCards .g-wallet-add').forEach(select => {
+    select.onchange = () => {
+      if (!select.value) return;
+      readShop();
+      const shop = SHOPS[select.closest('[data-shop]').dataset.shop];
+      shop.moneyType = [shop.moneyType, select.value].filter(Boolean).join(';');
+      renderShop();
+    };
+  });
+  document.querySelectorAll('#shopCards [data-wallet-remove]').forEach(button => {
+    button.onclick = () => {
+      readShop();
+      const shop = SHOPS[button.closest('[data-shop]').dataset.shop];
+      shop.moneyType = shop.moneyType.split(';').filter(id => id !== button.dataset.walletRemove).join(';');
+      renderShop();
+    };
+  });
   document.querySelectorAll('[data-del]').forEach(b => b.onclick = () => {
     readShop(); const sid = b.closest('[data-shop]').dataset.shop;
     SHOPS[sid].goods.splice(+b.dataset.del, 1); renderShop();
   });
   document.querySelectorAll('[data-add]').forEach(b => b.onclick = () => {
     readShop(); const sid = b.dataset.add;
-    SHOPS[sid].goods.push({ goodId: 0, itemId: 35002, itemSum: 1000, moneyType: sid === '8' ? 35001 : 35002, price: 100, limit: -1 });
+    const currency = {7:35011, 8:35012, 9:35009, 13:35018, 16:35021, 17:35023, 24:35004, 25:35026}[sid];
+    const furniture = sid === '13';
+    SHOPS[sid].goods.push({ goodId: 0, itemId: furniture ? 0 : 35002, itemSum: furniture ? 1 : 1000, moneyType: currency ?? 35002, price: 100, limit: furniture ? 10 : -1 });
     renderShop();
+  });
+  document.querySelectorAll('#shopCards .g-15days').forEach(button => {
+    button.onclick = () => { button.closest('.good').querySelector('.g-expires').value = shopExpiryInput(Date.now() + 15 * 86400000); };
   });
 }
 function readShop() {
@@ -1451,17 +1525,39 @@ function readShop() {
     const sid = card.dataset.shop;
     SHOPS[sid].goods = [...card.querySelectorAll('.good')].map((tr, i) => {
       const old = SHOPS[sid].goods[+tr.dataset.i] || {};
-      const itemId = parseItem(tr.querySelector('.g-item').value);
-      if (!itemId && !error) error = `${SHOP_NAMES[sid] || 'Магазин ' + sid}, товар ${i + 1}: выберите предмет из списка`;
-      return { goodId: old.goodId || 0, itemId: itemId || 0, itemSum: +tr.querySelector('.g-sum').value, moneyType: +tr.querySelector('.g-money').value, price: +tr.querySelector('.g-price').value, limit: -1 };
+      const itemId = isTrialChest(sid, old.goodId) ? old.itemId : parseItem(tr.querySelector('.g-item').value);
+      const expiry = tr.querySelector('.g-expires')?.value;
+      const expiresAt = expiry ? (expiry === shopExpiryInput(old.expiresAt) ? old.expiresAt : new Date(expiry).getTime()) : undefined;
+      const limitField = tr.querySelector('.g-limit');
+      const limit = Number(limitField.value);
+      const label = `${SHOP_NAMES[sid] || 'Магазин ' + sid}, товар ${i + 1}`;
+      if (!itemId && !error) error = `${label}: выберите предмет из списка`;
+      if ((!limitField.value || !limitField.validity.valid) && !error) error = `${label}: укажите остаток от ${limitField.min}`;
+      if (expiry && !Number.isFinite(expiresAt) && !error) error = `${label}: укажите корректный срок продажи`;
+      return { goodId: (sid === '13' ? itemId : old.goodId) || 0, itemId: itemId || 0, itemSum: +tr.querySelector('.g-sum').value, moneyType: +tr.querySelector('.g-money').value,
+        price: +tr.querySelector('.g-price').value, limit, expiresAt, reset: tr.querySelector('.g-reset')?.value || undefined };
     });
   });
   return error;
 }
 function renumber() {
-  for (const [sid, shop] of Object.entries(SHOPS)) shop.goods.forEach((g, i) => g.goodId = +sid * 100 + i + 1);
+  const used = new Set(Object.values(SHOPS).flatMap(shop => shop.goods.map(g => g.goodId)));
+  for (const [sid, shop] of Object.entries(SHOPS)) {
+    let next = Math.max(10000 + Number(sid) * 1000, shop.nextGoodId || 0, ...shop.goods.map(g => g.goodId + 1));
+    for (const good of shop.goods.filter(g => !g.goodId)) {
+      while (used.has(next)) next++;
+      good.goodId = next++;
+      used.add(good.goodId);
+    }
+  }
 }
-async function loadShop() { const j = await api('/shop'); SHOPS = j.shops; renderShop(); }
+async function loadShop() {
+  const j = await api('/shop');
+  SHOPS = j.shops;
+  SHOP_HEADER_CURRENCIES = j.headerCurrencies;
+  $('#furnitureItemList').innerHTML = (j.defaults[13]?.goods || []).map(g => `<option value="${esc(itemName(g.itemId))}">`).join('');
+  renderShop();
+}
 $('#shopSave').onclick = async () => {
   const err = readShop(); if (err) return toast(err, true);
   renumber();
@@ -1469,13 +1565,79 @@ $('#shopSave').onclick = async () => {
   catch (e) { toast(e.message, true); }
 };
 $('#shopReset').onclick = async () => {
-  if (!confirm('Вернуть магазин к исходным товарам и ценам?')) return;
+  if (!confirm('Вернуть Supplies и Trials к исходным товарам и ценам?')) return;
   try { const j = await api('/shop/reset', { method: 'POST' }); SHOPS = j.shops; renderShop(); toast('Магазин как был'); } catch (e) { toast(e.message, true); }
+};
+
+// ---------- Hot Deals ----------
+let HD = null;
+function renderHotDeals() {
+  $('#hdCardPrice').value = HD.cardPrice;
+  $('#hdPacks').innerHTML = HD.dailyPacks.map((pack, i) => `
+    <div class="pack${pack.altBack ? ' gold-back' : ''}" data-hd="${i}">
+      <div class="pic over">${itemImg(pack.label)}
+        <select class="hd-label" aria-label="Оформление Daily Pack">
+          <option value="31060" ${pack.label === 31060 ? 'selected' : ''}>Daily Pack · 1</option>
+          <option value="31061" ${pack.label === 31061 ? 'selected' : ''}>Daily Pack · 2</option>
+        </select>
+      </div>
+      <div class="pack-body">
+        <h3>Daily Pack · ${i === 0 ? 'верхний' : 'нижний'}</h3>
+        <div class="pack-items">${pack.items.map(([id, n], j) => `
+          <div class="pi-row" data-hd-item="${j}">${itemPick('hd-item', id)}
+            <input class="hd-qty" type="number" min="1" max="100000000" value="${n}" aria-label="Количество">
+            <button class="icon" data-hd-del="${j}" aria-label="Убрать предмет">✕</button>
+          </div>`).join('')}</div>
+        <button class="btn" data-hd-add>+ Предмет</button>
+      </div>
+      <div class="pack-set">
+        <label class="field"><span>Цена ${itemImg(35001)}</span><input class="hd-price" type="number" min="0" max="100000000" value="${pack.price}"></label>
+        <label class="field">Старая цена<input class="hd-old" type="number" min="0" max="100000000" value="${pack.oldPrice}"></label>
+        <label class="field">Лимит в день<input class="hd-limit" type="number" min="0" max="99" value="${pack.limit}"></label>
+        <div class="pack-options"><label class="check"><input class="hd-gold" type="checkbox" ${pack.altBack ? 'checked' : ''}> Золотой фон в игре</label></div>
+      </div>
+    </div>`).join('');
+}
+function readHotDeals() {
+  HD.cardPrice = +$('#hdCardPrice').value;
+  document.querySelectorAll('#hdPacks [data-hd]').forEach(card => {
+    const field = name => card.querySelector('.hd-' + name);
+    Object.assign(HD.dailyPacks[+card.dataset.hd], {
+      label: +field('label').value, price: +field('price').value, oldPrice: +field('old').value,
+      limit: +field('limit').value, altBack: field('gold').checked,
+      items: [...card.querySelectorAll('[data-hd-item]')].map(row =>
+        [parseItem(row.querySelector('.hd-item').value) || 0, +row.querySelector('.hd-qty').value]),
+    });
+  });
+}
+$('#hdPacks').addEventListener('change', event => {
+  if (!event.target.matches('.hd-label, .hd-gold')) return;
+  readHotDeals(); renderHotDeals();
+});
+$('#hdPacks').addEventListener('click', event => {
+  const button = event.target.closest('[data-hd-add], [data-hd-del]');
+  if (!button) return;
+  readHotDeals();
+  const items = HD.dailyPacks[+button.closest('[data-hd]').dataset.hd].items;
+  if (button.hasAttribute('data-hd-add')) items.push([35002, 1000]);
+  else items.splice(+button.dataset.hdDel, 1);
+  renderHotDeals();
+});
+async function loadHotDeals() { HD = (await api('/hot-deals')).config; renderHotDeals(); }
+$('#hdSave').onclick = async () => {
+  readHotDeals();
+  try { HD = (await api('/hot-deals', { method: 'PUT', body: { config: HD } })).config; renderHotDeals(); toast('Hot Deals сохранён'); }
+  catch (e) { toast(e.message, true); }
+};
+$('#hdReset').onclick = async () => {
+  if (!confirm('Вернуть исходные настройки Hot Deals?')) return;
+  try { HD = (await api('/hot-deals/reset', { method: 'POST' })).config; renderHotDeals(); toast('Настройки Hot Deals восстановлены'); }
+  catch (e) { toast(e.message, true); }
 };
 
 // ---------- платный магазин ----------
 const DIAMOND_PICS = [11423, 11424, 11425, 11426, 11702, 11703, 11704];
-const PACK_TABS = { 5: 'Limited (5)', 20: 'Monthly (20)', 46: 'Weekly (46)' };
+const PACK_TABS = { 5: 'Limited (5)', 20: 'Monthly (20)', 46: 'Weekly Packs (46)' };
 const RESETS = { none: 'никогда', daily: 'каждый день', weekly: 'каждую неделю', monthly: 'каждый месяц' };
 let PS = null, PS_LABELS = [], PS_SKINS = [], PS_SLOTS = [];
 const skinLabel = s => `${s.name} — ${roleName(s.roleId)} (${s.id})`;
@@ -1490,9 +1652,14 @@ function renderPaid() {
       <label class="field"><span>Цена, центы <b class="usd">$${(d.price / 100).toFixed(2)}</b></span><input class="d-price" type="number" min="0" value="${d.price}"></label>
       <label class="check"><input class="d-first" type="checkbox" ${d.firstDouble ? 'checked' : ''}> x2 в первый раз</label>
     </div>`).join('');
-  const off = p => p.oldPrice > p.price ? `−${Math.round((1 - p.price / p.oldPrice) * 100)}%` : '';
-  $('#psPacks').innerHTML = PS.packs.map((p, i) => `
-    <div class="pack" data-p="${i}">
+  const off = p => {
+    const discount = p.price > 0 && p.oldPrice > p.price ? Math.round((p.oldPrice - p.price) * 10 / p.oldPrice) : 0;
+    return discount > 0 ? `−${Math.min(9, discount) * 10}%` : '';
+  };
+  $('#psPacks').innerHTML = PS.packs.map((p, i) => {
+    const once = p.limit === 1 && p.reset === 'none';
+    return `
+    <div class="pack${p.altBack ? ' gold-back' : ''}" data-p="${i}">
       <button class="icon" title="Удалить набор" aria-label="Удалить набор" data-pdel="${i}">✕</button>
       <div class="pic over">${itemImg(p.label)}<select class="p-label" aria-label="Вид набора">${PS_LABELS.map(id => `<option value="${id}" ${id === p.label ? 'selected' : ''}>${esc(itemName(id))}</option>`).join('')}</select>${off(p) ? `<span class="off">${off(p)}</span>` : ''}</div>
       <div class="pack-body">
@@ -1504,10 +1671,14 @@ function renderPaid() {
         <label class="field"><span>Цена ${itemImg(35001)}</span><input class="p-price" type="number" min="0" value="${p.price}"></label>
         <label class="field">Старая цена<input class="p-old" type="number" min="0" value="${p.oldPrice}"></label>
         <label class="field">Вкладка<select class="p-shop">${Object.entries(PACK_TABS).map(([k, v]) => `<option value="${k}" ${+k === p.shopId ? 'selected' : ''}>${v}</option>`).join('')}</select></label>
-        <label class="field">Лимит<input class="p-limit" type="number" min="-1" value="${p.limit}"></label>
-        <label class="field">Сброс лимита<select class="p-reset">${Object.entries(RESETS).map(([k, v]) => `<option value="${k}" ${k === p.reset ? 'selected' : ''}>${v}</option>`).join('')}</select></label>
+        <label class="field">Лимит<input class="p-limit" type="number" min="-1" value="${p.limit}" ${once ? 'disabled' : ''}></label>
+        <label class="field">Сброс лимита<select class="p-reset" ${once ? 'disabled' : ''}>${Object.entries(RESETS).map(([k, v]) => `<option value="${k}" ${k === p.reset ? 'selected' : ''}>${v}</option>`).join('')}</select></label>
+        <div class="pack-options">
+          <label class="check"><input class="p-once" type="checkbox" ${once ? 'checked' : ''}> Один раз на аккаунт</label>
+          <label class="check"><input class="p-alt-back" type="checkbox" ${p.altBack ? 'checked' : ''}> Золотой фон в игре</label>
+        </div>
       </div>
-    </div>`).join('');
+    </div>`; }).join('');
   $('#psSkins').innerHTML = PS.skins.map((g, i) => { const k = PS_SKINS.find(x => x.id === g.skinId); return `
     <div class="good" data-s="${i}">
       <button class="icon" title="Убрать наряд" aria-label="Убрать наряд" data-sdel="${i}">✕</button>
@@ -1521,6 +1692,18 @@ function renderPaid() {
     readPaid(); renderPaid(); $(`[data-${key}="${box.dataset[key]}"] .${cls}`)?.focus({ preventScroll: true });
   });
   $('#psAddSkin').disabled = PS.skins.length >= PS_SLOTS.length;
+  document.querySelectorAll('#psPacks .p-alt-back').forEach(input => {
+    input.onchange = () => input.closest('.pack').classList.toggle('gold-back', input.checked);
+  });
+  document.querySelectorAll('#psPacks .p-once').forEach(input => {
+    input.onchange = () => {
+      const card = input.closest('.pack');
+      const limit = card.querySelector('.p-limit'), reset = card.querySelector('.p-reset');
+      limit.disabled = reset.disabled = input.checked;
+      if (input.checked) { limit.value = '1'; reset.value = 'none'; }
+      else if (limit.value === '1' && reset.value === 'none') reset.value = 'daily';
+    };
+  });
   document.querySelectorAll('[data-sdel]').forEach(b => b.onclick = () => { readPaid(); PS.skins.splice(+b.dataset.sdel, 1); renderPaid(); });
   document.querySelectorAll('[data-ddel]').forEach(b => b.onclick = () => { readPaid(); PS.diamonds.splice(+b.dataset.ddel, 1); renderPaid(); });
   document.querySelectorAll('[data-pdel]').forEach(b => b.onclick = () => { readPaid(); PS.packs.splice(+b.dataset.pdel, 1); renderPaid(); });
@@ -1537,14 +1720,15 @@ function readPaid() {
   });
   PS.packs = [...document.querySelectorAll('[data-p]')].map((card, i) => {
     const old = PS.packs[+card.dataset.p] || {};
+    const once = card.querySelector('.p-once').checked;
     const items = [...card.querySelectorAll('.pi-row')].map((tr, j) => {
       const id = parseItem(tr.querySelector('.pi-item').value);
       if (!id && !error) error = `Набор ${i + 1}, предмет ${j + 1}: выберите предмет из списка`;
       return [id || 0, +tr.querySelector('.pi-num').value];
     });
     return { goodId: old.goodId || 0, shopId: +card.querySelector('.p-shop').value, label: +card.querySelector('.p-label').value, items,
-      price: +card.querySelector('.p-price').value, oldPrice: +card.querySelector('.p-old').value, limit: +card.querySelector('.p-limit').value,
-      reset: card.querySelector('.p-reset').value, altBack: !!old.altBack };
+      price: +card.querySelector('.p-price').value, oldPrice: +card.querySelector('.p-old').value, limit: once ? 1 : +card.querySelector('.p-limit').value,
+      reset: once ? 'none' : card.querySelector('.p-reset').value, altBack: card.querySelector('.p-alt-back').checked };
   });
   PS.skins = [...document.querySelectorAll('[data-s]')].map(tr => ({ goodId: 0, skinId: +tr.querySelector('.s-skin').value, price: +tr.querySelector('.s-price').value }));
   const seen = new Set();
@@ -1553,10 +1737,11 @@ function readPaid() {
 }
 function renumberPaid() {
   PS.skins.forEach((g, i) => g.goodId = PS_SLOTS[i]);
-  // номера: алмазы 401…, наборы — номер вкладки ×100 + порядок; картинки пакетов — по порядку, как в игре
+  // Номера наборов остаются прежними: на них ссылается история покупок.
   const pics = [11423, 11424, 11425, 11426, 11702, 11703, 11704];
   PS.diamonds.forEach((d, i) => { d.goodId = 401 + i; if (!d.picture) d.picture = pics[Math.min(i, 6)]; });
-  const n = {}; PS.packs.forEach(p => { n[p.shopId] = (n[p.shopId] || 0) + 1; p.goodId = p.shopId * 100 + n[p.shopId]; });
+  let next = Math.max(5001, PS.nextPackGoodId || 0, ...PS.packs.map(p => p.goodId + 1));
+  PS.packs.forEach(p => { if (!p.goodId) p.goodId = next++; });
 }
 async function loadPaid() {
   const j = await api('/paid-shop'); PS = j.config; PS_LABELS = j.labels; PS_SKINS = j.skins; PS_SLOTS = j.skinSlots; renderPaid();
@@ -3026,7 +3211,7 @@ $('#pLevelSet').onclick = async () => {
     CAT = await api('/catalog');
     fillItemList();
     try { const r = await fetch('/admin/img/items/index.json', { cache: 'no-cache' }); if (r.ok) ICONS = await r.json(); } catch {}
-    await Promise.all([loadShop(), loadPaid(), loadGacha(), loadWGacha()]);
+    await Promise.all([loadShop(), loadHotDeals(), loadPaid(), loadGacha(), loadWGacha()]);
     setStatus(true, 'сервер работает');
     let tab = null, sub = null; try { tab = localStorage.getItem('rwtab'); sub = localStorage.getItem('rwsub'); } catch {}
     if (tab) document.querySelector(`nav button[data-tab="${tab}"]`)?.click();

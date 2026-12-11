@@ -60,13 +60,17 @@ const MSG = {
     noCoin: 100356, positionFull: 100309,
 };
 const NOTE = { joined: 1448, left: 1449, removed: 1450, newLeader: 1451, dismiss: 1452, leaderAway: 1453 };
-// Цены магазина гильдии (Guild Quartz). Таблиц цен в клиенте нет; тексты «Consume 30/60/100 Guild Quartzes» — три ступени.
+// Для товаров вне снимка Guild Shop оставлены прежние цены.
 const SHOP_PRICE: Record<number, number> = {
-    30076: 60,
     75000: 30, 75003: 30, 75006: 30, 75009: 30, 75012: 30, 75015: 30,
-    75001: 60, 75004: 60, 75007: 60, 75010: 60, 75013: 60, 75016: 60,
-    70001: 30, 70002: 60, 70003: 100, 74000: 30, 74001: 60, 74002: 100,
+    75010: 60, 75013: 60, 75016: 60,
 };
+const GUILD_OFFERS = [
+    [30076, 500, 5, 'monthly'], [70003, 1000, 2, 'monthly'],
+    [70001, 30, 5, 'weekly'], [70002, 80, 5, 'weekly'],
+    [74002, 30, 30, 'weekly'], [74001, 20, 40, 'weekly'], [74000, 10, 40, 'weekly'],
+    [75001, 20, 10, 'weekly'], [75004, 20, 10, 'weekly'], [75007, 20, 10, 'weekly'],
+] as const;
 
 // ---------- хранилище ----------
 interface Member { userId: number; position: number; joinTime: number; donate: number; entered?: boolean }
@@ -594,16 +598,17 @@ export function ShopLevel(user: any): number {
     const g = GuildOf(UidOf(user));
     return g ? Number(Attr.get(g.lv)?.shoplevel) || 1 : 0;
 }
-// Товары, открытые на уровне магазина гильдии игрока (уровни накапливаются)
-export function ShopItems(user: any): Set<number> {
-    const lv = ShopLevel(user), out = new Set<number>();
-    for (const [l, ids] of ShopLevels) if (l <= lv) ids.forEach(i => out.add(i));
-    return out;
+// Товары из таблицы открываются по уровню, добавленные через панель доступны с первого уровня.
+export function ShopRequiredLevel(itemId: number): number {
+    for (const [level, ids] of ShopLevels) if (ids.includes(itemId)) return level;
+    return 1;
 }
 export function ShopGoods() {
     const ids: number[] = [];
     for (const [, list] of [...ShopLevels].sort((a, b) => a[0] - b[0])) for (const i of list) if (!ids.includes(i)) ids.push(i);
-    return ids.map((itemId, i) => ({ goodId: 2401 + i, itemId, itemSum: 1, moneyType: GUILD_COIN, price: SHOP_PRICE[itemId] || 60, limit: -1 }));
+    const defaults = ids.map((itemId, i) => ({ goodId: 2401 + i, itemId, itemSum: 1, moneyType: GUILD_COIN, price: SHOP_PRICE[itemId] || 60, limit: -1 }));
+    const offers = GUILD_OFFERS.map(([itemId, price, limit, reset]) => ({ ...defaults[ids.indexOf(itemId)], price, limit, reset }));
+    return [...offers, ...defaults.filter(g => !offers.some(offer => offer.itemId === g.itemId))];
 }
 
 // Роспуск по таймеру, даже если к гильдии никто не обращается

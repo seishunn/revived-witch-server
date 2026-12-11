@@ -20,9 +20,10 @@ export const IsChest = (shopId: number, goodId: number) => shopId === SHOP && !!
 export function SendInfo(socket: any, chestID: number) {
     const g = GoodOf(chestID);
     if (!g) { console.log(`[Сундук снаряжения] нет сундука ${chestID}`); return; }
+    const info = SC().ToGoodInfo(g, 0, SC().GoodRemain(socket.userData, SHOP, g));
     socket.send(CmdID.shop.sgetequipchestinfo, require('../../def/shop/sgetequipchestinfo').default.Marshal({
         chestID: g.goodId, realBox: g.itemId, currencyType: g.moneyType, price: g.price,
-        ddlTime: g.reset ? require('./PaidShop').PeriodLeft(g.reset) : 0n, remainChance: SC().GoodRemain(socket.userData, SHOP, g),
+        ddlTime: info.endTime, remainChance: info.goodRemain,
     }));
 }
 export async function Buy(socket: any, chestID: number) {
@@ -39,7 +40,7 @@ export async function Buy(socket: any, chestID: number) {
     else if (SC().GoodRemain(user, SHOP, g) === 0) err = 'запас кончился';
     else if (SC().GetItemCount(user, g.moneyType) < g.price) err = 'не хватает валюты';
     if (err) { console.log(`[Сундук снаряжения] ${err}`); reply(0, []); return; }
-    await require('../Item/UseItem').default(socket, g.moneyType, g.price);
+    if (g.price > 0) await require('../Item/UseItem').default(socket, g.moneyType, g.price);
     SC().AddBought(user, SHOP, g, 1);
     const group = GROUPS[Math.floor(Math.random() * GROUPS.length)];
     const equipId = group[Math.floor(Math.random() * group.length)];

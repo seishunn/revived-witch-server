@@ -1,0 +1,41 @@
+{
+  "cardPrice": 499,
+  "dailyPacks": [
+    {
+      "goodId": 101,
+      "label": 31060,
+      "items": [
+        [
+          35008,
+          60
+        ]
+      ],
+      "price": 0,
+      "oldPrice": 0,
+      "limit": 1,
+      "altBack": false
+    },
+    {
+      "goodId": 102,
+      "label": 31060,
+      "items": [
+        [
+          31037,
+          1
+        ],
+        [
+          35008,
+          50
+        ],
+        [
+          35002,
+          50000
+        ]
+      ],
+      "price": 6,
+      "oldPrice": 15,
+      "limit": 1,
+      "altBack": false
+    }
+  ]
+}

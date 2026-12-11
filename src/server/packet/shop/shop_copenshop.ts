@@ -2,7 +2,8 @@ import { CmdID } from '../../../data/CmdID';
 
 import COpenShop from '../../../data/def/shop/copenshop';
 import SOpenShop from '../../../data/def/shop/sopenshop';
-import { Shops } from '../../../data/common/Shop/ShopConfig';
+import { Shops, ARENA_SHOP, FURNITURE_SHOP } from '../../../data/common/Shop/ShopConfig';
+import { GUILD_SHOP, ShopLevel as GuildShopLevel } from '../../../data/common/Guild/Guild';
 import { OpenShopEntries } from '../../../data/common/Shop/PaidShop';
 import { SendHome } from '../../../data/common/Shop/HotDeals';
 
@@ -20,26 +21,20 @@ export default async function(socket:any, rawData:Buffer) {
 
     socket.send(CmdID.shop.sopenshop,
         SOpenShop.Marshal({
-            shopInfo: Object.entries(Shops).map(([id, shop]) => ({
+            shopInfo: Object.entries(Shops)
+            .filter(([id]) => Number(id) !== ARENA_SHOP || socket.userData.PlayerInfo.UserInfo.arena)
+            .filter(([id]) => Number(id) !== GUILD_SHOP || GuildShopLevel(socket.userData) > 0)
+            .map(([id, shop]) => ({
                 shopId: Number(id),
                 shopType: shop.shopType,
-                moneyType: shop.moneyType,
+                moneyType: shop.moneyType || '0', // клиент разбивает строку и скрывает ячейку для ID 0
                 openType: 0,
                 openTime: 0n,
                 closeTime: 0n,
-                closeTimeShow: NextDayStart(), // «Запасы обновятся …» — начало следующего игрового дня (4:00)
+                closeTimeShow: [FURNITURE_SHOP, GUILD_SHOP].includes(Number(id)) ? 0n : NextDayStart(),
             })).concat(OpenShopEntries()) // вкладки «Diamonds» и наборов
               // «Hot Deals» (Monthly Card и Daily Pack) — Shop/HotDeals.ts
               .concat([{ shopId: 1, shopType: 1, moneyType: '35001', openType: 0, openTime: 0n, closeTime: 0n, closeTimeShow: 0n }])
-              // магазин гильдии — только участникам гильдии (Guild/Guild.ts)
-              .concat(require('../../../data/common/Guild/Guild').ShopLevel(socket.userData)
-                  ? [{ shopId: 24, shopType: 5, moneyType: '35004', openType: 0, openTime: 0n, closeTime: 0n, closeTimeShow: NextDayStart() }] : [])
-              // вкладка «Trials»: «Doll Equipment» (16) и «Unique Equipment» (25) — Shop/ShopConfig.ts
-              .concat([{ shopId: 16, shopType: 7, moneyType: '35021', openType: 0, openTime: 0n, closeTime: 0n, closeTimeShow: NextDayStart() },
-                       { shopId: 25, shopType: 7, moneyType: '35026', openType: 0, openTime: 0n, closeTime: 0n, closeTimeShow: NextDayStart() }])
-              // магазин Chronospace Breach — тем, кто был на арене (Activity/Arena.ts)
-              .concat(socket.userData.PlayerInfo.UserInfo.arena
-                  ? [{ shopId: 17, shopType: 7, moneyType: '35022;35023', openType: 0, openTime: 0n, closeTime: 0n, closeTimeShow: NextDayStart() }] : [])
         })
     );
     // Hot Deals строится из отдельного пакета, который клиент не запрашивает при первом открытии.

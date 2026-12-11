@@ -67,145 +67,117 @@
   ],
   "packs": [
     {
-      "goodId": 501,
+      "goodId": 502,
       "shopId": 5,
-      "label": 31059,
-      "items": [
-        [
-          35002,
-          50000
-        ],
-        [
-          75000,
-          3
-        ],
-        [
-          75003,
-          3
-        ]
-      ],
-      "price": 30,
-      "oldPrice": 0,
-      "limit": 1,
-      "reset": "daily",
-      "altBack": false
-    },
-    {
-      "goodId": 2001,
-      "shopId": 20,
-      "label": 31077,
-      "items": [
-        [
-          35002,
-          1500000
-        ]
-      ],
-      "price": 680,
-      "oldPrice": 980,
-      "limit": 1,
-      "reset": "monthly",
-      "altBack": false
-    },
-    {
-      "goodId": 2002,
-      "shopId": 20,
-      "label": 31078,
-      "items": [
-        [
-          75002,
-          10
-        ],
-        [
-          75005,
-          10
-        ],
-        [
-          75008,
-          10
-        ],
-        [
-          75011,
-          10
-        ],
-        [
-          75014,
-          10
-        ],
-        [
-          75017,
-          10
-        ]
-      ],
-      "price": 980,
-      "oldPrice": 1480,
-      "limit": 1,
-      "reset": "monthly",
-      "altBack": false
-    },
-    {
-      "goodId": 2003,
-      "shopId": 20,
-      "label": 31079,
-      "items": [
-        [
-          74000,
-          20
-        ],
-        [
-          74001,
-          10
-        ],
-        [
-          74002,
-          5
-        ]
-      ],
-      "price": 680,
-      "oldPrice": 980,
-      "limit": 1,
-      "reset": "monthly",
-      "altBack": false
-    },
-    {
-      "goodId": 2004,
-      "shopId": 20,
-      "label": 31081,
-      "items": [
-        [
-          35018,
-          5000
-        ]
-      ],
-      "price": 300,
-      "oldPrice": 0,
-      "limit": 1,
-      "reset": "monthly",
-      "altBack": false
-    },
-    {
-      "goodId": 4601,
-      "shopId": 46,
       "label": 31039,
       "items": [
         [
           35002,
-          300000
+          2000
         ],
         [
-          75001,
-          5
+          75003,
+          4
         ],
         [
-          75004,
-          5
+          75015,
+          4
         ],
         [
-          75007,
-          5
+          75009,
+          4
         ]
       ],
-      "price": 200,
-      "oldPrice": 300,
+      "price": 0,
+      "oldPrice": 0,
+      "limit": 1,
+      "reset": "none",
+      "altBack": true
+    },
+    {
+      "goodId": 4602,
+      "shopId": 46,
+      "label": 31399,
+      "items": [
+        [
+          35008,
+          100
+        ],
+        [
+          31038,
+          1
+        ]
+      ],
+      "price": 0,
+      "oldPrice": 0,
+      "limit": 1,
+      "reset": "weekly",
+      "altBack": false
+    },
+    {
+      "goodId": 4603,
+      "shopId": 46,
+      "label": 31400,
+      "items": [
+        [
+          30076,
+          1
+        ],
+        [
+          31038,
+          1
+        ]
+      ],
+      "price": 6,
+      "oldPrice": 30,
+      "limit": 1,
+      "reset": "weekly",
+      "altBack": false
+    },
+    {
+      "goodId": 4604,
+      "shopId": 46,
+      "label": 31401,
+      "items": [
+        [
+          30077,
+          1
+        ]
+      ],
+      "price": 68,
+      "oldPrice": 200,
+      "limit": 1,
+      "reset": "weekly",
+      "altBack": false
+    },
+    {
+      "goodId": 4605,
+      "shopId": 46,
+      "label": 31402,
+      "items": [
+        [
+          30077,
+          1
+        ]
+      ],
+      "price": 128,
+      "oldPrice": 200,
+      "limit": 1,
+      "reset": "weekly",
+      "altBack": false
+    },
+    {
+      "goodId": 4606,
+      "shopId": 46,
+      "label": 31407,
+      "items": [
+        [
+          35018,
+          1000
+        ]
+      ],
+      "price": 30,
+      "oldPrice": 40,
       "limit": 1,
       "reset": "weekly",
       "altBack": false
@@ -214,113 +186,104 @@
   "skins": [
     {
       "goodId": 1,
-      "skinId": 900311,
-      "price": 980
-    },
-    {
-      "goodId": 2,
       "skinId": 900811,
       "price": 980
     },
     {
-      "goodId": 3,
+      "goodId": 2,
       "skinId": 901011,
       "price": 980
     },
     {
-      "goodId": 4,
+      "goodId": 3,
       "skinId": 901111,
       "price": 980
     },
     {
-      "goodId": 5,
+      "goodId": 4,
       "skinId": 901311,
       "price": 980
     },
     {
-      "goodId": 6,
+      "goodId": 5,
       "skinId": 901411,
       "price": 980
     },
     {
-      "goodId": 7,
+      "goodId": 6,
       "skinId": 901611,
       "price": 980
     },
     {
-      "goodId": 8,
+      "goodId": 7,
       "skinId": 901711,
       "price": 980
     },
     {
-      "goodId": 9,
+      "goodId": 8,
       "skinId": 901712,
       "price": 980
     },
     {
-      "goodId": 10,
+      "goodId": 9,
       "skinId": 901811,
       "price": 980
     },
     {
-      "goodId": 11,
+      "goodId": 10,
       "skinId": 902911,
       "price": 980
     },
     {
-      "goodId": 12,
-      "skinId": 903011,
-      "price": 980
-    },
-    {
-      "goodId": 13,
+      "goodId": 11,
       "skinId": 903311,
       "price": 980
     },
     {
-      "goodId": 14,
+      "goodId": 12,
       "skinId": 903411,
       "price": 980
     },
     {
-      "goodId": 15,
+      "goodId": 13,
       "skinId": 903511,
       "price": 980
     },
     {
-      "goodId": 16,
+      "goodId": 14,
       "skinId": 904111,
       "price": 980
     },
     {
-      "goodId": 17,
+      "goodId": 15,
       "skinId": 905211,
       "price": 980
     },
     {
-      "goodId": 18,
+      "goodId": 16,
       "skinId": 905311,
       "price": 980
     },
     {
-      "goodId": 19,
+      "goodId": 17,
       "skinId": 905511,
       "price": 980
     },
     {
-      "goodId": 22,
+      "goodId": 18,
       "skinId": 906311,
       "price": 980
     },
     {
-      "goodId": 24,
+      "goodId": 19,
       "skinId": 906312,
       "price": 980
     },
     {
-      "goodId": 25,
+      "goodId": 22,
       "skinId": 906911,
       "price": 980
     }
-  ]
+  ],
+  "nextPackGoodId": 5001
 }

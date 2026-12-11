@@ -2,7 +2,8 @@ import { CmdID } from '../../../data/CmdID';
 
 import CBuyShopGood from '../../../data/def/shop/cbuyshopgood';
 import SBuyShopGood from '../../../data/def/shop/sbuyshopgood';
-import { FindShop, ToGoodInfo, GetItemCount, SpiritItemId, GoodRemain, AddBought } from '../../../data/common/Shop/ShopConfig';
+import { FindShop, ToGoodInfo, GetShopGoods, GetItemCount, SpiritItemId, GoodRemain, AddBought, FURNITURE_SHOP } from '../../../data/common/Shop/ShopConfig';
+import { GUILD_SHOP } from '../../../data/common/Guild/Guild';
 import { AddSpirit } from '../../../data/common/Spirit/Spirit';
 import AddItem from '../../../data/common/Item/AddItem';
 import UseItem from '../../../data/common/Item/UseItem';
@@ -65,6 +66,9 @@ export default async function(socket:any, rawData:Buffer) {
         }
 
         if (valid) {
+            const visibleSortIds = shopId === FURNITURE_SHOP || shopId === GUILD_SHOP
+                ? new Map(GetShopGoods(shopId, socket.userData).map(g => [g.goodId, g.sortId]))
+                : undefined;
             let spiritChanged = false;
             for (const { good, count } of orders) {
                 const cost = good!.price * count;
@@ -87,7 +91,8 @@ export default async function(socket:any, rawData:Buffer) {
                     await AddItem(socket, [[good!.itemId, good!.itemSum * count]]);
                 }
                 AddBought(socket.userData, shopId, good!, count);
-                refresh.push(ToGoodInfo(good!, shop.goods.indexOf(good!) + 1, GoodRemain(socket.userData, shopId, good!)));
+                const sortId = visibleSortIds?.get(good!.goodId) ?? shop.goods.indexOf(good!) + 1;
+                refresh.push(ToGoodInfo(good!, sortId, GoodRemain(socket.userData, shopId, good!)));
                 console.log(`[Shop] куплено: товар ${good!.goodId} x${count} (предмет ${good!.itemId} x${good!.itemSum * count}) за ${good!.price * count} валюты ${good!.moneyType}`);
             }
             if (spiritChanged) await SResSpirit(socket);

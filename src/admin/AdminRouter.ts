@@ -7,8 +7,9 @@ import { execFile } from 'child_process';
 
 import Config from '../../config.json';
 import { CacheDir, TranslationDir, ToolsDir, ReadSettings, WriteSettings } from './SettingsFile';
-import { Shops, DefaultShops, ValidateShops, SaveShops, ResetShops, GetItemCount } from '../data/common/Shop/ShopConfig';
+import { Shops, DefaultShops, ValidateShops, SaveShops, ResetShops, GetItemCount, ShopHeaderCurrencies, FURNITURE_SHOP } from '../data/common/Shop/ShopConfig';
 import { Gacha, DefaultGacha, ValidateGacha, SaveGacha, ResetGacha, AllPools, ActivePools, RolesByRarity, UpRole } from '../data/common/Gacha/GachaConfig';
+import { GetHotDeals, DefaultHotDeals, ValidateHotDeals, SaveHotDeals } from '../data/common/Shop/HotDeals';
 import ServerItemAttr from '../data/excel/item/citemattr.json';
 
 const router = express.Router();
@@ -97,14 +98,15 @@ function Accounts(): Record<string, any> {
 }
 
 // ---------- магазин ----------
-router.get('/api/shop', (_req, res) => ok(res, { shops: Shops, defaults: DefaultShops }));
+router.get('/api/shop', (_req, res) => ok(res, { shops: Shops, defaults: DefaultShops, headerCurrencies: ShopHeaderCurrencies }));
 router.put('/api/shop', (req, res) => {
     const err = ValidateShops(req.body?.shops);
     if (err) return fail(res, err);
     const c = Catalog();
     if (c) {
-        for (const shop of Object.values<any>(req.body.shops)) for (const g of shop.goods) {
-            if (!c.items[g.itemId]?.server && g.itemId !== 35003) return fail(res, `предмета ${g.itemId} нет в игре или на сервере`);
+        for (const [id, shop] of Object.entries<any>(req.body.shops)) for (const g of shop.goods) {
+            if (Number(id) !== FURNITURE_SHOP && !c.items[g.itemId]?.server && g.itemId !== 35003)
+                return fail(res, `предмета ${g.itemId} нет в игре или на сервере`);
             if (!c.items[g.moneyType]) return fail(res, `валюты ${g.moneyType} нет в игре`);
         }
     }
@@ -114,9 +116,23 @@ router.put('/api/shop', (req, res) => {
 });
 router.post('/api/shop/reset', (_req, res) => { ResetShops(); ok(res, { shops: Shops }); });
 
+router.get('/api/hot-deals', (_req, res) => ok(res, { config: GetHotDeals() }));
+router.put('/api/hot-deals', (req, res) => {
+    const config = req.body?.config;
+    const err = ValidateHotDeals(config);
+    if (err) return fail(res, err);
+    SaveHotDeals(config);
+    ok(res, { config: GetHotDeals() });
+});
+router.post('/api/hot-deals/reset', (_req, res) => {
+    SaveHotDeals(DefaultHotDeals);
+    ok(res, { config: GetHotDeals() });
+});
+
 // ---------- платный магазин: алмазы и наборы (Shop/PaidShop.ts) ----------
 const PACK_LABELS = [31059, 31060, 31061, 31111, 31112, 31072, 31073, 31074, 31075, 31076, 31077, 31078, 31079, 31080, 31081, 31082,
-    31039, 31040, 31041, 31042, 31043, 31044, 31045, 31046, 31047, 31048, 31049, 31050, 31051, 31052, 31053, 31054, 31055, 31056, 31057, 31058];
+    31039, 31040, 31041, 31042, 31043, 31044, 31045, 31046, 31047, 31048, 31049, 31050, 31051, 31052, 31053, 31054, 31055, 31056, 31057, 31058,
+    31399, 31400, 31401, 31402, 31407];
 // Наряды из магазина: номер, кукла, название (английские тексты из таблиц сервера)
 let shopSkinsCache: any[] | null = null;
 function ShopSkinsView() {
