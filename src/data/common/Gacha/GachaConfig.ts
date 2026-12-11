@@ -62,6 +62,19 @@ const serverRoles = new Set<number>(values(ServerRoleConfig).map(r => r.id));
 const serverSkins = new Set<number>(values(ServerRoleSkin).map(r => r.id));
 const pools = new Map<number, any>(data.pools.map((p: any) => [p.id, p]));
 
+// Клиент помечает баннеры с предложением «Once only: 50% off» через ccardpool.discountText.
+export function DollSummonDiscount(user: any, poolId: number): { itemId: number; price: number } | null {
+    const pool = pools.get(poolId);
+    if (pool?.type !== 1 || !pool.halfPriceTen || Gacha.money <= 0 || Gacha.priceTen < 2) return null;
+    if (user.PlayerInfo.UserInfo.gachaDiscounts?.[poolId]) return null;
+    return { itemId: Gacha.money, price: Math.ceil(Gacha.priceTen / 2) };
+}
+
+export function MarkDollSummonDiscountUsed(user: any, poolId: number) {
+    const info = user.PlayerInfo.UserInfo;
+    (info.gachaDiscounts ??= {})[poolId] = true;
+}
+
 // UR-куклы: только те, что были UP в баннерах этой версии клиента (значит, вышли и есть в клиенте)
 const releasedUR = new Set<number>(
     data.pools.filter((p: any) => p.type === 1 && p.up > 0 && p.up < 1000).map((p: any) => p.up)

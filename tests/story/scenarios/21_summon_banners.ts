@@ -84,6 +84,37 @@ run(async()=>{
  assert.equal(balance(costs.moneyId),soul-costs.moneyNum-costs.moneyNumTen);
  out('    один криолит за 1, большой за 10 или оплата валютой: цены совпадают с витриной, лишнего списания нет.');
 
+ const limitedPool=400054;
+ const discount=G.DollSummonDiscount(s.userData,limitedPool);
+ assert.deepEqual(discount,{itemId:costs.moneyId,price:Math.ceil(costs.moneyNumTen/2)});
+ assert.equal(poolInfo(110000).display,0);
+ assert.equal(poolInfo(limitedPool).display,1);
+ assert.equal(poolInfo(limitedPool).chargeItemNumTen,discount.price);
+ assert.equal(poolInfo(limitedPool).chargeItemIdTen,discount.itemId);
+ const discounted=(costType:number)=>D(s,C.Marshal({poolId:limitedPool,drawType:4,costType}));
+ const remaining=balance(discount.itemId);
+ if(remaining) await spend(s,discount.itemId,remaining);
+ await discounted(1);
+ assert.equal(last.sdrawcard,lastDraw);
+ assert.ok(G.DollSummonDiscount(s.userData,limitedPool));
+ await add(s,[[discount.itemId,discount.price*2],[costs.itemidTen,1]],true);
+ await discounted(2);
+ assert.equal(last.sdrawcard,lastDraw);
+ assert.equal(balance(costs.itemidTen),1);
+ assert.equal(balance(discount.itemId),discount.price*2);
+ await discounted(1);
+ assert.equal(last.sdrawcard.cards.length,10);
+ assert.equal(balance(discount.itemId),discount.price);
+ assert.equal(balance(costs.itemidTen),1);
+ assert.equal(poolInfo(limitedPool).display,0);
+ assert.equal(G.DollSummonDiscount(structuredClone(s.userData),limitedPool),null);
+ assert.ok(G.DollSummonDiscount(s.userData,400052));
+ const discountedResult=last.sdrawcard;
+ await discounted(1);
+ assert.equal(last.sdrawcard,discountedResult);
+ assert.equal(balance(discount.itemId),discount.price);
+ out('    скидка видна только на подходящем баннере и списывает половину цены один раз за десять призывов.');
+
  for(const b of [80053,80046])E.GetEvents().events[b]={enabled:false,start:0,end:0};
  G.Gacha.poolIds.splice(0,G.Gacha.poolIds.length,...saved);
 });

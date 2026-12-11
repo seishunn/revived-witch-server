@@ -24,7 +24,8 @@ data = {
     # kind — тип баннера (poolNameTextID: Soul / Awakening / Dreamland / Exclusive / Element Summon): счётчик гарантии общий
     # для баннеров одного типа; ur / up — есть ли гарантия UR (waterLevelType 2) и куклы баннера (waterLevelType2 1)
     'pools': [{'id': i, 'type': num(b, 'cardpooltype'), 'up': num(b, 'roleshow'), 'name': text(b, 'poolName'),
-               'kind': num(b, 'poolNameTextID'), 'urGuarantee': num(b, 'waterLevelType') == 2, 'upGuarantee': num(b, 'waterLevelType2') == 1}
+               'kind': num(b, 'poolNameTextID'), 'urGuarantee': num(b, 'waterLevelType') == 2, 'upGuarantee': num(b, 'waterLevelType2') == 1,
+               **({'halfPriceTen': True} if num(b, 'discountText') == 1802123 else {})}
               for i, b in records(src + '/item/ccardpool.lua')],
     'roles': [{'id': i, 'rarity': num(b, 'rarity'), 'name': text(b, 'name')} for i, b in records(src + '/role/roleconfig.lua')],
     'roleItems': [{'id': i, 'roleid': num(b, 'roleid')} for i, b in records(src + '/item/croleitem.lua')],

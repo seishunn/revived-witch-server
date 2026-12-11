@@ -9,14 +9,14 @@ import AddRole from '../../../data/common/Role/AddRole';
 import AddItem from '../../../data/common/Item/AddItem';
 import UseItem from '../../../data/common/Item/UseItem';
 import { GetItemCount } from '../../../data/common/Shop/ShopConfig';
-import { Gacha, UpRole, RarityOfRole, RoleItemId, CardGetItem, ResolveItems, ActivePools, PoolInfo, Counters, Remaining, PoolRoles, DollSummonCosts } from '../../../data/common/Gacha/GachaConfig';
+import { Gacha, UpRole, RarityOfRole, RoleItemId, CardGetItem, ResolveItems, ActivePools, PoolInfo, Counters, Remaining, PoolRoles, DollSummonCosts, DollSummonDiscount, MarkDollSummonDiscountUsed } from '../../../data/common/Gacha/GachaConfig';
 import SRoleList from '../../import/login/srolelist';
 import SLineupInfo from '../../import/login/slineupinfo';
 import SRefreshCardUI from '../../import/card/srefreshcardui';
 import DrawWeapon, { AwakenFromBag } from '../../../data/common/Gacha/DrawWeapon';
 import { IsWeaponPool } from '../../../data/common/Gacha/WeaponGacha';
 
-const TYPE_ONE = 1, TYPE_TEN = 2;
+const TYPE_ONE = 1, TYPE_TEN = 2, TYPE_CHARGE_TEN = 4;
 const ITEM_COST_SOUL = 1, ITEM_COST_ORDINARY = 2;
 const CARD_ROLE = 2;
 const DRAW_ROLE = 1;
@@ -39,18 +39,22 @@ export default async function(socket:any, rawData:Buffer) {
     const finish = () => socket.send(CmdID.notify.scancelloading,
         SCancelLoading.Marshal({ protocolType: CmdID.card.cdrawcard }));
 
-    if (msg.drawType !== TYPE_ONE && msg.drawType !== TYPE_TEN) { finish(); return; }
+    const discounted = msg.drawType === TYPE_CHARGE_TEN;
+    if (msg.drawType !== TYPE_ONE && msg.drawType !== TYPE_TEN && !discounted) { finish(); return; }
     const count = msg.drawType === TYPE_ONE ? 1 : 10;
 
     // баннеры оружия (Recollection Summon) — отдельная логика
     if (IsWeaponPool(msg.poolId)) {
+        if (discounted) { finish(); return; }
         await DrawWeapon(socket, msg.poolId, count);
         await SRefreshCardUI(socket);
         return;
     }
     if (msg.costType !== ITEM_COST_SOUL && msg.costType !== ITEM_COST_ORDINARY) { finish(); return; }
+    const discount = discounted ? DollSummonDiscount(socket.userData, msg.poolId) : null;
+    if (discounted && (!discount || msg.costType !== ITEM_COST_SOUL)) { finish(); return; }
     const costs = DollSummonCosts();
-    const [itemId, price] = msg.costType === ITEM_COST_ORDINARY
+    const [itemId, price] = discount ? [discount.itemId, discount.price] : msg.costType === ITEM_COST_ORDINARY
         ? (count === 1 ? [costs.itemid, costs.itemnum] : [costs.itemidTen, costs.itemnumTen])
         : (count === 1 ? [costs.moneyId, costs.moneyNum] : [costs.moneyIdTen, costs.moneyNumTen]);
 
@@ -60,6 +64,7 @@ export default async function(socket:any, rawData:Buffer) {
         return;
     }
     if (price > 0) await UseItem(socket, itemId, price);
+    if (discounted) MarkDollSummonDiscountUsed(socket.userData, msg.poolId);
     require('../../../data/common/Activity/SummerBreeze').On(socket, 13); // Summer Breeze: призыв куклы
     require('../../../data/common/Activity/Puzzle').On(socket, 'gacha'); // пазл: призыв куклы
 
