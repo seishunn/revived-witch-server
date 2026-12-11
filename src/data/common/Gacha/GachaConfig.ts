@@ -9,9 +9,9 @@ import { ReadSettings, WriteSettings } from '../../../admin/SettingsFile';
 
 // Значения по умолчанию. Меняются в веб-панели (http://localhost:5000/admin) -> settings/gacha.json
 export const DefaultGacha = {
-    money: 35001,          // валюта призыва: 35001 — алмазы
-    priceOne: 150,
-    priceTen: 1500,
+    money: 35008,          // Soul
+    priceOne: 200,
+    priceTen: 2000,
     // шансы в десятитысячных долях (сумма 10000): UR 3%, SSR 12%, SR 35%, R 50%
     rates: { ur: 300, ssr: 1200, sr: 3500, r: 5000 },
     // Гарантии — как в описании баннеров игры (ccardpool describetitle/detaileddescribe, cworditem 1802478/1802480):
@@ -41,6 +41,15 @@ export type GachaSettings = typeof DefaultGacha;
 
 // Текущие настройки (один и тот же объект, меняется на месте)
 export const Gacha: GachaSettings = JSON.parse(JSON.stringify(DefaultGacha));
+
+export function DollSummonCosts() {
+    return {
+        itemid: 30076, itemnum: 1,       // Soul Cryolite
+        itemidTen: 30077, itemnumTen: 1, // Large Soul Cryolite
+        moneyId: Gacha.money, moneyNum: Gacha.priceOne,
+        moneyIdTen: Gacha.money, moneyNumTen: Gacha.priceTen,
+    };
+}
 
 // ---------- дальше расчёты, менять не нужно ----------
 

@@ -1,7 +1,7 @@
 import { CmdID } from '../../../data/CmdID';
 
 import SRefreshCardUI from '../../../data/def/card/srefreshcardui';
-import { ActivePools, UpRole, RolesByRarity, Gacha, RoleItemId, PoolInfo, Remaining, PoolRoles } from '../../../data/common/Gacha/GachaConfig';
+import { ActivePools, UpRole, RolesByRarity, Gacha, RoleItemId, PoolInfo, Remaining, PoolRoles, DollSummonCosts } from '../../../data/common/Gacha/GachaConfig';
 import { ActiveWeaponPools, WeaponGacha } from '../../../data/common/Gacha/WeaponGacha';
 
 // Окно шансов (gacharatedialog.lua): ids — id ПРЕДМЕТОВ кукол (CRoleItemTable → roleid), rate показывается как «N%»;
@@ -25,11 +25,8 @@ export default async function(socket:any) {
         const up = UpRole(poolId);
         const info = PoolInfo(poolId), left = Remaining(socket.userData, poolId);
         return [poolId, {
-            itemid: 0, itemnum: 0,              // билеты не используем — только алмазы
-            itemidTen: 0, itemnumTen: 0,
+            ...DollSummonCosts(),
             chargeItemNumTen: 0, chargeItemIdTen: 0,
-            moneyId: Gacha.money, moneyNum: Gacha.priceOne,
-            moneyIdTen: Gacha.money, moneyNumTen: Gacha.priceTen,
             drawCardDetails: details(up, poolId),
             // сколько призывов осталось до гарантии (cstringres 1294 «N次内必出UR» / 1293 «N次内必出UP»), счётчики игрока
             baoDiNums: info.urGuarantee ? left.ur : 0,

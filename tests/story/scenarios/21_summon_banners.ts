@@ -1,7 +1,8 @@
 // Баннеры призыва из списка событий (Gacha/SummonBanners.ts): включённый баннер добавляет свой пул на экран призыва,
 // выключенный — убирает; Element Summon — SSR/UR только своей стихии (кроме Anemone, кукла 12).
 import {H,run} from '../harness';
-const {q,CmdID,s,out,start}=H;
+import assert from 'node:assert/strict';
+const {q,CmdID,s,out,start,I}=H;
 const E=q('data/common/Activity/Events'),G=q('data/common/Gacha/GachaConfig'),SB=q('data/common/Gacha/SummonBanners');
 const last:any={};
 const spy=(p:string)=>{const D=q('data/def/'+p).default,m=D.Marshal.bind(D);D.Marshal=(v:any)=>{last[p.split('/')[1]]=v;return m(v)}};
@@ -29,14 +30,60 @@ run(async()=>{
  const det=(id:number)=>{const p=(pools.cardPools||pools.pools||[]).find((x:any)=>x[0]===id);return p?p[1].drawCardDetails.ur.ids.length+'/'+p[1].drawCardDetails.ssr.ids.length:'нет'};
  out('    окно шансов UR/SSR: 400054',det(400054),'| 400052',det(400052));
  // призыв в стихийном пуле
- await q('data/common/Item/AddItem').default(s,[[35001,1500*5]],true);
+ const add=q('data/common/Item/AddItem').default;
+ await add(s,[[G.Gacha.money,G.Gacha.priceTen*5]],true);
  const D=q('server/packet/card/card_cdrawcard').default,C=q('data/def/card/cdrawcard').default;
- const got:number[]=[];for(let i=0;i<5;i++){await D(s,C.Marshal({poolId:400054,drawType:2}));got.push(...last.sdrawcard.cards.map((c:any)=>c.cardId));}
+ const got:number[]=[];for(let i=0;i<5;i++){await D(s,C.Marshal({poolId:400054,drawType:2,costType:1}));got.push(...last.sdrawcard.cards.map((c:any)=>c.cardId));}
  const hi=got.filter((id:number)=>(G.RarityOfRole.get(id)||0)>=3);
  out('--- 50 призывов в 400054: SSR/UR',hi.length,'| все Mercury:',hi.every((id:number)=>el.get(id)===1));
  E.GetEvents().events[80051]={enabled:false,start:0,end:0};
  out('--- 80051 выключен: пулы',G.ActivePools().join(','));
- const before=last.sdrawcard;await D(s,C.Marshal({poolId:400052,drawType:1}));out('    призыв в 400052: отказ',last.sdrawcard===before);
+ const before=last.sdrawcard;await D(s,C.Marshal({poolId:400052,drawType:1,costType:1}));out('    призыв в 400052: отказ',last.sdrawcard===before);
+
+ const costs=G.DollSummonCosts();
+ const poolInfo=(id:number)=>pools.pools.find(([poolId]:[number,unknown])=>poolId===id)[1];
+ for(const id of [110000,400054]){
+    const pool=poolInfo(id);
+    for(const [field,value] of Object.entries(costs)) assert.equal(pool[field],value);
+ }
+ const balance=(itemId:number)=>I.GetItemCount(s.userData,itemId);
+ const spend=q('data/common/Item/UseItem').default;
+ const request=(drawType:number,costType:number)=>D(s,C.Marshal({poolId:110000,drawType,costType}));
+ for(const itemId of [costs.itemid,costs.itemidTen]){
+    const available=balance(itemId);
+    if(available) await spend(s,itemId,available);
+ }
+ await add(s,[[costs.itemid,1],[costs.itemidTen,1],[costs.moneyId,costs.moneyNum+costs.moneyNumTen]],true);
+ const soul=balance(costs.moneyId), diamonds=balance(35001);
+ await request(1,2);
+ assert.equal(last.sdrawcard.cards.length,1);
+ assert.equal(balance(costs.itemid),0);
+ assert.equal(balance(costs.itemidTen),1);
+ await request(2,2);
+ assert.equal(last.sdrawcard.cards.length,10);
+ assert.equal(balance(costs.itemidTen),0);
+ assert.equal(balance(costs.moneyId),soul);
+ const paidResult=last.sdrawcard;
+ const sent:number[]=[];
+ s.send=(id:number)=>sent.push(id);
+ await request(1,2);
+ assert.equal(last.sdrawcard,paidResult);
+ assert.equal(balance(costs.moneyId),soul);
+ assert.ok(sent.includes(CmdID.notify.scancelloading));
+ await request(1,1);
+ assert.equal(last.sdrawcard.cards.length,1);
+ assert.equal(balance(costs.moneyId),soul-costs.moneyNum);
+ await request(2,1);
+ assert.equal(last.sdrawcard.cards.length,10);
+ assert.equal(balance(costs.moneyId),soul-costs.moneyNum-costs.moneyNumTen);
+ assert.equal(balance(35001),diamonds);
+ const lastDraw=last.sdrawcard;
+ await request(4,1);
+ await request(1,999);
+ assert.equal(last.sdrawcard,lastDraw);
+ assert.equal(balance(costs.moneyId),soul-costs.moneyNum-costs.moneyNumTen);
+ out('    один криолит за 1, большой за 10 или оплата валютой: цены совпадают с витриной, лишнего списания нет.');
+
  for(const b of [80053,80046])E.GetEvents().events[b]={enabled:false,start:0,end:0};
  G.Gacha.poolIds.splice(0,G.Gacha.poolIds.length,...saved);
 });

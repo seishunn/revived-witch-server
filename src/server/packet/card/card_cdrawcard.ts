@@ -9,7 +9,7 @@ import AddRole from '../../../data/common/Role/AddRole';
 import AddItem from '../../../data/common/Item/AddItem';
 import UseItem from '../../../data/common/Item/UseItem';
 import { GetItemCount } from '../../../data/common/Shop/ShopConfig';
-import { RolesByRarity, Gacha, UpRole, RarityOfRole, RoleItemId, CardGetItem, ResolveItems, ActivePools, PoolInfo, Counters, Remaining, PoolRoles } from '../../../data/common/Gacha/GachaConfig';
+import { Gacha, UpRole, RarityOfRole, RoleItemId, CardGetItem, ResolveItems, ActivePools, PoolInfo, Counters, Remaining, PoolRoles, DollSummonCosts } from '../../../data/common/Gacha/GachaConfig';
 import SRoleList from '../../import/login/srolelist';
 import SLineupInfo from '../../import/login/slineupinfo';
 import SRefreshCardUI from '../../import/card/srefreshcardui';
@@ -17,6 +17,7 @@ import DrawWeapon, { AwakenFromBag } from '../../../data/common/Gacha/DrawWeapon
 import { IsWeaponPool } from '../../../data/common/Gacha/WeaponGacha';
 
 const TYPE_ONE = 1, TYPE_TEN = 2;
+const ITEM_COST_SOUL = 1, ITEM_COST_ORDINARY = 2;
 const CARD_ROLE = 2;
 const DRAW_ROLE = 1;
 
@@ -38,6 +39,7 @@ export default async function(socket:any, rawData:Buffer) {
     const finish = () => socket.send(CmdID.notify.scancelloading,
         SCancelLoading.Marshal({ protocolType: CmdID.card.cdrawcard }));
 
+    if (msg.drawType !== TYPE_ONE && msg.drawType !== TYPE_TEN) { finish(); return; }
     const count = msg.drawType === TYPE_ONE ? 1 : 10;
 
     // баннеры оружия (Recollection Summon) — отдельная логика
@@ -46,14 +48,18 @@ export default async function(socket:any, rawData:Buffer) {
         await SRefreshCardUI(socket);
         return;
     }
-    const price = count === 1 ? Gacha.priceOne : Gacha.priceTen;
+    if (msg.costType !== ITEM_COST_SOUL && msg.costType !== ITEM_COST_ORDINARY) { finish(); return; }
+    const costs = DollSummonCosts();
+    const [itemId, price] = msg.costType === ITEM_COST_ORDINARY
+        ? (count === 1 ? [costs.itemid, costs.itemnum] : [costs.itemidTen, costs.itemnumTen])
+        : (count === 1 ? [costs.moneyId, costs.moneyNum] : [costs.moneyIdTen, costs.moneyNumTen]);
 
-    if (!ActivePools().includes(msg.poolId) || GetItemCount(socket.userData, Gacha.money) < price) {
+    if (!ActivePools().includes(msg.poolId) || GetItemCount(socket.userData, itemId) < price) {
         console.log(`[Gacha] отказ: баннер ${msg.poolId}, тип ${msg.drawType}`);
         finish();
         return;
     }
-    await UseItem(socket, Gacha.money, price);
+    if (price > 0) await UseItem(socket, itemId, price);
     require('../../../data/common/Activity/SummerBreeze').On(socket, 13); // Summer Breeze: призыв куклы
     require('../../../data/common/Activity/Puzzle').On(socket, 'gacha'); // пазл: призыв куклы
 
