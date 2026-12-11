@@ -19,7 +19,7 @@
 
   python rwtext.py restore GAMEDATA ADB
       Возвращает оригинальный пакет (без перевода) на ПК и в эмулятор — с недостающими английскими текстами
-      из tools/clienttext.
+      из tools/clienttext и правками мирового чата.
 
   python rwtext.py clienttext GAMEDATA [ADB]
       Кладёт в стоящий сейчас пакет недостающие английские тексты из tools/clienttext (только пустые строки —
@@ -191,20 +191,24 @@ def apply_clienttext(src):
 
 
 CLIENTFIX = os.path.join(os.path.dirname(os.path.abspath(__file__)), "clientfix")
+CHAT_PATCHES = (
+    "logic/protocolhandler/protocol/notify/sallunlockfunc.lua",
+    "logic/protocolhandler/protocol/chat/schangesubchannel.lua",
+)
 
 
-def apply_clientfix(src):
+def apply_clientfix(src, rels=None):
     """Исправления ошибок в коде самой игры: tools/clientfix/<путь>.lua кладётся в пакет-патч
     и перекрывает одноимённый файл базового пакета."""
+    if rels is None:
+        rels = (os.path.relpath(os.path.join(root, name), CLIENTFIX)
+                for root, _, names in os.walk(CLIENTFIX) for name in names)
     n = 0
-    for root, _, names in os.walk(CLIENTFIX):
-        for name in names:
-            full = os.path.join(root, name)
-            rel = os.path.relpath(full, CLIENTFIX)
-            dst = os.path.join(src, rel)
-            os.makedirs(os.path.dirname(dst), exist_ok=True)
-            shutil.copy2(full, dst)
-            n += 1
+    for rel in rels:
+        dst = os.path.join(src, rel)
+        os.makedirs(os.path.dirname(dst), exist_ok=True)
+        shutil.copy2(os.path.join(CLIENTFIX, rel), dst)
+        n += 1
     return n
 
 
@@ -273,10 +277,7 @@ def cmd_overlay(gamedata, adb, rels):
     with tempfile.TemporaryDirectory() as tmp:
         src = os.path.join(tmp, "lua")
         extract_quiet(p["neko"], src)
-        for rel in rels:
-            dst = os.path.join(src, *rel.split("/"))
-            os.makedirs(os.path.dirname(dst), exist_ok=True)
-            shutil.copy2(os.path.join(CLIENTFIX, *rel.split("/")), dst)
+        apply_clientfix(src, rels)
         out = os.path.join(tmp, "luacode.nekodata")
         with contextlib.redirect_stdout(io.StringIO()):
             nekotool.create(src, out)
@@ -354,10 +355,8 @@ def cmd_restore(gamedata, adb):
     p = res_paths(gamedata)
     if os.path.exists(p["neko_orig"]):
         shutil.copy2(p["neko_orig"], p["neko"])
-    if client_texts():
-        repack(p, p["neko"], apply_clienttext)
-    update_outer_meta(p, p["neko"])
-    adb_push(adb, [p["neko"], p["meta"]])
+    repack(p, p["neko"], lambda src: apply_clienttext(src) + apply_clientfix(src, CHAT_PATCHES))
+    adb_replace(adb, [p["neko"], p["meta"]])
     print(json.dumps({"ok": True}))
 
 

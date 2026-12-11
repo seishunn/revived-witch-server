@@ -626,15 +626,18 @@ router.post('/api/game-settings/visual', async (req, res) => {
         r.ok ? ok(res, Visual()) : fail(res, r.error, 500);
     } finally { applying = false; }
 });
-// Правка клиента, без которой скорость ведьмы не меняется. Не трогает перевод и остальной код игры
-const CLIENT_PATCHES = ['logic/scene/scenecontrollers/trapcontroller.lua', 'logic/newbattle/utility/utility.lua'];
+const CLIENT_PATCHES = [
+    'logic/scene/scenecontrollers/trapcontroller.lua',
+    'logic/newbattle/utility/utility.lua',
+    'logic/protocolhandler/protocol/notify/sallunlockfunc.lua',
+    'logic/protocolhandler/protocol/chat/schangesubchannel.lua',
+];
 router.post(['/api/game-settings/run-speed/install', '/api/game-settings/client-patch/install'], async (_req, res) => {
     if (applying) return fail(res, 'уже идёт правка файлов игры, подождите');
     applying = true;
     try {
-        // все правки клиента разом: скорость ведьмы (trapcontroller) и бессмертные куклы (utility)
         const r = await RunTool(['overlay', GameDataDir, Adb, ...CLIENT_PATCHES]);
-        console.log('[Admin] правки клиента (скорость ведьмы, бессмертие кукол):', JSON.stringify(r));
+        console.log('[Admin] правки клиента:', JSON.stringify(r));
         r.ok ? ok(res, r) : fail(res, r.error, 500);
     } finally { applying = false; }
 });
