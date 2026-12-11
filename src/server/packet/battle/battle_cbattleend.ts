@@ -80,13 +80,9 @@ export default async function(socket:any, rawData:Buffer) {
   const reward = isBossRush ? { roleExp: 0, playerExp: 0, items: [] as [number, number][] } : isArena
     ? { roleExp: 0, playerExp: 0, items: require('../../../data/common/Activity/Arena').BattleEnd(socket, Number(client_message.id), won) }
     : storyKill ? { roleExp: 0, playerExp: 0, favour: 0, items: [] as [number, number][], exact: true }
-    : (client_message.battletype == 3 && won && R.BattleRewardById(Number(BattleInfo.battleID)))
-      || R.BattleRewardFor(kind, resourceStage, isResource && won && resourceStage > 0 && !ResourceCleared(User).includes(resourceStage));
-
-  // бой на этаже сюжета: мана с разбросом и «может выпасть» этажа (Rewards.ts)
-  // + гарантированная добыча этажа (Magic Crystal ×1, как в оригинале)
-  // (кроме боёв с точным списком из оригинала — byBattle.items)
-  if (client_message.battletype == 3 && won && !(reward as any).exact) reward.items = [...R.Spread(reward.items || []), ...R.FloorSureDrops(User.BattleInfo?.DungeonInfo?.id), ...R.FloorBattleDrops(User.BattleInfo?.DungeonInfo?.id)];
+    : client_message.battletype == 3 && won
+      ? R.StoryBattleReward(Number(BattleInfo.battleID), Number(BattleInfo.battleSceneID || User.BattleInfo?.DungeonInfo?.id), isBoss)
+      : R.BattleRewardFor(kind, resourceStage, isResource && won && resourceStage > 0 && !ResourceCleared(User).includes(resourceStage));
   // бой без экрана итогов (cbattleinfo.result = 0, например бой со статуей в замке, 1122) — без маны и предметов:
   // игра их не показывает, а окно «Получено» после него должно показать только осколок зеркала (StoryItems.ts)
   const battleRow = Object.values<any>((CBattleInfoTable as any).Data).find(b => b.id === Number(BattleInfo.battleID));

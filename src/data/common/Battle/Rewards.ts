@@ -9,8 +9,8 @@
 //   lose     — поражение / отступление:          то же (по умолчанию ничего)
 //   chest    — сундук на карте:   { useTable, items }  useTable — по таблице этажа («возможная добыча» + Hematite), где нет — items
 //   floor    — первое прохождение этажа сюжета: { useTable, items }  useTable — firstItems этажа
-//   floorDrop — бой на этаже сюжета: «может выпасть» этажа (itemid в cdungeonselectmainline, в игре — «Возможная
-//              добыча» этажа), каждый предмет с шансом chance %; mana — разброс маны за бой ±spread %
+//   floorDrop — шанс второго материала за обычный сюжетный бой и разброс маны за бой ±spread %.
+//              Для отдельных byBattle без точного списка chance применяется к «Возможной добыче» этажа.
 //   byBox    — сундук с особой добычей: номер (cboxconfig) → предметы; breakable — коробки и вазы на этажах
 //   manaTree — жила маны на этаже: perCrystal маны за каждый высыпавшийся кристалл (их в жиле 5)
 //   monsterHpBars — у врагов все полоски здоровья из таблицы игры (раньше сервер брал только первую)
@@ -169,6 +169,27 @@ const mainline = rows(MainLineTable);
 const floorOfScene = (scene: number) => mainline.find(f => f.sceneid === scene || (f.smallnodeid || []).includes(scene));
 const boxes = new Map<number, any>(rows(BoxTable).map(b => [b.id, b]));
 
+interface StoryRewardTier {
+    playerExp: number;
+    roleExp: number;
+    favour: number;
+    mana: number;
+    materials: number[];
+}
+
+// Награда за победу над группой монстров в Adventure. Действующие byBattle имеют приоритет.
+const storyTiers: Record<string, StoryRewardTier> = {
+    '1':   { playerExp: 40, roleExp: 120, favour: 15, mana: 500, materials: [74003, 76000] },
+    '2':   { playerExp: 115, roleExp: 250, favour: 20, mana: 1000, materials: [74003, 76000, 74000] },
+    '2.5': { playerExp: 165, roleExp: 375, favour: 25, mana: 1400, materials: [74003, 76000, 74000] },
+    '3':   { playerExp: 230, roleExp: 525, favour: 30, mana: 1900, materials: [74003, 76000, 76001, 74000] },
+    '3.5': { playerExp: 300, roleExp: 650, favour: 35, mana: 2400, materials: [74003, 76001, 74000, 70001] },
+    '4':   { playerExp: 390, roleExp: 800, favour: 45, mana: 3100, materials: [74003, 76001, 74000, 70001] },
+    '4.5': { playerExp: 480, roleExp: 950, favour: 50, mana: 3800, materials: [74001, 76002, 74000, 70001] },
+    '5':   { playerExp: 600, roleExp: 1150, favour: 60, mana: 4600, materials: [74001, 76002, 76003, 74000] },
+    '6':   { playerExp: 750, roleExp: 1400, favour: 70, mana: 5500, materials: [74002, 74001, 76002, 76003] },
+};
+
 // Сундук: что лежит в сундуках этажа по таблице (null — сундук не на этаже сюжета)
 // Сундук на этаже: «возможная добыча» этажа (itemid — на 1-1 Shimmering Light) по 1 + Hematite (76000) ×1 —
 // как на роликах оригинала. chestrewardItems этажа (Souls ×20 и т.д.) — НЕ сундук, а награда за исследование
@@ -259,6 +280,35 @@ export function BattleRewardById(battleId: number): BattleReward | null {
     if (Array.isArray(b.items)) return { roleExp: b.roleExp, playerExp: b.playerExp, favour: b.favour, items: MergeItems([...(b.exactMana ? items : Spread(items)), ...b.items]), exact: true };
     return { roleExp: b.roleExp, playerExp: b.playerExp, favour: b.favour, items };
 }
+
+export function StoryBattleReward(battleId: number, scene: number, boss: boolean): BattleReward {
+    const override = BattleRewardById(battleId);
+    if (override?.exact) return override;
+
+    const floor = floorOfScene(scene);
+    const tier = floor && storyTiers[String(floor.floor).split('-')[0]];
+    if (override || !tier) {
+        const reward = override ?? BattleRewardFor(boss ? 'boss' : 'battle');
+        return { ...reward, items: MergeItems([...Spread(reward.items), ...FloorSureDrops(scene), ...FloorBattleDrops(scene)]) };
+    }
+
+    const materials = [...new Set<number>([...(floor.itemid || []).filter((id: number) => id > 0), ...tier.materials])];
+    const count = boss ? 2 : 1;
+    const expFactor = boss ? 1.5 : 1;
+    const [material] = materials.splice(Math.floor(Math.random() * materials.length), 1);
+    const drops: Items = [[RandomEquipFor(material) || material, count]];
+    if (materials.length && Math.random() * 100 < Current.floorDrop.chance) {
+        const bonus = materials[Math.floor(Math.random() * materials.length)];
+        drops.push([RandomEquipFor(bonus) || bonus, 1]);
+    }
+    return {
+        playerExp: Math.round(tier.playerExp * expFactor),
+        roleExp: Math.round(tier.roleExp * expFactor),
+        favour: tier.favour * count,
+        items: MergeItems([...Spread([[35002, tier.mana * count]]), ...FloorSureDrops(scene), ...drops]),
+    };
+}
+
 export function MergeItems(items: Items): Items {
     const m = new Map<number, number>();
     for (const [id, n] of items) m.set(id, (m.get(id) || 0) + n);
