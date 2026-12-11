@@ -5,10 +5,11 @@ import fs from 'fs';
 import path from 'path';
 import Config from '../../config.json';
 
-export const GameDataDir: string = process.env.GAMEDATA_DIR || (Config as any).GameDataDir || '';
+const gameData = process.env.GAMEDATA_DIR || (Config as any).GameDataDir;
+export const GameDataDir: string = gameData ? path.resolve(gameData) : '';
 // сюда кладутся собранные патчи и APK (рядом с папкой данных игры, не в репозитории)
-export const UpdateDir: string = process.env.UPDATE_DIR || (Config as any).UpdateDir
-    || (GameDataDir ? path.join(GameDataDir, '..', 'update') : '');
+const updates = process.env.UPDATE_DIR || (Config as any).UpdateDir;
+export const UpdateDir: string = updates ? path.resolve(updates) : (GameDataDir ? path.join(GameDataDir, '..', 'update') : '');
 
 function readJson(file: string): any {
     try { return JSON.parse(fs.readFileSync(file, 'utf8').replace(/^﻿/, '')); } catch { return null; }

@@ -27,6 +27,18 @@ npm start
 
 После переноса соберите на вкладке «Телефон» данные для загрузки и APK с адресом нового сервера.
 
+### Переносимый сервер для Windows x64
+
+Готовый ZIP распакуйте в доступную для записи папку и запустите `Start Server.exe`. Node.js и Python для сборки APK и патчей уже внутри. Для установки по Wi‑Fi положите `.xapk` и папку `com.YoStarEN.RevivedWitch` рядом с EXE. Если данные лежат в другом месте, задайте `GameDataDir` и при необходимости `XapkPath` в `app/config.json`. Относительные пути считаются от `app`.
+
+В админке в разделе **Телефон → Загрузка по сети** укажите локальный IP компьютера и порт 5000. Соберите данные для загрузки, затем APK. На телефоне в той же сети откройте `http://<IP-компьютера>:5000/apk`. ADB нужен для работы с USB или эмулятором.
+
+Для создания ZIP на Windows установите зависимости проекта через `npm ci` и зависимости Python через `pip install -r tools/requirements.txt`. Запустите сборку от чистого коммита, например:
+
+```powershell
+python tools/build_portable.py --ref HEAD --node C:/path/to/node.exe --output Revived-Witch-Server-Windows-x64.zip
+```
+
 ## CN documentation
 
 ### 简介

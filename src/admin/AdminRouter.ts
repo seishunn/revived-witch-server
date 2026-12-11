@@ -15,6 +15,7 @@ import ServerItemAttr from '../data/excel/item/citemattr.json';
 const router = express.Router();
 const GameDataDir: string = (Config as any).GameDataDir;
 const Adb: string = (Config as any).Adb || 'D:/LDPlayer/LDPlayer14/adb.exe';
+const Python = process.env.PYTHON_EXECUTABLE || 'python';
 
 // ---------- доступ только с этого компьютера ----------
 router.use((req: Request, res: Response, next: NextFunction) => {
@@ -63,7 +64,7 @@ function EmulatorSerial(): string {
 function RunTool(args: string[], timeout = 180000, script = 'rwtext.py'): Promise<any> {
     const env = args.includes(Adb) ? { ...process.env, ANDROID_SERIAL: EmulatorSerial() } : process.env;
     return new Promise(resolve => {
-        execFile('python', [path.join(ToolsDir, script), ...args], { timeout, maxBuffer: 64 * 1024 * 1024, env }, (err, stdout, stderr) => {
+        execFile(Python, [path.join(ToolsDir, script), ...args], { timeout, maxBuffer: 64 * 1024 * 1024, env }, (err, stdout, stderr) => {
             const last = String(stdout).trim().split(/\r?\n/).pop() || '';
             try { resolve(JSON.parse(last)); }
             catch { resolve({ ok: false, error: (stderr || err?.message || last || 'неизвестная ошибка').toString().slice(-2000) }); }
@@ -662,7 +663,7 @@ router.post('/api/phone/sync', (req, res) => {
     phoneJob = job;
     const manifest = path.join(CacheDir, `phone_${serial.replace(/[^\w]/g, '_')}.json`);
     fs.mkdirSync(CacheDir, { recursive: true });
-    const p = require('child_process').spawn('python', [path.join(ToolsDir, 'phone_sync.py'), 'sync', GameDataDir, Adb, serial, manifest]);
+    const p = require('child_process').spawn(Python, [path.join(ToolsDir, 'phone_sync.py'), 'sync', GameDataDir, Adb, serial, manifest]);
     let buf = '', last: any = null, errText = '';
     p.stdout.on('data', (d: Buffer) => {
         buf += d.toString('utf8');
@@ -725,7 +726,7 @@ router.post('/api/update/:kind(patches|apk)', (req, res) => {
         : ['apk', xapk, path.join(UpdateDir, 'RevivedWitch.apk'), ip, String(port), path.join(UpdateDir, '..', 'apk_key')];
     const job: UpdateJob = { kind, running: true, started: Date.now(), progress: null, result: null };
     updateJob = job;
-    const p = require('child_process').spawn('python', [path.join(ToolsDir, 'update_build.py'), ...args]);
+    const p = require('child_process').spawn(Python, [path.join(ToolsDir, 'update_build.py'), ...args]);
     let buf = '', last: any = null, errText = '';
     p.stdout.on('data', (d: Buffer) => {
         buf += d.toString('utf8');
@@ -745,7 +746,7 @@ router.post('/api/update/:kind(patches|apk)', (req, res) => {
 });
 function RunToolRaw(args: string[], timeout: number, script: string): Promise<any> {
     return new Promise(resolve => {
-        execFile('python', [path.join(ToolsDir, script), ...args], { timeout, maxBuffer: 16 * 1024 * 1024 }, (err, stdout, stderr) => {
+        execFile(Python, [path.join(ToolsDir, script), ...args], { timeout, maxBuffer: 16 * 1024 * 1024 }, (err, stdout, stderr) => {
             const lastLine = String(stdout).trim().split(/\r?\n/).pop() || '';
             try { resolve(JSON.parse(lastLine)); } catch { resolve({ ok: false, error: String(stderr || err?.message || lastLine || 'ошибка').slice(-1000) }); }
         });
