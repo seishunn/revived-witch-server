@@ -22,8 +22,10 @@ export default async function(socket:any, rawData:Buffer) {
     // сценка может выдать задание (Tasks.ts, EVENT_TASKS) — после ответа, когда игра закончила сценку
     // сценка может отдать предмет-«флажок» задания (StoryItems.ts, EVENT_ITEMS) — до заданий
     if (client_message.kind === 1) {
-        await require('../../../data/common/Progress/StoryItems').OnEventFinished(socket, client_message.value);
+        const storyItems = require('../../../data/common/Progress/StoryItems');
+        await storyItems.OnEventFinished(socket, client_message.value);
         require('../../../data/common/Progress/Tasks').OnEventFinished(socket, client_message.value);
+        if (client_message.value === 100205) await storyItems.RecoverOpenedBoxItems(socket);
         require('../../../data/common/Dev/Snapshots').AutoSaveNow(socket, 'После сценки ' + require('../../../data/common/Dev/Rewind').EventLabel(client_message.value));
     }
     // NPC может отдать сюжетный предмет (StoryItems.ts) — до заданий: «найти предмет» проверяется сразу

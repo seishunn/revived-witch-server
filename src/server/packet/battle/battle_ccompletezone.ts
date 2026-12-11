@@ -90,12 +90,8 @@ async function MarkPassed(socket: any, floorId: number, outPoint: number) {
             // В промежуточных главах (2.5, 3.5, 4.5) этого сообщения нет: в оригинале после 2.5-1 «Floor 13» не приходит
             if (next !== current && !String(current.floor).includes('.')) teleport = TeleportMessage(next.sceneid);
             const items = require('../../../data/common/Battle/Rewards').FloorItems(current.id);
-            if (items.length) {
-                const AddItem = require('../../../data/common/Item/AddItem').default;
-                // без окна «Items Obtained»: игра сама показывает эти предметы окном «Clearance Rewards» (scompletezone.firstPassAward)
-                firstPass = (await AddItem(socket, items, true)).AddItemInfos;
-                console.log(`[Награда] этаж ${current.floor} пройден впервые: ${JSON.stringify(items)}`);
-            }
+            // Игра сама показывает награды в «Clearance Rewards» (scompletezone.firstPassAward).
+            firstPass = await require('../../../data/common/Progress/StoryItems').GrantFloorItems(socket, current, items);
         }
         if (current.sort > before) require('../../../data/common/Guide/StartGuide').OnFloorPassed(socket, current.floor); // сценка в городе (2-2 → 2003, 2-13 → 2004)
         console.log(`[Zone] пройден этаж ${current.floor} (id ${current.id}), следующий ${next.floor} (id ${next.id}); прогресс ${before} -> ${GetProgress(socket.userData)}`);

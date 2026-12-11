@@ -136,7 +136,11 @@ function Fire(socket: any, ev: ServerEvent, why: string) {
     if (!ev.isrepeat) FinishEvent(socket.userData, ev.id);
     // тип 8 игра серверу не подтверждает — задания от него (Tasks.ts, STEPS: 100470 на 4-19) проверяем сразу;
     // тип 9 — когда игра пришлёт ccommit (конец сценки)
-    if (!ev.isrepeat && EventType.get(Number(ev.id)) === 8) require('./Tasks').OnChange(socket);
+    if (!ev.isrepeat && EventType.get(Number(ev.id)) === 8) {
+        const storyItems = require('./StoryItems');
+        if (storyItems.EVENT_ITEMS[ev.id]) storyItems.OnEventFinished(socket, ev.id).catch(console.error);
+        else require('./Tasks').OnChange(socket);
+    }
 }
 const EventType = new Map<number, number>(((t: any) => Array.isArray(t.Data) ? t.Data : Object.values(t.Data))(require('../../excel/event/ceventconfig.json'))
     .map((e: any) => [Number(e.id), Number(e.eventType)]));

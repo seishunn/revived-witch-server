@@ -100,10 +100,7 @@ export default async function (socket:any,items:[number,number][],silent:boolean
             "技能":BagTypes.BAG,
         }
     
-        let AddItemNum = 0 ;
-    
-        
-        let BagType=0;
+        const newItemsByBag = new Map<number, typeof Item.DefaultData[]>();
         items.forEach(([itemid,num])=>{
             const AddItem = ItemData.find(item=>item.id===itemid);
             if(AddItem){
@@ -114,7 +111,7 @@ export default async function (socket:any,items:[number,number][],silent:boolean
                 if("技能"===AddItemType){
                     gain=1;
                 }
-                BagType=AddBagTypeEnum[AddItemType];
+                const BagType=AddBagTypeEnum[AddItemType];
         
                 const deadlines = require('./LimitedItems').Deadlines(itemid, num);
                 const AddItemInfo:typeof ItemInfo.DefaultData={
@@ -188,7 +185,9 @@ export default async function (socket:any,items:[number,number][],silent:boolean
                             data.items.push(AddItemData);
                             AddItemDatas.push(AddItemData); // только новые предметы, иначе клиент выставит число = прибавке
                             data.capacity+=1;
-                            AddItemNum+=1;
+                            const newItems = newItemsByBag.get(BagType);
+                            if (newItems) newItems.push(AddItemData);
+                            else newItemsByBag.set(BagType, [AddItemData]);
                         }else{
                             const Itemindex=data.items.findIndex(data=>data.id===itemid);
                             data.items[Itemindex].number+=num;
@@ -210,11 +209,11 @@ export default async function (socket:any,items:[number,number][],silent:boolean
                 itemList: AddItemInfos,
             })
         );
-        if(AddItemNum>0){
+        for (const [bagType, data] of newItemsByBag) {
             socket.send(CmdID.item.sadditem,
                 SAddItem.Marshal({
-                    bagType:BagType,
-                    data:AddItemDatas,
+                    bagType,
+                    data,
                 })
             );
         }

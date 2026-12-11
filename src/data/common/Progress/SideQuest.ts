@@ -31,6 +31,9 @@ export const SceneOfStage = (stage: number) => chapterOf(stage) ? Number(stages.
 
 interface Quest { stages: Record<string, number>; passed: number }
 const All = (user: any): Record<string, Quest> => (user.PlayerInfo.UserInfo.sideQuests ||= {});
+export function HasUnlockedWithItem(user: any, itemId: number): boolean {
+    return chapters.some(c => c.item === itemId && Boolean(All(user)[c.id]));
+}
 const Fresh = (c: typeof chapters[number]) => Object.fromEntries(c.floors.map((id, i) => [id, i ? LOCK : OPEN]));
 const Bean = (id: number, q: Quest) => ({ DungeonID: id, questInfo: Object.entries(q.stages).map(([k, v]) => [Number(k), v] as [number, number]), hasPassed: q.passed });
 

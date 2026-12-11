@@ -10,6 +10,52 @@
 //            которыми задания 3 главы отмечают выполненный шаг
 //   battle — выигран сюжетный бой (номер боя BattleID); выдаётся после достижений: плашки сверху идут по очереди
 //   box    — сундук (copendungeonbox, boxId = id из cboxconfig); кладётся в сундук вместе с обычной наградой
+import { Floor, FloorById, GetProgress } from './Progress';
+
+// Одноразовые предметы за первое прохождение. Источник семян — citemspecialaccess 9–11.
+// Broken Segment есть в firstItems, но нужен для открытия Intangible Memory даже при настройке других наград этажа.
+const FLOOR_ITEMS: Record<number, number[]> = {
+    17: [31083, 31091], // 2-13, Giant Tree
+    41: [31085],        // 3-18, Saintess Square
+    67: [31087],        // 4-20, Underground Square
+};
+const TREE_SEED_LEVELS: Record<number, number> = { 31083: 2, 31085: 3 };
+
+function AlreadyHaveFloorItem(user: any, itemId: number): boolean {
+    const { GetItemCount } = require('../Shop/ShopConfig');
+    if (GetItemCount(user, itemId) > 0) return true;
+    if (itemId === 31091) return require('./SideQuest').HasUnlockedWithItem(user, itemId);
+    const treeLevel = TREE_SEED_LEVELS[itemId];
+    if (!treeLevel) return false;
+    const tree = user.PlayerInfo.UserInfo.yard;
+    const level = Math.max(1, Number(tree?.levels?.[100]) || 0);
+    // Зерно списывается при старте стройки, уровень меняется после получения результата.
+    return level >= treeLevel || (level + 1 === treeLevel && Number(tree?.jobs?.[100]) > 0);
+}
+
+export async function GrantFloorItems(socket: any, floor: Floor, rewards: [number, number][] = []) {
+    const special = FLOOR_ITEMS[floor.id] || [];
+    const items = rewards.filter(([id]) => !special.includes(id));
+    const given = Given(socket.userData);
+    const claims: string[] = [];
+    for (const id of special) {
+        const key = `floor${floor.id}item${id}`;
+        if (given.includes(key)) continue;
+        claims.push(key);
+        if (!AlreadyHaveFloorItem(socket.userData, id)) items.push([id, 1]);
+    }
+    given.push(...claims);
+    if (!items.length) return [];
+    try {
+        const { AddItemInfos } = await require('../Item/AddItem').default(socket, items, true);
+        console.log(`[Награда] первое прохождение ${floor.floor}: ${JSON.stringify(items)}`);
+        return AddItemInfos;
+    } catch (e) {
+        for (const key of claims) given.splice(given.indexOf(key), 1);
+        throw e;
+    }
+}
+
 export const NPC_ITEMS: Record<number, [number, number][]> = {
     10011: [[20005, 1]],    // 2-1: старший брат-гусеница отдаёт Pot (окно 2)
     10036: [[20027, 1]],    // 13016 (3-8): Silverbow — медведь «often smashes the ice of the frozen lake» → 20013 выполнено, приходит 20014
@@ -24,6 +70,7 @@ export const OPTION_ITEMS: Record<number, [number, number][]> = {
 export const EVENT_ITEMS: Record<number, [number, number][]> = {
     100186: [[20007, 1]],   // 2-2 Winding Path (12005): лягушка в сценке (таймлайн 3002) отдаёт Time Music Box (окно 1) →
                             //   «Лягушка и бабочка · Волшебная палочка» (10012: условие начала — Music Box в сумке)
+    100492: [[20011, 1]],   // 2-4 (12007): Эгам, таймлайн 1110 → Witch Notebook: Homesick (окно 26)
     100304: [[20030, 1]],   // 10014 (2.5-2): Erina «Master, you look worried…» — единственная сценка сцены из условия 10019 → выполнено
     100330: [[20032, 1]],   // 10019 (2.5-4): ведьма возвращает Anemone её Flame Emblem → «Find Anemone» (10027) выполнено
     100348: [[20029, 1]],   // 13004: лиса-воришка поймана → «Проучить воришек» (20010) выполнено
@@ -121,6 +168,23 @@ export function BoxItems(user: any, boxId: number): [number, number][] {
     return b.items.map(([id, n]) => [id, n] as [number, number]);
 }
 
+// Сюжетный предмет, для которого задание приняли после открытия сундука.
+export async function RecoverOpenedBoxItems(socket: any) {
+    const user = socket.userData;
+    const T = require('./Tasks');
+    const { IsOpened } = require('./Exploration');
+    const { GetItemCount } = require('../Shop/ShopConfig');
+    for (const [id, box] of Object.entries(BOX_ITEMS)) {
+        if (!IsOpened(user, Number(id)) || !T.HasTask(user, box.need) || T.TaskDone(user, box.need)) continue;
+        const items = box.items.filter(([itemId]) => GetItemCount(user, itemId) === 0);
+        if (items.length && !Given(user).includes(`box${id}`)) {
+            Given(user).push(`box${id}`);
+            await require('../Item/AddItem').default(socket, items);
+            console.log(`[Предмет] ранее открытый сундук ${id}: ${JSON.stringify(items)}`);
+        }
+    }
+}
+
 // Осколки зеркала (20001) — задание 10001 «Собрать осколки зеркала» (выполнено, когда осколков 5).
 // Ведьма подбирает их в сценках, окна «Получен предмет» там нет — игра ждёт, что предмет положит сервер,
 // и по обновлению задания показывает сверху «Main Story: Collect the Mirror Shards N / 5»:
@@ -204,6 +268,12 @@ export async function DropLegacy(socket: any) {
 }
 export async function GrantPassed(socket: any) {
     await DropLegacy(socket);
+    await RecoverOpenedBoxItems(socket);
+    const progress = GetProgress(socket.userData);
+    for (const id of Object.keys(FLOOR_ITEMS).map(Number)) {
+        const floor = FloorById(id);
+        if (floor && floor.sort <= progress) await GrantFloorItems(socket, floor);
+    }
     await require('../Role/SkillUnlock').GrantPassed(socket); // навыки, открытые сервером (Role/SkillUnlock.ts)
     const T = require('./Tasks');
     if (T.HasTask(socket.userData, 20001)) await OnNpcTalkEnd(socket, 10011);
@@ -217,7 +287,7 @@ export async function GrantPassed(socket: any) {
     const mods = socket.userData?.PlayerInfo?.UserInfo?.storyModules || {};
     for (const id of Object.keys(MODULE_ITEMS)) if (Number(mods[id]) === 4) await GiveOnce(socket, `mod${id}`, MODULE_ITEMS[+id], `модуль ${id} (пройден раньше)`);
     // сцены, на которые уже входили (этаж сцены открыт: пройден предыдущий)
-    const P = require('./Progress'), progress = P.GetProgress(socket.userData);
+    const P = require('./Progress');
     for (const id of Object.keys(SCENE_ITEMS)) { const f = P.FloorByScene(+id); if (f && f.sort <= progress) await GiveOnce(socket, `scene${id}`, SCENE_ITEMS[+id], `сцена ${id} (была раньше)`); }
     for (const key of Object.keys(SHARD_STEPS)) {
         if (key.startsWith('ev') && finished.includes(Number(key.slice(2)))) await ShardStep(socket, key);
