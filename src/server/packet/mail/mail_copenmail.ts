@@ -5,5 +5,5 @@ import { MailBox, STATUS } from '../../../data/common/Mail/Mail';
 export default async function(socket:any, rawData:Buffer) {
     const id = Number(COpenMail.Unmarshal(rawData).uniqueId);
     const m = MailBox(socket.userData).find(x => x.uniqueId === id);
-    if (m && m.status === STATUS.UNREAD) m.status = STATUS.READ;
+    if (m && !m.questId && m.status === STATUS.UNREAD) m.status = STATUS.READ;
 };

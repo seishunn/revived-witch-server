@@ -163,6 +163,7 @@ export const OpenApi = {
                 description: 'Если игрок в игре, письмо появится сразу; иначе — при следующем входе. Подарки забираются в игре кнопкой в письме.',
                 requestBody: body({ type: 'object', required: ['to', 'title', 'content'], properties: {
                     to: { type: 'string', description: 'аккаунт или all — всем' }, title: { type: 'string' }, content: { type: 'string' }, signature: { type: 'string' },
+                    questId: { type: 'integer', description: 'ID опроса, 0 — обычное письмо' },
                     items: { type: 'array', items: { type: 'array', items: { type: 'integer' } }, description: '[[id, количество]], энергия — 35003' },
                     roles: { type: 'array', items: { type: 'integer' } }, days: { type: 'integer', description: 'срок хранения в днях, 0 — бессрочно' } } },
                     { to: '15674745610', title: 'Подарок', content: 'Спасибо, что играете!', signature: 'Администрация', items: [[35001, 1000]], roles: [], days: 0 }),

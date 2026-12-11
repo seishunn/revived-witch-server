@@ -752,10 +752,19 @@ router.put('/api/game-settings', (req, res) => {
 });
 
 // ---------- почта ----------
+router.get('/api/player-reports', (_req, res) => {
+    const reports = Object.values(Accounts()).flatMap((account: any) => {
+        const info = account.PlayerInfo.UserInfo;
+        return (info.playerReports ?? []).map((report: any) => ({ ...report, reporterId: info.userid }));
+    });
+    reports.sort((a, b) => b.time - a.time);
+    ok(res, { reports });
+});
+
 function MailView(m: any) {
     const { HasGifts } = require('../data/common/Mail/Mail');
     return { uniqueId: String(m.uniqueId), title: m.title, content: m.content, signature: m.signature, items: m.items || [], roles: m.roles || [],
-        receiveTime: m.receiveTime, deleteTime: m.deleteTime, status: m.status, gifts: HasGifts(m) };
+        receiveTime: m.receiveTime, deleteTime: m.deleteTime, status: m.status, gifts: HasGifts(m), questId: m.questId || 0, surveyAnswer: m.surveyAnswer };
 }
 router.get('/api/mail/:account', (req, res) => {
     const acc = Accounts()[req.params.account];
@@ -778,9 +787,12 @@ router.post('/api/mail', (req, res) => {
     }
     if (items.length > 50) return fail(res, 'не больше 50 предметов в письме');
     const { PutMail, GiftRoles } = require('../data/common/Mail/Mail');
+    const questId = Number(b.questId) || 0;
+    if (questId && !require('../data/excel/mail/csurveyconfig.json').Data.some((survey: any) => survey.id === questId)) return fail(res, 'опрос не найден');
     const roles: number[] = (Array.isArray(b.roles) ? b.roles : []).map(Number);
     const bad = roles.find(r => !GiftRoles.includes(r));
     if (bad !== undefined) return fail(res, `персонажа ${bad} нельзя подарить`);
+    if (questId && !items.length && !roles.length) return fail(res, 'к письму с опросом нужно приложить награду');
     const days = Number(b.days) || 0;
     const to: string[] = b.to === 'all' ? Object.keys(Accounts()) : [String(b.to || '')];
     if (!to.length || !Accounts()[to[0]]) return fail(res, 'получатель не найден', 404);
@@ -788,7 +800,7 @@ router.post('/api/mail', (req, res) => {
     for (const account of to) {
         const socket = SocketFor(account);
         if (!socket) continue;
-        const m = PutMail(socket, { title, content, signature: b.signature, items, roles, days });
+        const m = PutMail(socket, { title, content, signature: b.signature, items, roles, days, questId });
         sent.push({ account, online: !socket.offline, uniqueId: String(m.uniqueId) });
     }
     ok(res, { sent });

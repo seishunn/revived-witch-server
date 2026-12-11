@@ -1,4 +1,6 @@
 import { CmdID } from '../../../data/CmdID';
+import { BaseUserData, FindUser } from '../../../data/common/Friends/Friends';
+import { StateOf as AchievementStateOf } from '../../../data/common/User/Achievement';
 import CLookOtherInfo from '../../../data/def/chat/clookotherinfo';
 import SLookOtherInfo from '../../../data/def/chat/slookotherinfo';
 
@@ -39,7 +41,7 @@ export function RoleForShow(user: any, r: any) {
 
 export default async function(socket:any, rawData:Buffer) {
     const client_message = CLookOtherInfo.Unmarshal(rawData);
-    const other = require('../../../data/common/Friends/Friends').FindUser(client_message.userId);
+    const other = FindUser(client_message.userId);
     if (!other) {
         console.log(`[Профиль] игрок ${client_message.userId} не найден`);
         return;
@@ -51,10 +53,7 @@ export default async function(socket:any, rawData:Buffer) {
     const display = (assets.displayRole || []).map((id: any) => roles.find(r => Number(r.id) === Number(id))).filter(Boolean).slice(0, 4);
 
     socket.send(CmdID.chat.slookotherinfo, SLookOtherInfo.Marshal({
-        baseUserData: {
-            userId: BigInt(ui.userid), userName: String(ui.username || ''), avatarId: int(ui.avatarId), frameId: int(ui.frameId),
-            userLv: int(ui.userlevel) || 1, showBadges: [],
-        } as any,
+        baseUserData: { ...BaseUserData(other), showBadges: AchievementStateOf(other).show.slice(0, 5) },
         title: String(ui.username || ''), // окно показывает его как имя (Detail/Title/Name)
         introduce: String(ui.introduce || ''),
         support: sup ? { roleId: int(sup.id), roleLv: int(sup.lv) || 1, breakLv: int(sup.breakLv), skin: int(sup.skin) }

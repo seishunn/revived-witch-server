@@ -278,6 +278,7 @@
         31223,
         31224,
         31225,
+        31226,
         31227,
         31228,
         31229,
@@ -10385,6 +10386,23 @@
             "icon": 13267,
             "destribeTextID": 1802942,
             "destribe": "庆祝万圣节活动上线，购买可获得抽卡道具和专属装备的购买道具"
+        },
+        "31226": {
+            "pinJi": 3,
+            "page": 0,
+            "timeLimited": 0,
+            "resolvegetitemnum": [0, 0],
+            "nameTextID": 1802955,
+            "access": [],
+            "Rank": 47,
+            "itemtypeid": 58,
+            "resolvegetitem": [0, 0],
+            "maxNum": 1,
+            "name": "猫猫头像框",
+            "id": 31226,
+            "icon": 13546,
+            "destribeTextID": 1802956,
+            "destribe": "猫猫头像框"
         },
         "31227": {
             "pinJi": 3,

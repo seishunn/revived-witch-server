@@ -17,20 +17,16 @@ class CSendChatMsg {
 	hyperlinks : [],
     }
 
-    static Unmarshal(buffer: Buffer): CSendChatMsg { 
-	const reader = new BufferReader(buffer)
-try{
-	CSendChatMsg.DefaultData.channelType = reader.readInt32()
-	CSendChatMsg.DefaultData.msg = reader.readString()
-	const hyperlinksLength = reader.readCompactUInt32();
-
-	for (let i = 0; i < hyperlinksLength; i++) {
-	    CSendChatMsg.DefaultData.hyperlinks.push(hyperlinks.Unmarshal(reader));
-	}} catch (e) {
-	console.error(e);
-}
- 
-	return Object.assign({},CSendChatMsg.DefaultData);
+    static Unmarshal(buffer: Buffer): CSendChatMsg {
+        const reader = new BufferReader(buffer);
+        const channelType = reader.readInt32();
+        const msg = reader.readString();
+        const count = reader.readCompactUInt32();
+        // В записи Hyperlink три поля фиксированного размера: int64, int32, int32.
+        if (count * 16 !== buffer.length - reader.offset) throw new RangeError('Invalid chat hyperlinks');
+        const links: CSendChatMsg['hyperlinks'] = [];
+        for (let i = 0; i < count; i++) links.push(hyperlinks.Unmarshal(reader));
+        return { channelType, msg, hyperlinks: links };
     }
 
     static Marshal(data: CSendChatMsg): Buffer { 

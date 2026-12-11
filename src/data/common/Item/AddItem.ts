@@ -116,13 +116,14 @@ export default async function (socket:any,items:[number,number][],silent:boolean
                 }
                 BagType=AddBagTypeEnum[AddItemType];
         
+                const deadlines = require('./LimitedItems').Deadlines(itemid, num);
                 const AddItemInfo:typeof ItemInfo.DefaultData={
                     gain:gain,
                     id:itemid,
                     itemtype:AddItemTypeEnum[AddItemType],
                     bagtype:BagType,
                     number:num,
-                    delTime:[],
+                    delTime: deadlines,
                 }
         
                 const AddItemData:typeof Item.DefaultData={
@@ -132,7 +133,7 @@ export default async function (socket:any,items:[number,number][],silent:boolean
                     key : itemid,
                     position : 0,
                     number : num,
-                    delTime : [],//删除时间
+                    delTime : deadlines,
                     extra : { //不是装备就忽略
                         equipType : 0,//--装备类型
                         stage : 0,//--突破等级
@@ -191,6 +192,7 @@ export default async function (socket:any,items:[number,number][],silent:boolean
                         }else{
                             const Itemindex=data.items.findIndex(data=>data.id===itemid);
                             data.items[Itemindex].number+=num;
+                            if (deadlines.length) BagItem.delTime = (BagItem.delTime || []).concat(deadlines);
                             // sadditem вместо smodifyitemnum (клиент падает, если предмета нет в его сумке)
                             socket.send(CmdID.item.sadditem,
                                 SAddItem.Marshal({ bagType: BagType, data: [data.items[Itemindex]] })
@@ -230,4 +232,3 @@ export default async function (socket:any,items:[number,number][],silent:boolean
     try { require("../User/Achievement").Check(socket); } catch (e) { console.error(e); }
     return {AddItemInfos,AddItemDatas};
 }
-  

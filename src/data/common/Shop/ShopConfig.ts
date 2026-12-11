@@ -4,6 +4,8 @@
 import { ReadSettings, WriteSettings } from '../../../admin/SettingsFile';
 import FurnitureData from '../Yard/client_furniture.json'; // мебель и темы из таблиц клиента (tools/export_furniture.py)
 import ChristmasShops from '../Activity/client_christmas_shops.json';
+import { HasSkin, SkinByItem } from '../Role/Skins';
+import { IsFrameItem } from '../User/Heads';
 //
 // Валюты: 35001 алмазы, 35002 мана, 35003 энергия (精神), 35011 белые лепестки, 35012 золотые.
 // limit: -1 = без ограничений.
@@ -25,12 +27,22 @@ export interface ShopDef {
 }
 
 const MANA = 35002, DIAMOND = 35001, SPIRIT = 35003;
+const GOLDEN_PETAL_SHOP = 8;
+
+const goldenPetalCosmetics: [number, number, number][] = [
+    [806, 90008, 0], [807, 90009, 0], // костюмы с неполным комплектом ресурсов клиента
+    [808, 90026, 980], [809, 90029, 980], [810, 90032, 980], [811, 90038, 980],
+    [812, 90053, 980], [813, 90054, 980], [814, 90055, 980],
+    [815, 31034, 100], [816, 31071, 100], [817, 31122, 100], [818, 31226, 100],
+    [819, 31287, 100], [820, 31309, 100], [821, 31456, 100],
+];
 
 function crystals(startId: number, ids: number[], sum: number, price: number) {
     return ids.map((itemId, i) => ({ goodId: startId + i, itemId, itemSum: sum, moneyType: MANA, price, limit: -1 }));
 }
 
 export const SpiritItemId = SPIRIT;
+export const FRIEND_SHOP = 9, FRIEND_POINTS = 35009, FRIEND_REFRESH_COST = 100;
 
 export const Shops: Record<number, ShopDef> = {
     // «Белые лепестки» — энергия и кристаллы прорыва за ману
@@ -49,7 +61,7 @@ export const Shops: Record<number, ShopDef> = {
         ],
     },
     // «Золотые лепестки» — энергия и мана за алмазы
-    8: {
+    [GOLDEN_PETAL_SHOP]: {
         shopType: 5,
         moneyType: `${SPIRIT};${MANA};${DIAMOND}`,
         goods: [
@@ -57,7 +69,18 @@ export const Shops: Record<number, ShopDef> = {
             { goodId: 802, itemId: SPIRIT, itemSum: 200,     moneyType: DIAMOND, price: 150, limit: -1 },
             { goodId: 803, itemId: MANA,   itemSum: 100000,  moneyType: DIAMOND, price: 100, limit: -1 },
             { goodId: 804, itemId: MANA,   itemSum: 1000000, moneyType: DIAMOND, price: 800, limit: -1 },
+            ...goldenPetalCosmetics.map(([goodId, itemId, price]) => ({
+                goodId, itemId, price, itemSum: 1, moneyType: DIAMOND, limit: 1,
+            })),
         ],
+    },
+    [FRIEND_SHOP]: {
+        shopType: 5,
+        moneyType: String(FRIEND_POINTS),
+        goods: [
+            [901, MANA, 20000, 50], [902, 75000, 5, 80], [903, SPIRIT, 30, 100],
+            [904, MANA, 50000, 100], [905, 75003, 5, 80], [906, 75006, 5, 80],
+        ].map(([goodId, itemId, itemSum, price]) => ({ goodId, itemId, itemSum, price, moneyType: FRIEND_POINTS, limit: 1 })),
     },
 };
 
@@ -70,7 +93,7 @@ function ReplaceShops(next: Record<number, ShopDef>) {
     Object.assign(Shops, next);
 }
 
-// Проверка перед сохранением. Новые магазины добавлять нельзя — клиент знает только 7 и 8.
+// Проверка перед сохранением. Разрешены магазины из DefaultShops.
 export function ValidateShops(next: any): string | null {
     if (!next || typeof next !== 'object') return 'нет данных';
     const ids = new Set<number>();
@@ -291,18 +314,44 @@ export const DOLL_EQUIP_SHOP = 16, UNIQUE_EQUIP_SHOP = 25;
     ] };
 }
 // Магазины, где запас товара считается для каждого игрока
-const LIMITED_SHOPS = new Set([FURNITURE_SHOP, 28, 29, 30, 31, 39, 40, ARENA_SHOP, ISLE_SHOP, DOLL_EQUIP_SHOP, UNIQUE_EQUIP_SHOP]);
+const LIMITED_SHOPS = new Set([GOLDEN_PETAL_SHOP, FRIEND_SHOP, FURNITURE_SHOP, 28, 29, 30, 31, 39, 40, ARENA_SHOP, ISLE_SHOP, DOLL_EQUIP_SHOP, UNIQUE_EQUIP_SHOP]);
 // ключ покупок товара: с обновляемым лимитом — свой на каждый период
 const BoughtKey = (good: ShopGood) => good.reset ? `${good.goodId}@${require('./PaidShop').Period(good.reset)}` : String(good.goodId);
 
 // Магазин по номеру: из панели или встроенный
-export function FindShop(shopId: number): ShopDef | undefined { return Shops[shopId] || ExtraShops[shopId]; }
+export function FindShop(shopId: number, user?: any): ShopDef | undefined {
+    const shop = Shops[shopId] || ExtraShops[shopId];
+    if (!shop || shopId !== FRIEND_SHOP || !user) return shop;
+    const alternate = (FriendShopDay() + Number(FriendRefreshUsed(user))) % 2;
+    const middle = Math.ceil(shop.goods.length / 2);
+    return { ...shop, goods: shop.goods.length < 2 ? shop.goods : alternate ? shop.goods.slice(middle) : shop.goods.slice(0, middle) };
+}
+
+function FriendShopDay() {
+    const date = new Date(Date.now() - 4 * 3600000);
+    return Date.UTC(date.getFullYear(), date.getMonth(), date.getDate()) / 86400000;
+}
+
+export function FriendRefreshUsed(user: any): boolean {
+    return user.PlayerInfo.UserInfo.friendShopRefreshDay === FriendShopDay();
+}
+
+export function MarkFriendRefresh(user: any) {
+    user.PlayerInfo.UserInfo.friendShopRefreshDay = FriendShopDay();
+    user.PlayerInfo.UserInfo.shopBought ||= {};
+    user.PlayerInfo.UserInfo.shopBought[FRIEND_SHOP] = {};
+}
 
 // Сколько игрок уже купил: мебель — UserInfo.furnitureBought {товар: штук},
 // остальные — UserInfo.shopBought {магазин: {товар: штук}}
 function Bought(user: any, shopId: number = FURNITURE_SHOP): Record<string, number> {
     const info = user?.PlayerInfo?.UserInfo;
     if (!info) return {};
+    if (shopId === FRIEND_SHOP && info.friendShopStockDay !== FriendShopDay()) {
+        info.friendShopStockDay = FriendShopDay();
+        info.shopBought ||= {};
+        info.shopBought[FRIEND_SHOP] = {};
+    }
     if (shopId === FURNITURE_SHOP) {
         if (!info.furnitureBought || typeof info.furnitureBought !== 'object') info.furnitureBought = {};
         return info.furnitureBought;
@@ -315,12 +364,17 @@ function Bought(user: any, shopId: number = FURNITURE_SHOP): Record<string, numb
 export function GoodRemain(user: any, shopId: number, good: ShopGood): number {
     if (shopId === 24 && !Guild().ShopItems(user).has(good.itemId)) return 0; // не открыт на уровне гильдии
     if (shopId === ISLE_SHOP && !IsleGoodOpen(user, good)) return 0; // не открыт на уровне Beach Stand
+    if (user && shopId === GOLDEN_PETAL_SHOP) {
+        const skinId = SkinByItem.get(good.itemId);
+        if (skinId && HasSkin(user, skinId)) return 0;
+        if (IsFrameItem(good.itemId) && GetItemCount(user, good.itemId) > 0) return 0;
+    }
     if (!LIMITED_SHOPS.has(shopId) || good.limit < 0) return good.limit;
     if (shopId === FURNITURE_SHOP && good.itemId === 777) return good.limit; // тему игра считает сама по купленной мебели
     return Math.max(0, good.limit - (Bought(user, shopId)[BoughtKey(good)] || 0));
 }
 export function AddBought(user: any, shopId: number, good: ShopGood, count: number) {
-    if (!LIMITED_SHOPS.has(shopId) || (shopId === FURNITURE_SHOP && good.itemId === 777)) return;
+    if (!LIMITED_SHOPS.has(shopId) || (shopId === GOLDEN_PETAL_SHOP && good.limit < 0) || (shopId === FURNITURE_SHOP && good.itemId === 777)) return;
     const b = Bought(user, shopId);
     if (good.reset) for (const k of Object.keys(b)) if (k.startsWith(good.goodId + '@') && k !== BoughtKey(good)) delete b[k]; // прошлые периоды
     b[BoughtKey(good)] = (b[BoughtKey(good)] || 0) + count;
@@ -346,7 +400,7 @@ export function ToGoodInfo(good: ShopGood, sortId: number, remain: number = good
 }
 
 export function GetShopGoods(shopId: number, user?: any) {
-    const shop = FindShop(shopId);
+    const shop = FindShop(shopId, user);
     if (!shop) return [];
     const goods = shopId === 24 ? shop.goods.filter(g => Guild().ShopItems(user).has(g.itemId))
         : shopId === ISLE_SHOP ? shop.goods.filter(g => IsleGoodOpen(user, g))
@@ -360,7 +414,7 @@ export function GetItemCount(userData: any, itemId: number): number {
     let total = 0;
     for (const [, bag] of userData?.PlayerInfo?.Bags || []) {
         for (const item of bag.items || []) {
-            if (item.id === itemId) total += Number(item.number) || 0;
+            if (item.id === itemId) total += require('../Item/LimitedItems').AvailableCount(item);
         }
     }
     return total;

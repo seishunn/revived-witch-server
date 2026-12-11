@@ -209,9 +209,20 @@ export function OpenShopEntries() {
 }
 export function IsPaidShop(shopId: number) { return Config.enabled && (shopId === DIAMOND_SHOP || shopId === SKIN_SHOP || PACK_SHOPS.includes(shopId)); }
 
+export function HasAvailableGood(user: any, shopId: number, goodId: number): boolean {
+    if (!IsPaidShop(shopId)) return false;
+    if (shopId === SKIN_SHOP) {
+        const skin = Config.skins.find(item => item.goodId === goodId);
+        return !!skin && SkinInfo(user, skin, 0).goodRemain > 0;
+    }
+    const pack = Config.packs.find(item => item.shopId === shopId && item.goodId === goodId);
+    return !!pack && PackRemain(user, pack) !== 0;
+}
+
 export function SendShop(socket: any, shopId: number) {
     const user = socket.userData;
     if (shopId === DIAMOND_SHOP) {
+        require('./ShopPoints').Send(socket);
         socket.send(CmdID.shop.sopendiamondshop, require('../../def/shop/sopendiamondshop').default.Marshal({
             // Monthly Card — первой карточкой (Shop/HotDeals.ts)
             shopId, goods: [require('./HotDeals').CardInfo(user, 0), ...Config.diamonds.map((d, i) => DiamondInfo(user, d, i + 1))],
@@ -244,6 +255,7 @@ export async function BuyDiamond(socket: any, goodId: number) {
     const wasFirstCharge = !s.first.charged;
     s.first.charged = 1;
     await require('../Item/AddItem').default(socket, [[DIAMOND, total]]);
+    require('./ShopPoints').AddForTopUp(socket, d.price);
     console.log(`[Платный магазин] ${user.PlayerInfo.UserInfo.userid}: пакет ${goodId} ($${(d.price / 100).toFixed(2)}) → +${total} алмазов${first ? ' (первая покупка x2)' : ''}`);
     socket.send(CmdID.shop.sbuydiamondgood, require('../../def/shop/sbuydiamondgood').default.Marshal({
         result: 1, shopId: DIAMOND_SHOP, refresh: DiamondInfo(user, d, Config.diamonds.indexOf(d) + 1),

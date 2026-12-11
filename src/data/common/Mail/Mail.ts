@@ -21,6 +21,7 @@ export interface StoredMail {
     uniqueId: number; title: string; content: string; signature: string; appellation: string;
     items: [number, number][]; roles: number[];
     receiveTime: number; deleteTime: number; status: number;
+    questId?: number; surveyAnswer?: string;
 }
 
 // Персонажи, которых можно подарить (те же, что выпадают в призыве)
@@ -40,7 +41,7 @@ export function MailBox(user: any): StoredMail[] {
             box[i] = {
                 uniqueId: Number(m.uniqueId), title: m.title || '', content: m.content || '', signature: m.signature || '', appellation: m.appellation || '',
                 items: (m.attachment.items || []).map((it: any) => [it.id, Number(it.number) || 0]), roles: [],
-                receiveTime: Number(m.receiveTime) || Date.now(), deleteTime: Number(m.deleteTime) || 0, status: Number(m.status) || 0,
+                receiveTime: Number(m.receiveTime) || Date.now(), deleteTime: Number(m.deleteTime) || 0, status: Number(m.status) || 0, questId: Number(m.questId) || undefined,
             };
         }
     }
@@ -65,7 +66,7 @@ export function ToProto(m: StoredMail) {
         attachment: { items },
         mailType: MAIL_TYPE,
         receiveTime: BigInt(m.receiveTime), deleteTime: BigInt(m.deleteTime || 0),
-        status: m.status, questId: 0,
+        status: m.status, questId: m.questId || 0,
     };
 }
 
@@ -78,7 +79,7 @@ export function DropExpired(user: any): number[] {
     return gone;
 }
 
-export interface NewMail { title: string; content: string; signature?: string; appellation?: string; items?: [number, number][]; roles?: number[]; days?: number }
+export interface NewMail { title: string; content: string; signature?: string; appellation?: string; items?: [number, number][]; roles?: number[]; days?: number; questId?: number }
 
 // Положить письмо в ящик. Если игрок в игре (socket не offline) — оно сразу появится.
 export function PutMail(socket: any, mail: NewMail): StoredMail {
@@ -94,6 +95,7 @@ export function PutMail(socket: any, mail: NewMail): StoredMail {
         receiveTime: now,
         deleteTime: mail.days && mail.days > 0 ? now + mail.days * 86400000 : 0,
         status: STATUS.UNREAD,
+        questId: mail.questId,
     };
     MailBox(socket.userData).push(m);
     if (!socket.offline) {
@@ -110,7 +112,9 @@ export async function Receive(socket: any, ids: number[]) {
     let newRoles = false;
     for (const id of ids) {
         const m = box.find(x => x.uniqueId === id);
-        if (!m) { results.push({ uniqueId: BigInt(id), result: 0 }); continue; }
+        if (!m || (m.questId && !m.surveyAnswer) || (m.deleteTime && m.deleteTime <= Date.now())) {
+            results.push({ uniqueId: BigInt(id), result: 0 }); continue;
+        }
         if (m.status !== STATUS.RECEIVED && HasGifts(m)) {
             const bagItems = (m.items || []).filter(([iid]) => iid !== SPIRIT_ID && !roleByItem.has(iid));
             if (bagItems.length) {

@@ -18,9 +18,11 @@ const Avatars: AvatarRule[] = (HeadData as any).avatars;
 const Frames: FrameRule[] = (HeadData as any).frames;
 const BreakLv: Record<string, number> = (HeadData as any).breakLv;
 const avatarSet = new Set(Avatars.map(a => a.id)), frameSet = new Set(Frames.map(f => f.id));
+const frameItems = new Set(Frames.filter(f => f.item > 0).map(f => f.item));
 
 export function IsAvatar(id: number) { return avatarSet.has(Number(id)); }
 export function IsFrame(id: number) { return frameSet.has(Number(id)); }
+export function IsFrameItem(itemId: number) { return frameItems.has(itemId); }
 
 function HasItem(user: any, itemId: number) {
     for (const [, bag] of user?.PlayerInfo?.Bags || []) for (const it of bag.items || []) if (it.id === itemId && (Number(it.number) || 0) > 0) return true;

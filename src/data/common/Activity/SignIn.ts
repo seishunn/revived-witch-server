@@ -10,6 +10,7 @@
 // Хранится: PlayerInfo.UserInfo.signIn = { [actId]: { days, last: 'ГГГГ-ММ-ДД', received: [номера дней] } }.
 import { CmdID } from '../../CmdID';
 import RoleItemTable from '../../excel/item/croleitem.json';
+import returnActivity from '../../excel/welfare/cbackactivity.json';
 
 export const ACTS = [3001, 7005, 7001, 7002];
 // подарки, которые идут вместе с событием (баннер): виден и отмечается, только пока событие открыто
@@ -19,6 +20,10 @@ const IsActive = (id: number) => !LINKED[id] || Events().IsEventOpen(LINKED[id])
 const Deadline = (id: number) => LINKED[id] ? BigInt(Date.now() + Events().LeftMs(LINKED[id])) : DEADLINE;
 export const ActiveActs = () => ACTS.filter(IsActive);
 const DEADLINE = 4102444800000n; // 2100-01-01 — подарки не кончаются
+const RETURN_ACT = 8004;
+const DAY = 86_400_000;
+const ReturnActive = (user: any) => Number(user.PlayerInfo.UserInfo.returnSignUntil) > Date.now();
+const ActsFor = (user: any) => ReturnActive(user) ? [...ActiveActs(), RETURN_ACT] : ActiveActs();
 const rows = (t: any): any[] => (Array.isArray(t.Data) ? t.Data : Object.values(t.Data));
 // Награды по дням — из таблицы самой игры (клиент 0.2.2 с обновлением: res/luacode, ctotalloginactivity.lua).
 // Серверная копия excel/welfare/ctotalloginactivity.json — из другой версии: там 7001 — «Qixi Gift», а 7005 нет.
@@ -29,6 +34,7 @@ const Rewards = new Map<number, [number, number][]>(Object.entries({
     7002: ['70001@2', '74002@20', '70001@2', '31037@1', '70002@2', '31038@1', '90011@1'],      // Relaxing Holiday (7-й день — наряд 90011)
 }).map(([id, list]) => [Number(id), list.map(s => s.split('@').map(Number) as [number, number])]));
 const RoleOfItem = new Map<number, number>(rows(RoleItemTable).map(r => [Number(r.id), Number(r.roleid)]));
+Rewards.set(RETURN_ACT, returnActivity.Data['8004'].reward.map(value => value.split('@').map(Number) as [number, number]));
 
 const Today = () => { const d = new Date(Date.now()); return `${d.getFullYear()}-${d.getMonth() + 1}-${d.getDate()}`; };
 function State(user: any, actId: number) {
@@ -38,8 +44,17 @@ function State(user: any, actId: number) {
 
 // при входе: отметить сегодняшний день
 export function CheckIn(user: any) {
+    const info = user.PlayerInfo.UserInfo;
+    const now = Date.now();
+    const previous = Math.max(Number(info.lastSignInAt) || 0, Number(user.AccountInfo?.lastLogoutTime) || 0);
+    info.lastSignInAt = now;
+    // Условия возвращения для этого сервера: 14 дней отсутствия, затем 14 дней на отметки.
+    if (previous > 0 && now - previous >= 14 * DAY && !ReturnActive(user)) {
+        info.returnSignUntil = now + 14 * DAY;
+        (info.signIn ??= {})[RETURN_ACT] = { days: 0, last: '', received: [] };
+    }
     const today = Today();
-    for (const id of ActiveActs()) {
+    for (const id of ActsFor(user)) {
         const st = State(user, id), total = (Rewards.get(id) || []).length;
         if (st.last === today) continue;
         st.last = today;
@@ -49,11 +64,13 @@ export function CheckIn(user: any) {
 
 export function Send(socket: any, actId?: number) {
     const def = require('../../def/activity/ssignactivity').default;
-    for (const id of actId ? [actId] : ActiveActs()) {
+    const user = socket.userData;
+    for (const id of actId ? [actId] : ActsFor(user)) {
+        if (id === RETURN_ACT && !ReturnActive(user)) continue;
         const st = State(socket.userData, id);
         def.DefaultData.awards = [];
         socket.send(CmdID.activity.ssignactivity, def.Marshal({
-            actId: id, deadline: Deadline(id), totalSignNum: st.days,
+            actId: id, deadline: id === RETURN_ACT ? BigInt(user.PlayerInfo.UserInfo.returnSignUntil) : Deadline(id), totalSignNum: st.days,
             awards: (Rewards.get(id) || []).map(([itemId, itemNum], i) => ({ itemId, itemNum, receive: st.received.includes(i + 1) ? 1 : 0 })),
         }));
     }
@@ -67,7 +84,7 @@ export async function Receive(socket: any, actId: number) {
         def.DefaultData.index = []; def.DefaultData.itemInfo = [];
         socket.send(CmdID.activity.sreceiveaward, def.Marshal({ actId, index, itemInfo }));
     };
-    if (!list || !ActiveActs().includes(Number(actId))) { reply([], []); return; }
+    if (!list || !ActsFor(user).includes(Number(actId))) { reply([], []); return; }
     const st = State(user, actId);
     const days: number[] = [];
     for (let d = 1; d <= Math.min(st.days, list.length); d++) if (!st.received.includes(d)) days.push(d);

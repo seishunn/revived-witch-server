@@ -112,6 +112,7 @@ export function PlaceFurniture(socket: any, room: RoomState, level: number, floo
 // Поселить кукол на этаж (клиент присылает весь список жильцов этажа)
 export function SetRoles(socket: any, room: RoomState, level: number, floorId: number, roles: number[]): string | null {
     if (!HasFloor(room, level, floorId)) return `нет этажа ${floorId}`;
+    if (roles.some(id => require('./Training').IsTraining(socket.userData, Number(id)))) return 'кукла на тренировке';
     const Energy = require("./Energy");
     Energy.Settle(socket.userData); // начислить энергию до переселения
     const have = new Set<number>((socket.userData.PlayerInfo.Roles || []).map((r: any) => r.id));

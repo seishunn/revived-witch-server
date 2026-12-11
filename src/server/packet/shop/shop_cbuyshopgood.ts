@@ -42,7 +42,7 @@ export default async function(socket:any, rawData:Buffer) {
     // «Doll Equipment»: сундук снаряжения — Shop/EquipChest.ts
     const EC = require('../../../data/common/Shop/EquipChest');
     if (goods.length === 1 && EC.IsChest(shopId, goods[0][0])) { await EC.Buy(socket, goods[0][0]); return; }
-    const shop = FindShop(shopId);
+    const shop = FindShop(shopId, socket.userData);
     const refresh: any[] = [];
     let result = 0;
 
@@ -50,11 +50,14 @@ export default async function(socket:any, rawData:Buffer) {
         // сначала проверяем, что хватает на всё
         const orders = goods.map(([goodId, count]) => ({ good: shop.goods.find(g => g.goodId === goodId), count }));
         const need = new Map<number, number>();
+        const quantities = new Map<number, number>();
         let valid = orders.length > 0;
         for (const { good, count } of orders) {
             if (!good || count <= 0) { valid = false; break; }
             const remain = GoodRemain(socket.userData, shopId, good);
-            if (remain >= 0 && count > remain) { valid = false; break; } // лимит товара (магазин мебели)
+            const quantity = (quantities.get(good.goodId) || 0) + count;
+            if (remain >= 0 && quantity > remain) { valid = false; break; }
+            quantities.set(good.goodId, quantity);
             need.set(good.moneyType, (need.get(good.moneyType) || 0) + good.price * count);
         }
         for (const [money, cost] of need) {
@@ -64,7 +67,8 @@ export default async function(socket:any, rawData:Buffer) {
         if (valid) {
             let spiritChanged = false;
             for (const { good, count } of orders) {
-                await UseItem(socket, good!.moneyType, good!.price * count);
+                const cost = good!.price * count;
+                if (cost > 0) await UseItem(socket, good!.moneyType, cost);
                 require('../../../data/common/Activity/Halloween').OnMoneySpent(socket, good!.moneyType, good!.price * count); // задания Halloween Carnival
                 if (good!.moneyType === 35009) require('../../../data/common/Activity/SummerBreeze').On(socket, 6); // Summer Breeze: покупка за очки дружбы
                 if (good!.itemId === SpiritItemId) {

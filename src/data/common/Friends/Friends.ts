@@ -33,6 +33,9 @@ const MSG = {
 
 // ---------- игроки ----------
 const online = new Map<string, any>(); // userId → socket
+const LIKE_POINTS = 5;
+const FRIEND_POINTS = 35009;
+const likeDay = () => require('../Shop/PaidShop').Period('daily', new Date(Date.now()));
 const pool = () => require('../../../index').default.AccountData as Record<string, any>;
 const idOf = (u: any) => String(u?.PlayerInfo?.UserInfo?.userid ?? u?.AccountInfo?.userid ?? '');
 // Данные игрока: того, кто в сети, — из его соединения (там самые свежие), иначе из сохранённых аккаунтов
@@ -50,7 +53,7 @@ const EntryOf = (user: any, otherId: any) => List(user).find(f => String(f.userI
 const Count = (user: any, identity: number) => List(user).filter(f => Number(f.identity) === identity).length;
 function SetEntry(user: any, otherId: any, identity: number) {
     let e = EntryOf(user, otherId);
-    if (!e) { e = { userId: Number(otherId), identity, friendTime: 0, message: [], likeStatus: 0, sparkStatus: 0 }; List(user).push(e); }
+    if (!e) { e = { userId: Number(otherId), identity, friendTime: 0, message: [], sparkStatus: 0 }; List(user).push(e); }
     e.identity = identity;
     if (identity === Identity.FRIEND) e.friendTime = Date.now();
     return e;
@@ -80,26 +83,30 @@ export function OnOffline(socket: any) {
 // ---------- для игры ----------
 // Как игрок other выглядит для меня (OtherUserInfo)
 export function OtherInfo(other: any, identity: number, entry?: any) {
-    const ui = other.PlayerInfo.UserInfo, ai = other.AccountInfo || {};
+    const ai = other.AccountInfo || {};
     const isOnline = online.has(idOf(other));
     return {
-        baseUserData: {
-            userId: BigInt(ui.userid), userName: String(ui.username || ''), avatarId: Number(ui.avatarId) || 0,
-            frameId: Number(ui.frameId) || 0, userLv: Number(ui.userlevel) || 1, showBadges: [], spiritvip: 1,
-            iplocaladdr: String(ui.iplocaladdr || ''),
-        },
+        baseUserData: BaseUserData(other),
         identity,
         // 0 — в сети (игра пишет «В сети»), иначе время выхода
         lastLogoutTime: BigInt(isOnline ? 0 : (Number(ai.lastLogoutTime) || Date.now() - 1000)),
         friendTime: BigInt(Number(entry?.friendTime) || 0),
         messages: MessagesFor(entry),
         lastOnLineTime: BigInt(Number(ai.lastOnLineTime) || 0),
-        likeStatus: Number(entry?.likeStatus) || 0,
+        likeStatus: Number(!!entry?.likedOn && entry.likedOn === likeDay()),
         sparkStatus: Number(entry?.sparkStatus) || 0,
     };
 }
+export function BaseUserData(user: any) {
+    const ui = user.PlayerInfo.UserInfo;
+    return {
+        userId: BigInt(ui.userid), userName: String(ui.username || ''), avatarId: Number(ui.avatarId) || 0,
+        frameId: Number(ui.frameId) || 0, userLv: Number(ui.userlevel) || 1, showBadges: [], spiritvip: 1,
+        iplocaladdr: String(ui.iplocaladdr || ''),
+    };
+}
 const Send = (socket: any, cmd: number, def: string, data: any) => socket?.send?.(cmd, require('../../def/chat/' + def).default.Marshal(data));
-const Msg = (socket: any, msgId: number) => socket?.send?.(CmdID.notify.ssendmsgnotify, require('../../def/notify/ssendmsgnotify').default.Marshal({ msgId, parameters: [] }));
+const Msg = (socket: any, msgId: number, parameters: string[] = []) => socket?.send?.(CmdID.notify.ssendmsgnotify, require('../../def/notify/ssendmsgnotify').default.Marshal({ msgId, parameters }));
 const SendIdentity = (socket: any, otherId: any, identity: number) => Send(socket, CmdID.chat.srefreshotheruseridentity, 'srefreshotheruseridentity', { userId: BigInt(otherId), identity });
 const SendAddUser = (socket: any, other: any, identity: number, entry?: any) => Send(socket, CmdID.chat.sadduser, 'sadduser', { user: OtherInfo(other, identity, entry) });
 
@@ -123,6 +130,55 @@ export function SearchInfo(me: any, other: any) {
 export const FindUser = (key: any) => UserById(key);
 // Соединение игрока, если он в сети (гильдия: рассылка сообщений и изменений)
 export const OnlineSocket = (userId: any) => online.get(String(userId));
+export const OnlinePlayers = () => online.values();
+export const Blocks = (user: any, other: any) => Number(EntryOf(user, idOf(other))?.identity) === Identity.BLACK_LIST;
+
+export function NotifyFriendPoints(socket: any) {
+    if (socket.userData.PlayerInfo.UserInfo.pendingFriendPoints > 0) {
+        Send(socket, CmdID.chat.snotifyfriendspoint, 'snotifyfriendspoint', {});
+    }
+}
+
+export async function LikeFriends(socket: any, userId: bigint) {
+    const me = socket.userData;
+    const info = me.PlayerInfo.UserInfo;
+    const day = likeDay();
+    const likes: { day: string; ids: string[] } = info.friendLikes?.day === day
+        ? info.friendLikes : (info.friendLikes = { day, ids: [] });
+    const friends = List(me).filter(entry => Number(entry.identity) === Identity.FRIEND);
+    const selected = userId === -1n ? friends : friends.filter(entry => String(entry.userId) === String(userId));
+    let count = 0;
+    for (const entry of selected) {
+        const id = String(entry.userId);
+        const target = UserById(id);
+        if (!target || id === idOf(me) || Number(EntryOf(target, idOf(me))?.identity) !== Identity.FRIEND) continue;
+        entry.likedOn = day;
+        if (likes.ids.includes(id)) continue;
+        likes.ids.push(id);
+        const recipient = target.PlayerInfo.UserInfo;
+        recipient.pendingFriendPoints = (Number(recipient.pendingFriendPoints) || 0) + LIKE_POINTS;
+        const targetSocket = OnlineSocket(id);
+        if (targetSocket) {
+            Send(targetSocket, CmdID.chat.sshowspark, 'sshowspark', { userId: BigInt(idOf(me)) });
+            NotifyFriendPoints(targetSocket);
+        }
+        count++;
+    }
+    if (count) {
+        await require('../Item/AddItem').default(socket, [[FRIEND_POINTS, count * LIKE_POINTS]], true);
+        Msg(socket, 100361, [String(count * LIKE_POINTS)]);
+    }
+    if (selected.length) Send(socket, CmdID.chat.slikefriends, 'slikefriends', { userId });
+}
+
+export async function CollectFriendPoints(socket: any) {
+    const info = socket.userData.PlayerInfo.UserInfo;
+    const points = Number(info.pendingFriendPoints) || 0;
+    if (points <= 0) return Msg(socket, 100362);
+    info.pendingFriendPoints = 0;
+    await require('../Item/AddItem').default(socket, [[FRIEND_POINTS, points]], true);
+    Msg(socket, 100361, [String(points)]);
+}
 // Рекомендации: другие игроки сервера (сначала те, кто в сети), которые мне не друзья и не в чёрных списках
 export function Recommended(me: any) {
     const myId = idOf(me);

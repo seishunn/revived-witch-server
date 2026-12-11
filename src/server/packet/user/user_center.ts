@@ -150,6 +150,7 @@ export default async function(socket:any, rawData:Buffer) {
     require('../../../data/common/Role/Favour').MoveGiftsToBag(User);
     require('../../../data/common/Role/Skins').FixOnLogin(User); // наряды: предметы-наряды → наряды, неполученный надетый → обычный
 
+    require('../../../data/common/Item/LimitedItems').Update(socket);
     socket.send( CmdID.user.senter ,
         SEnter.Marshal({
             userInfo:User.PlayerInfo.UserInfo,
@@ -215,6 +216,7 @@ export default async function(socket:any, rawData:Buffer) {
         || require('../../../data/common/Progress/SideQuest').ScenePassed(socket.userData, Number(socket.userData.BattleInfo?.DungeonInfo?.id)); // пройденный этап Intangible Memory — в город
     // вышел из игры в лобби — входит в лобби; с этажа — на тот же этаж (отметка inCity: sentermaincity / senterdungeon)
     const inCity = !!(socket.userData.PlayerInfo.UserInfo as any).inCity;
+    require('../../../data/common/Shop/ShopPoints').Send(socket);
     if ((socket.userData.PlayerInfo.UserInfo as any).devStartCity || afterMemory || inCity) {
         delete (socket.userData.PlayerInfo.UserInfo as any).devStartCity;
         await SEnterMainCity(socket);

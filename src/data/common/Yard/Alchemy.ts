@@ -70,6 +70,7 @@ export function Dispatch(socket: any, roleId: number): string | null {
     const st = StateOf(user);
     roleId = Number(roleId) || 0;
     if (roleId && !(user.PlayerInfo.Roles || []).some((r: any) => Number(r.id) === roleId)) return 'нет такой куклы';
+    if (roleId && require('./Training').IsTraining(user, roleId)) return 'кукла на тренировке';
     require('./Energy').Settle(user);
     st.role = roleId;
     if (roleId) {

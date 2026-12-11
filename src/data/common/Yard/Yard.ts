@@ -22,6 +22,8 @@ import SRefreshRoom from '../../def/yard/srefreshroom';
 import SRefreshTrainRoom from '../../def/yard/srefreshtrainroom';
 import SInitMusic from '../../def/yard/sinitmusic';
 import { GetRoom, RoomBean as CabinRoomBean } from './Cabin';
+import { MusicBean, SendRewards as SendMusicRewards } from './Music';
+import { TrainRoomBean } from './Training';
 
 export const YARD_SCENE = 30004;
 export const B = { TREE: 100, MIRROR: 200, LAMP: 300, ALCHEMY: 400, ROOM: 500, TRAIN: 600, MUSIC: 700 };
@@ -98,20 +100,18 @@ function AlchemyBean(y: YardState) {
 }
 function RoomBean(y: YardState) { return CabinRoomBean(GetRoom(y, Level(y, B.ROOM)), Level(y, B.ROOM)); }
 export function Room(user: any) { const y = GetYard(user); return { room: GetRoom(y, Level(y, B.ROOM)), level: Level(y, B.ROOM) }; }
-function TrainBean(y: YardState) { return { id: B.TRAIN, level: Level(y, B.TRAIN), trainList: [] }; }
-function MusicBean(y: YardState) { return { id: B.MUSIC, level: Level(y, B.MUSIC), songs: [] }; }
-
-export function YardInfo(y: YardState) {
+export function YardInfo(y: YardState, socket: any) {
     return {
         magicTree: MagicTreeBean(y), cavern: CavernBean(y), lampStand: LampBean(y), alchemy: AlchemyBean(y),
-        room: RoomBean(y), trainRoom: TrainBean(y), music: MusicBean(y),
+        room: RoomBean(y), trainRoom: TrainRoomBean(socket.userData), music: MusicBean(socket, Level(y, B.MUSIC)),
     };
 }
 
 export function SendYardInfo(socket: any) {
     const lightGuide = require('./Lamp').PrepareFirstLight(socket.userData); // подсказка «Collect the Light of Fireflies»
     const y = GetYard(socket.userData);
-    socket.send(CmdID.yard.syardinfo, SYardInfo.Marshal(YardInfo(y) as any));
+    socket.send(CmdID.yard.syardinfo, SYardInfo.Marshal(YardInfo(y, socket) as any));
+    SendMusicRewards(socket);
     if (lightGuide) require('./Lamp').StartLightGuide(socket);
 }
 function SendTask(socket: any, y: YardState, b: number) {
@@ -128,8 +128,10 @@ function SendBuilding(socket: any, y: YardState, b: number) {
         case B.LAMP: return socket.send(CmdID.yard.srefreshlampstand, SRefreshLampStand.Marshal({ lampStand: LampBean(y) } as any));
         case B.ALCHEMY: return socket.send(CmdID.yard.srefreshalchemy, SRefreshAlchemy.Marshal({ alchemy: AlchemyBean(y), mainResult: [], secondResult: [], effect: 0 } as any));
         case B.ROOM: return socket.send(CmdID.yard.srefreshroom, SRefreshRoom.Marshal({ room: RoomBean(y) } as any));
-        case B.TRAIN: return socket.send(CmdID.yard.srefreshtrainroom, SRefreshTrainRoom.Marshal({ room: TrainBean(y) } as any));
-        case B.MUSIC: return socket.send(CmdID.yard.sinitmusic, SInitMusic.Marshal({ music: MusicBean(y) } as any));
+        case B.TRAIN: return socket.send(CmdID.yard.srefreshtrainroom, SRefreshTrainRoom.Marshal({ room: TrainRoomBean(socket.userData) }));
+        case B.MUSIC:
+            socket.send(CmdID.yard.sinitmusic, SInitMusic.Marshal({ music: MusicBean(socket, Level(y, B.MUSIC)) }));
+            return SendMusicRewards(socket);
     }
 }
 

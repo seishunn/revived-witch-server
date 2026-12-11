@@ -537,6 +537,8 @@ const Protocol = {
       sunlocksong: 2384, // 解锁歌曲
       copenmusic: 2385, // 打开音乐
       sinitmusic: 2386, // 初始化音乐
+      cmusiccollectionrewardsget: 2387,
+      smusiccollectionrewardsachieved: 2388,
     },
     reducecost: {
       sreducecostactinfo: 2401,  // 减少成本活动信息????

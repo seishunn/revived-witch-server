@@ -30,6 +30,11 @@ async function Finish(socket: any) {
 
 export default async function (socket: any, rawData: Buffer) {
     const { itemId } = CRecoverSpirit.Unmarshal(rawData);
+    await Recover(socket, itemId, true);
+}
+
+export async function Recover(socket: any, itemId: number, closeLoading = false) {
+    const finish = () => closeLoading ? Finish(socket) : SResSpirit(socket);
     const user = socket.userData;
     const info = user.PlayerInfo.SpiritInfo;
     const limit = Number(user.PlayerInfo.UserInfo?.strengthLimit) || 0;
@@ -54,18 +59,18 @@ export default async function (socket: any, rawData: Buffer) {
         gives = Number(c.itemids) || SPIRIT;
     } else {
         console.log(`[Энергия] предмет ${itemId} не восстанавливает энергию`);
-        return Finish(socket);
+        return finish();
     }
     if (gain === -1) gain = limit;
     else if (gain === -2) gain = Math.ceil(limit / 2);
 
     if (dailyLimit !== -1 && times >= dailyLimit) {
         console.log(`[Энергия] ${itemId}: попытки на сегодня закончились (${times}/${dailyLimit})`);
-        return Finish(socket);
+        return finish();
     }
     if (GetItemCount(user, itemId) < cost) {
         console.log(`[Энергия] ${itemId}: не хватает (нужно ${cost}, есть ${GetItemCount(user, itemId)})`);
-        return Finish(socket);
+        return finish();
     }
 
     if (cost > 0) await UseItem(socket, itemId, cost);
@@ -77,5 +82,5 @@ export default async function (socket: any, rawData: Buffer) {
     if (e2) e2[1] = times + 1; else info2.recoverTimes.push([itemId, times + 1]);
 
     console.log(`[Энергия] ${itemId} x${cost} → +${gain} (${gives}), сегодня ${times + 1}${dailyLimit !== -1 ? '/' + dailyLimit : ''}`);
-    await Finish(socket);
+    await finish();
 }

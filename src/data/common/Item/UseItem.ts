@@ -71,6 +71,16 @@ export default async function (socket:any,itemID:number,itemNum:number) {
         if(bagtype===BagType){
             const ModifyItem=bag.items.find(item=>item.id===itemID);
             if(ModifyItem){
+                const limited = require('./LimitedItems');
+                if (limited.IsLimited(itemID)) {
+                    const count = limited.AvailableCount(ModifyItem);
+                    if (count < itemNum) return;
+                    const now = Date.now();
+                    const tracked = (ModifyItem.delTime || []).filter(t => Number(t) > now);
+                    const untracked = Math.max(0, count - tracked.length);
+                    ModifyItem.delTime = tracked.concat(limited.Deadlines(itemID, untracked, now)).sort((a, b) => Number(a) - Number(b)).slice(itemNum);
+                    ModifyItem.number = count;
+                }
                 ModifyItem.number=ModifyItem.number-itemNum;
                 // sadditem вместо smodifyitemnum: клиент падает на smodifyitemnum, если предмета
                 // нет в его копии сумки, а sadditem и обновит количество, и создаст предмет

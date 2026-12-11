@@ -8,4 +8,5 @@ export default async function(socket:any) {
         user : F.FriendInfos(socket.userData),
     }))
     F.MessagesDelivered(socket); // сообщения, пришедшие без игрока, игра забрала — больше не слать
+    F.NotifyFriendPoints(socket);
 }

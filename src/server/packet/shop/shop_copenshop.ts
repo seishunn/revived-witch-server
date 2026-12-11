@@ -4,6 +4,7 @@ import COpenShop from '../../../data/def/shop/copenshop';
 import SOpenShop from '../../../data/def/shop/sopenshop';
 import { Shops } from '../../../data/common/Shop/ShopConfig';
 import { OpenShopEntries } from '../../../data/common/Shop/PaidShop';
+import { SendHome } from '../../../data/common/Shop/HotDeals';
 
 // Начало следующего игрового дня (4:00 по местному времени), мс
 function NextDayStart(): bigint {
@@ -41,4 +42,6 @@ export default async function(socket:any, rawData:Buffer) {
                   ? [{ shopId: 17, shopType: 7, moneyType: '35022;35023', openType: 0, openTime: 0n, closeTime: 0n, closeTimeShow: NextDayStart() }] : [])
         })
     );
+    // Hot Deals строится из отдельного пакета, который клиент не запрашивает при первом открытии.
+    SendHome(socket);
 };

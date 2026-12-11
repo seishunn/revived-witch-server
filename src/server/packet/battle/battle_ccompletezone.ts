@@ -80,6 +80,7 @@ async function MarkPassed(socket: any, floorId: number, outPoint: number) {
         const before = GetProgress(socket.userData);
         if (current.sort > before) {
             SetProgress(socket.userData, current.sort);
+            require('../../../data/common/Yard/Music').OnProgress(socket);
             require('../../../data/common/Progress/MainLineReward').OnProgress(socket, before, current.sort); // Adventure Journey: глава пройдена
             require('../../../data/common/Shop/PaidShop').OnFloorPassed(socket, before, current.sort); // награда II первого пополнения — за 2-13
             const had = new Set(UnlockedFunctions(before));

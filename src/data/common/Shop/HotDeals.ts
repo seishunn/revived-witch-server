@@ -60,6 +60,7 @@ export async function BuyCard(socket: any) {
     if (ok) {
         s.end = Math.max(s.end, Date.now()) + CARD_DAYS * DAY;
         await require('../Item/AddItem').default(socket, [CARD_INSTANT]);
+        require('./ShopPoints').AddForTopUp(socket, CARD_PRICE);
         console.log(`[Monthly Card] ${user.PlayerInfo.UserInfo.userid}: куплена, до ${Ymd(s.end)}`);
     } else console.log(`[Monthly Card] покупка отклонена: карта уже больше чем на ${MAX_DAYS - CARD_DAYS} дн.`);
     socket.send(CmdID.shop.sbuydiamondgood, require('../../def/shop/sbuydiamondgood').default.Marshal({

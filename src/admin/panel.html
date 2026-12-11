@@ -1017,6 +1017,7 @@ button:disabled { opacity: .5; cursor: default; }
     <label class="field" style="margin-top:12px">Заголовок<input id="mTitle" maxlength="100" placeholder="Например: Подарок к выходным"></label>
     <label class="field" style="margin-top:12px">Текст<textarea id="mContent" rows="5" maxlength="5000" placeholder="Текст письма"></textarea></label>
     <label class="field" style="margin-top:12px">Подпись<input id="mSign" maxlength="100" value="Администрация"></label>
+    <label class="field" style="margin-top:12px">ID опроса<input id="mSurvey" type="number" min="0" step="1" value="0"></label>
   </div>
   <div class="card">
     <h2>Подарки в письме</h2>
@@ -2270,7 +2271,7 @@ $('#mAddRole').onclick = () => {
   MAIL.roles.push(id); renderAtt();
 };
 $('#mSend').onclick = async () => {
-  const body = { to: $('#mTo').value, title: $('#mTitle').value.trim(), content: $('#mContent').value.trim(), signature: $('#mSign').value.trim(), items: MAIL.items, roles: MAIL.roles, days: +$('#mDays').value };
+  const body = { to: $('#mTo').value, title: $('#mTitle').value.trim(), content: $('#mContent').value.trim(), signature: $('#mSign').value.trim(), items: MAIL.items, roles: MAIL.roles, days: +$('#mDays').value, questId: +$('#mSurvey').value };
   if (!body.title) return toast('Напишите заголовок', true);
   if (!body.content) return toast('Напишите текст письма', true);
   if (body.to === 'all' && !confirm('Отправить письмо всем игрокам?')) return;
@@ -2279,7 +2280,7 @@ $('#mSend').onclick = async () => {
     const j = await api('/mail', { method: 'POST', body });
     const online = j.sent.filter(s => s.online).length;
     toast(`Отправлено: ${j.sent.length}` + (online ? ` · в игре сейчас: ${online}` : ' · придёт при входе в игру'));
-    MAIL = { items: [], roles: [] }; $('#mTitle').value = ''; $('#mContent').value = ''; renderAtt();
+    MAIL = { items: [], roles: [] }; $('#mTitle').value = ''; $('#mContent').value = ''; $('#mSurvey').value = 0; renderAtt();
     if (body.to !== 'all') $('#mBox').value = body.to;
     loadMailBox();
   } catch (e) { toast(e.message, true); }

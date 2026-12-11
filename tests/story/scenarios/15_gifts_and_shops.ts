@@ -76,4 +76,69 @@ run(async()=>{
  out('    Unique: Sweet Dreams (95008):',await buy(25,2501),'| ядер −',c0-cnt(35026),'| в сумке',has(95008),'| второй раз:',await buy(25,2501));
  const ex=goods(25).filter((g:any)=>g.goodId>=2701);out('    обмен виден для:',ex.map((g:any)=>g.moneyType).join(','));
  if(ex.length){const c1=cnt(35026);out('    обменять:',await buy(25,ex[0].goodId),'| ядер +',cnt(35026)-c1,'| в сумке',has(ex[0].moneyType))}
+ const exchange=(payout:number)=>q('server/packet/shop/shop_cdiamondexchange').default(s,
+  q('data/def/shop/cdiamondexchange').default.Marshal({costItem:35001,costItemSum:2,exchangeCurrencyType:35018,exchangeCurrencySum:payout}));
+ await give([[35001,2]]);
+ const diamondBefore=cnt(35001), currencyBefore=cnt(35018);
+ await exchange(201);
+ if(cnt(35001)!==diamondBefore||cnt(35018)!==currencyBefore)throw new Error('Обмен принял сумму по неверному курсу');
+ await exchange(200);
+ if(cnt(35001)!==diamondBefore-2||cnt(35018)!==currencyBefore+200)throw new Error('Обмен не обновил оба баланса');
+
+ spy('shop/scheckshopredpoint');
+ const checkRedPoint=(goodId:number)=>{
+  q('server/packet/shop/shop_ccheckshopredpoint').default(s,q('data/def/shop/ccheckshopredpoint').default.Marshal({shoptype:5,goodId}));
+  return last.scheckshopredpoint.canDo;
+ };
+ if(checkRedPoint(501)!==1||checkRedPoint(0)!==0)throw new Error('Красная точка не учитывает наличие товара');
+ await give([[35001,30]]);
+ if(await buy(5,501)!==1||checkRedPoint(501)!==0)throw new Error('Красная точка не учитывает исчерпанный лимит');
+
+ spy('shop/sopenshop');
+ spy('shop/sopenresetshoppanel');
+ const shopRequest=async(name:string,data:object)=>q('server/packet/shop/shop_'+name).default(s,q('data/def/shop/'+name).default.Marshal(data));
+ sent=[];
+ await shopRequest('copenshop',{});
+ if(!sent.includes('sopenshop')||!sent.includes('sgetshophomepage')||sent.indexOf('sgetshophomepage')<=sent.indexOf('sopenshop')||last.sgetshophomepage.dailyGitfInfo.length!==2)throw new Error('Hot Deals не загрузил обе карточки Daily Pack при открытии магазина');
+ if(!last.sopenshop.shopInfo.some((entry:any)=>entry.shopId===9&&entry.moneyType==='35009'))throw new Error('Вкладка Friendship Point отсутствует');
+ await shopRequest('copenresetshoppanel',{shopType:9});
+ if(last.sopenresetshoppanel.leftChance!==1)throw new Error('Обновление не доступно при первом входе');
+ await shopRequest('cgetshopinfo',{shopId:9});
+ const first=last.sgetshopinfo.goods[0];
+ await give([[35009,500]]);
+ const balance=cnt(35009), reward=cnt(first.itemId);
+ if(await buy(9,first.goodId)!==1||cnt(35009)!==balance-first.price||cnt(first.itemId)!==reward+first.itemSum)throw new Error('Покупка за очки дружбы не прошла');
+ if(await buy(9,first.goodId)!==0)throw new Error('Лимит товара в магазине дружбы не применяется');
+ const beforeRefresh=cnt(35009);
+ await shopRequest('crefreshfriendshop',{shopType:9});
+ if(cnt(35009)!==beforeRefresh-100||last.sopenresetshoppanel.leftChance!==0||last.sgetshopinfo.goods.some((good:any)=>good.goodId===first.goodId))throw new Error('Платное обновление магазина дружбы не сработало');
+ if(await buy(9,first.goodId)!==0)throw new Error('Старый товар остаётся доступен после обновления');
+ await shopRequest('crefreshfriendshop',{shopType:9});
+ if(cnt(35009)!==beforeRefresh-100)throw new Error('Повторное обновление списало очки дружбы');
+ nextDay();
+ await shopRequest('copenresetshoppanel',{shopType:9});
+ if(last.sopenresetshoppanel.leftChance!==1)throw new Error('На следующий день попытка обновления не вернулась');
+
+ for(const p of ['good/sshoppoints','good/saddshoppoints','good/sreceiveshoppointreward'])spy(p);
+ const points=q('data/common/Shop/ShopPoints');
+ const paid=q('data/common/Shop/PaidShop');
+ const claim=async(id:number)=>q('server/packet/good/good_creceiveshoppointreward').default(s,
+  q('data/def/good/creceiveshoppointreward').default.Marshal({id}));
+ delete s.userData.PlayerInfo.UserInfo.shopPoints;
+ delete s.shopPointsSent;
+ const stones=cnt(30076);
+ await claim(1);
+ if(cnt(30076)!==stones)throw new Error('Награда доступна до достижения порога');
+ await paid.BuyDiamond(s,402);
+ if(last.sshoppoints.totalScore!==0||last.saddshoppoints.addScore!==499)throw new Error('Пополнение не начислило накопительные баллы');
+ await claim(1);
+ if(cnt(30076)!==stones+2||last.sreceiveshoppointreward.id!==1)throw new Error('Первая накопительная награда не выдана');
+ await claim(1);
+ if(cnt(30076)!==stones+2)throw new Error('Накопительная награда выдана повторно');
+ points.Send({userData:s.userData,send:s.send});
+ const saved=last.sshoppoints;
+ if(saved.totalScore!==499||saved.level!==1||saved.score!==199||!saved.reward.includes(1))throw new Error('Состояние накопительных наград потерялось после повторного входа');
+ sent=[];
+ await shopRequest('cgetshopinfo',{shopId:4});
+ if(!sent.includes('sshoppoints')||sent.indexOf('sshoppoints')>=sent.indexOf('sopendiamondshop'))throw new Error('Top Up отрисован до синхронизации накопительных баллов');
 });

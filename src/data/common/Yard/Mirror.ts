@@ -156,7 +156,7 @@ export function OnRolesMoved(socket: any, keys: number[]) {
 
 function ValidRoles(user: any, keys: number[]) {
     const have = new Set((user.PlayerInfo.Roles || []).map((r: any) => Number(r.id)));
-    return [...new Set((keys || []).map(Number))].filter(k => have.has(k)).slice(0, Number(lvRec(user)?.roleNum) || 3);
+    return [...new Set((keys || []).map(Number))].filter(k => have.has(k) && !require('./Training').IsTraining(user, k)).slice(0, Number(lvRec(user)?.roleNum) || 3);
 }
 
 export function StartTask(socket: any, id: number, keys: number[]): string | null {
