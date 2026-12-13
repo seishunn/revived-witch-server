@@ -30,6 +30,7 @@ README = """Revived Witch Server для Windows x64
 
 Устанавливать Node.js, npm, Python и Docker для запуска сервера и сборки APK не нужно.
 Папки app и runtime должны оставаться рядом с Start Server.exe.
+Полная инструкция на русском и английском находится в README.md.
 
 Установка клиента по Wi-Fi
 
@@ -133,7 +134,7 @@ def create_bundle(revision: str, node: Path, archive_path: Path):
         source = work / "source.zip"
         subprocess.run([
             "git", "archive", "--format=zip", f"--output={source}", revision, "--", "src", "settings", "tools",
-            "docker/gamedata", "config.json", "package.json", "package-lock.json", "tsconfig.json", "LICENSE",
+            "docker/gamedata", "config.json", "package.json", "package-lock.json", "tsconfig.json", "LICENSE", "README.md",
         ], cwd=ROOT, check=True)
         with zipfile.ZipFile(source) as exported:
             for member in exported.infolist():
@@ -141,6 +142,7 @@ def create_bundle(revision: str, node: Path, archive_path: Path):
                 if name.startswith(BLOCKED_PATHS) or name.endswith((".apk", ".xapk", ".nekodata", ".bak", ".orig")):
                     continue
                 exported.extract(member, app)
+        (app / "README.md").replace(bundle / "README.md")
 
         config_path = app / "config.json"
         config = json.loads(config_path.read_text(encoding="utf-8"))
