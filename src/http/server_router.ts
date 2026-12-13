@@ -24,7 +24,7 @@ server_router.all('/sendtopmessage', (req, res) => {
     
     try{
         const { message , passwd } = req.query;
-        if (passwd !== MuipKey) {
+        if (!MuipKey || passwd !== MuipKey) {
             data.result = Retcode.AUTH_ERROR;
         }else{
             clientPool.getList().forEach(data=>{
@@ -50,7 +50,7 @@ server_router.all('/sendmessage', (req, res) => {
     
     try{
         const { message , passwd } = req.query
-        if (passwd !== MuipKey) {
+        if (!MuipKey || passwd !== MuipKey) {
             data.result = Retcode.AUTH_ERROR;
         }else{
             clientPool.getList().forEach(data=>{

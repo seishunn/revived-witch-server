@@ -12,7 +12,7 @@ const app = express();
 
 // Лог всех HTTP-запросов (видно, что запрашивает игра)
 app.use((req, res, next) => {
-  res.on('finish', () => console.log(`[HTTP] ${res.statusCode} ${req.method} ${req.originalUrl}`));
+  res.on('finish', () => console.log(`[HTTP] ${res.statusCode} ${req.method} ${req.path}`));
   next();
 });
 

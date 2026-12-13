@@ -20,7 +20,7 @@ router.get('/onlinedata', (req, res) => {
     };
     const { passwd } = req.query
 
-    if (passwd !== MuipKey) {
+    if (!MuipKey || passwd !== MuipKey) {
         data.result = Retcode.AUTH_ERROR;
     }else{
         data.result = Retcode.SUCCESS;
@@ -37,7 +37,7 @@ router.get('/data', (req, res) => {
     };
     const { passwd } = req.query
 
-    if (passwd !== MuipKey) {
+    if (!MuipKey || passwd !== MuipKey) {
         data.result = Retcode.AUTH_ERROR;
     }else{
         data.result = Retcode.SUCCESS;
@@ -66,7 +66,7 @@ router.get('/find/:uid', (req, res) => {
     const { passwd } = req.query
     const uid: bigint = BigInt(req.params.uid);
 
-    if (passwd !== MuipKey) {
+    if (!MuipKey || passwd !== MuipKey) {
         data.result = Retcode.AUTH_ERROR;
     } else if (uid > 10000) {
         const response = Object.values(clientPool.AccountData).find(
@@ -94,7 +94,7 @@ router.all('/command', async (req, res) => {
     try{
         const { cmd , uid, passwd } = req.query;
         // GM-команды — только с паролем MuipKey из config.json, как у остальных служебных запросов
-        if (passwd !== MuipKey) {
+        if (!MuipKey || passwd !== MuipKey) {
             data.result = Retcode.AUTH_ERROR;
         } else if(cmd !=undefined || uid !=undefined){
             const userid:bigint = BigInt(uid.toString())
