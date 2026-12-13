@@ -115,6 +115,22 @@ run(async()=>{
  assert.equal(balance(discount.itemId),discount.price);
  out('    скидка видна только на подходящем баннере и списывает половину цены один раз за десять призывов.');
 
+ const addedDolls = [12, 82, 85, 98, 101, 104, 117, 124];
+ const soulPool = G.PoolRoles(110000).ur;
+ assert(addedDolls.every(id => poolInfo(110000).drawCardDetails.ur.ids.includes(G.RoleItemId(id))));
+ s.userData.PlayerInfo.Roles = s.userData.PlayerInfo.Roles.filter((role: any) => !addedDolls.includes(role.id));
+ await add(s, [[costs.moneyId, costs.moneyNum * addedDolls.length]], true);
+ for (const id of addedDolls) {
+    G.Counters(s.userData, 110000).ur = G.Gacha.pity - 1;
+    Math.random = () => (soulPool.indexOf(id) + 0.5) / soulPool.length;
+    await request(1, 1);
+    assert.equal(last.sdrawcard.cards[0].cardId, id);
+    assert.equal(last.sdrawcard.cards[0].item.id, G.RoleItemId(id));
+    assert.equal(last.sdrawcard.cards[0].isNew, 1);
+    assert(s.userData.PlayerInfo.Roles.some((role: any) => role.id === id));
+ }
+ out('    Soul Summon показывает и выдаёт все восемь добавленных UR-кукол.');
+
  for(const b of [80053,80046])E.GetEvents().events[b]={enabled:false,start:0,end:0};
  G.Gacha.poolIds.splice(0,G.Gacha.poolIds.length,...saved);
 });

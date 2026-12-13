@@ -4,8 +4,8 @@
 // Данные баннеров — из клиента: weapondata.json (tools/export_weapon_data.py).
 import WeaponData from './weapondata.json';
 import { ReadSettings, WriteSettings } from '../../../admin/SettingsFile';
-import { IsEquip, IsUniqueEquip, UniqueEquipOfRole } from '../Equip/Equip';
-import { RolesByRarity } from './GachaConfig';
+import { IsEquip, IsUniqueEquip, UniqueEquipOfRole, UniqueEquipOwner } from '../Equip/Equip';
+import { HasFeaturedDollBanner, RolesByRarity } from './GachaConfig';
 
 const data = WeaponData as any;
 type Tier = 'unique' | 'legendary' | 'gold' | 'material';
@@ -22,7 +22,9 @@ for (const roleId of [82, 93, 116]) {
     additionalUnique.push(itemId);
 }
 const pools = new Map<number, any>((data.pools as any[]).map(p => [p.id, p]));
-const obtainableRoles = new Set<number>([...RolesByRarity.ur, ...RolesByRarity.ssr, ...RolesByRarity.sr, ...RolesByRarity.r]);
+const defaultWeaponRoles = new Set<number>([
+    ...RolesByRarity.ur.filter(HasFeaturedDollBanner), ...RolesByRarity.ssr, ...RolesByRarity.sr, ...RolesByRarity.r,
+]);
 
 function PoolGroups(poolId: number) {
     const show: number[] = pools.get(poolId)?.show || [];
@@ -41,12 +43,12 @@ export function WeaponUp(poolId: number): number {
     const up = pools.get(poolId)?.up || 0;
     return IsUniqueEquip(up) ? up : 0;
 }
-export function UniqueRoleOf(itemId: number) { return uniqueRole.get(itemId) || 0; }
+export function UniqueRoleOf(itemId: number) { return UniqueEquipOwner(itemId) || uniqueRole.get(itemId) || 0; }
 
 // по умолчанию: баннер оружия Эллы + 9 самых новых, у которых персонаж есть в игре
 function DefaultPoolIds(): number[] {
     const good = (data.pools as any[])
-        .filter(p => WeaponUp(p.id) && obtainableRoles.has(UniqueRoleOf(p.up)) && PoolGroups(p.id).unique.length)
+        .filter(p => WeaponUp(p.id) && defaultWeaponRoles.has(UniqueRoleOf(p.up)) && PoolGroups(p.id).unique.length)
         .sort((a, b) => b.id - a.id);
     const ella = good.find(p => UniqueRoleOf(p.up) === 17);
     const rest = good.filter(p => p !== ella && !(ella && p.up === ella.up));

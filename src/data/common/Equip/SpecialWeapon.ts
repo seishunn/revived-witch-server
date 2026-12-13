@@ -28,10 +28,12 @@ export function RefreshRoleProperties(socket: any, role: any) {
 }
 
 // Пробудить (0 -> 1). Возвращает true, если пробуждено.
-export function Awaken(socket: any, role: any): boolean {
+export function Awaken(socket: any, role: any, notify = true): boolean {
     if (!UniqueEquipOfRole(role.id) || (Number(role.specialWeaponLevel) || 0) > 0) return false;
     role.specialWeaponLevel = 1;
-    socket.send(CmdID.item.sspecialweaponlvup, SSpecialWeaponlvUp.Marshal({ result: 1, ...WeaponInfo(role) }));
-    RefreshRoleProperties(socket, role);
+    if (notify) {
+        socket.send(CmdID.item.sspecialweaponlvup, SSpecialWeaponlvUp.Marshal({ result: 1, ...WeaponInfo(role) }));
+        RefreshRoleProperties(socket, role);
+    }
     return true;
 }

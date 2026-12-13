@@ -894,6 +894,7 @@ button:disabled { opacity: .5; cursor: default; }
     <p class="hint" id="pStatus" style="margin:12px 0 0"></p>
     <label class="row" style="margin-top:12px;gap:8px;align-items:center;font-size:14px"><input type="checkbox" id="pAdmin"> Доступ к GM-панели в игре (кнопка «Game Manager», команды //go, //additem)</label>
     <p class="hint" style="margin:4px 0 0">Изменение видно в игре после перезахода. Команды без доступа сервер не выполняет сразу.</p>
+    <label class="switch-row" style="margin-top:12px"><input type="checkbox" id="pAllSkins" disabled><span><b>Разблокировать все наряды</b><small>Для выбранного аккаунта. Поддерживаемые клиентом наряды можно надеть, пока переключатель включён. Заново откройте «Сменить наряд» в игре.</small></span></label>
     <div class="row" style="margin-top:14px;align-items:flex-end">
       <label class="field"><span>Уровень игрока <span class="muted" id="pLevelNow"></span></span><input type="number" min="1" id="pLevel" style="width:120px"></label>
       <button class="btn" id="pLevelSet">Установить</button>
@@ -2134,12 +2135,19 @@ async function loadPlayers() {
   } catch (e) { toast(e.message, true); }
 }
 async function loadPlayer() {
+  $('#pAllSkins').disabled = true;
   const acc = $('#pSelect').value; if (!acc) return;
-  try { P = (await api('/player/' + encodeURIComponent(acc))).player; renderPlayer(); loadProgress(); loadSnapshots(); loadRewind(); } catch (e) { toast(e.message, true); }
+  try {
+    const { player } = await api('/player/' + encodeURIComponent(acc));
+    if ($('#pSelect').value !== acc) return;
+    P = player; renderPlayer(); loadProgress(); loadSnapshots(); loadRewind();
+  } catch (e) { toast(e.message, true); }
 }
 function renderPlayer() {
   $('#pStatus').innerHTML = P.online ? '<span class="online">● Сейчас в игре</span> — изменения видны сразу.' : '<span class="offline">● Не в игре</span> — изменения увидите при следующем входе.';
   $('#pAdmin').checked = !!P.admin;
+  $('#pAllSkins').checked = !!P.unlockAllSkins;
+  $('#pAllSkins').disabled = false;
   $('#pLevel').value = P.level; $('#pLevel').max = P.maxLevel;
   $('#pLevelNow').textContent = `сейчас ${P.level}, опыт ${P.exp.toLocaleString('ru')}`;
   const rows = P.currencies.map(c => ({ id: c.id, number: c.number })).concat([{ id: 35003, number: P.spirit, extra: ` / ${P.strengthLimit}` }]);
@@ -2273,6 +2281,25 @@ $('#pAdmin').onchange = async () => {
   try { P = (await api(`/player/${encodeURIComponent(P.account)}/admin`, { method: 'POST', body: { admin } })).player; renderPlayer();
     toast(admin ? 'Доступ выдан — появится после перезахода в игру' : 'Доступ снят — кнопка пропадёт после перезахода'); }
   catch (e) { toast(e.message, true); $('#pAdmin').checked = !admin; }
+};
+$('#pAllSkins').onchange = async (e) => {
+  const toggle = e.currentTarget;
+  const account = P.account, enabled = toggle.checked;
+  toggle.disabled = true;
+  try {
+    const { player } = await api(`/player/${encodeURIComponent(account)}/unlock-skins`, { method: 'POST', body: { enabled } });
+    if (P.account === account && $('#pSelect').value === account) {
+      P = player;
+      renderPlayer();
+    }
+    toast(enabled ? 'Все наряды разблокированы' : 'Разблокировка нарядов отключена');
+  } catch (e) {
+    if (P.account === account && $('#pSelect').value === account) {
+      toggle.checked = P.unlockAllSkins;
+      toggle.disabled = false;
+    }
+    toast(e.message, true);
+  }
 };
 function rolePreview() {
   const id = +$('#pRole').value;

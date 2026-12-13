@@ -250,8 +250,18 @@ function FashionBuyDialog:SetData(target, iteminfo, index, shopid)
     -- end detail
 end
 
+-- These shapes reference missing shop art or Live2D bundles in the English client.
+local ShopPreviews = {
+    [1003] = { image = 10020 }, -- Vedare: static illustration
+    [1009] = { image = 10294, scale = 1.75 }, -- Utu: portrait
+    [1024] = { image = 10910, scale = 1.75 }, -- Hadal: portrait
+    [1043] = { image = 10761 }, -- Lusonia: finished illustration instead of Card_Temp
+    [1050] = { image = 10766 }, -- Parme: static illustration
+}
+
 function FashionBuyDialog:SetLive2D(shapeid)
     local shapeRecord = CNpcShapeTable:GetRecorder(shapeid)
+    local preview = ShopPreviews[shapeid]
     -- local list = string.split(shapeRecord.positionSkin,",")
     -- local position =  {x = tonumber(list[1]), y = tonumber(list[2]), z = tonumber(list[3])}
     -- local scale = tonumber(shapeRecord.scaleSkin)
@@ -262,14 +272,14 @@ function FashionBuyDialog:SetLive2D(shapeid)
         self._handler = nil
     end
 
-    if Live2DManager.CanUse() and shapeRecord.live2DPrefabName ~= "" and shapeRecord.live2DAssetBundleName ~= "" then
+    if not preview and Live2DManager.CanUse() and shapeRecord.live2DPrefabName ~= "" and shapeRecord.live2DAssetBundleName ~= "" then
         self._rolePhoto:SetActive(false)
         self._handler = self._live2D:AddLive2D(shapeRecord.live2DAssetBundleName, shapeRecord.live2DPrefabName, shapeRecord.live2DScale)
     else
-        local lihuiImage = CImagePathTable:GetRecorder(shapeRecord.lihuiID) or DataCommon.DefaultImageAsset
+        local lihuiImage = CImagePathTable:GetRecorder(preview and preview.image or shapeRecord.lihuiID) or DataCommon.DefaultImageAsset
         self._rolePhoto:SetActive(true)
         self._rolePhoto:SetSprite(lihuiImage.assetBundle,lihuiImage.assetName)
-        local scale = shapeRecord.photoScale
+        local scale = preview and preview.scale or shapeRecord.photoScale
         self._rolePhoto:SetLocalScale(scale, scale, scale)
         self._rolePhoto:SetAnchoredPosition(shapeRecord.photoLocation[1], shapeRecord.photoLocation[2])
     end

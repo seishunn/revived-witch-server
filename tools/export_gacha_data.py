@@ -33,6 +33,13 @@ data = {
     'cardGetItem': [{'id': i, 'item1': num(b, 'item1'), 'num1': num(b, 'num1'), 'item2': num(b, 'item2'), 'num2': num(b, 'num2')} for i, b in records(src + '/item/ccardgetitem.lua')],
 }
 role_item_ids = {r['id'] for r in data['roleItems']}
+roles = {r['id'] for r in data['roles']}
+items = {i for i, b in records(src + '/item/citemattr.lua') if num(b, 'itemtypeid') == 107}
+data['uniqueEquipment'] = [
+    {'itemId': i, 'roleId': num(b, 'roleid')}
+    for i, b in records(src + '/item/cuniqueequipitem.lua')
+    if i in items and num(b, 'roleid') in roles
+]
 data['resolve'] = {str(i): {'items': nums(b, 'resolvegetitem'), 'nums': nums(b, 'resolvegetitemnum')}
                    for i, b in records(src + '/item/citemattr.lua') if i in role_item_ids}
 json.dump(data, open(out, 'w', encoding='utf8'), ensure_ascii=False, indent=1)

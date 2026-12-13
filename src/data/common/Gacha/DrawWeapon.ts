@@ -77,13 +77,21 @@ export default async function DrawWeapon(socket: any, poolId: number, count: num
     finish();
 }
 
-// Новый персонаж: если его уникальное оружие уже лежит в сумке — пробуждаем, забирая одну копию
-export async function AwakenFromBag(socket: any, roleId: number) {
-    // (UniqueEquipOfRole — из обычного импорта выше)
+const bagAwakenings = new WeakMap<object, Promise<void>>();
+
+// Пробуждение из сумки расходует одну копию оружия.
+export async function AwakenFromBag(socket: any, roleId: number, notify = true) {
     const uid = UniqueEquipOfRole(roleId);
     const role = socket.userData.PlayerInfo.Roles.find((r: any) => r.id === roleId);
     if (!uid || !role || (Number(role.specialWeaponLevel) || 0) > 0) return;
+    const pending = bagAwakenings.get(role);
+    if (pending) return pending;
     if (GetItemCount(socket.userData, uid) < 1) return;
-    await UseItem(socket, uid, 1);
-    Awaken(socket, role);
+    const awakening = UseItem(socket, uid, 1).then(() => { Awaken(socket, role, notify); });
+    bagAwakenings.set(role, awakening);
+    try {
+        await awakening;
+    } finally {
+        bagAwakenings.delete(role);
+    }
 }

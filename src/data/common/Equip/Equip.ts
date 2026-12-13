@@ -46,6 +46,14 @@ export function UniqueEquipOfRole(roleId: number): number {
     const id = roleCfg.get(roleId)?.uniqueequipid || 0;
     return uniqueLevels.has(id) ? id : 0;
 }
+const uniqueOwners = new Map<number, number>();
+for (const roleId of roleCfg.keys()) {
+    const itemId = UniqueEquipOfRole(roleId);
+    if (IsUniqueEquip(itemId)) uniqueOwners.set(itemId, roleId);
+}
+export function UniqueEquipOwner(itemId: number): number {
+    return uniqueOwners.get(itemId) || 0;
+}
 export function UniqueMaxLevel(itemId: number) {
     return Math.max(0, ...(uniqueLevels.get(itemId)?.keys() || []));
 }

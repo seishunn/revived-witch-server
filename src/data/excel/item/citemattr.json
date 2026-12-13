@@ -45358,6 +45358,98 @@
             "icon": 10532,
             "destribeTextID": 1800598,
             "destribe": "小孩子也能挥动的短剑，可以用来护身"
+        },
+        "95035": {
+            "id": 95035,
+            "name": "煌冰",
+            "nameTextID": 1803880,
+            "pinJi": 6,
+            "itemtypeid": 107,
+            "Rank": 50,
+            "icon": 14934,
+            "destribe": "由谢波契卡最寒冷的晶石制成，散发出的极光让人不寒而栗",
+            "destribeTextID": 1803881,
+            "maxNum": 1,
+            "page": 1,
+            "resolvegetitem": [
+                0,
+                0
+            ],
+            "resolvegetitemnum": [
+                0,
+                0
+            ],
+            "access": [],
+            "timeLimited": 0
+        },
+        "95083": {
+            "id": 95083,
+            "name": "炙冰",
+            "nameTextID": 1803842,
+            "pinJi": 6,
+            "itemtypeid": 107,
+            "Rank": 48,
+            "icon": 15172,
+            "destribe": "由极北神秘之地的特殊冰石制成，除了瑟希薇，其他人稍有触碰便会被无情冻伤",
+            "destribeTextID": 1803843,
+            "maxNum": 1,
+            "page": 1,
+            "resolvegetitem": [
+                0,
+                0
+            ],
+            "resolvegetitemnum": [
+                0,
+                0
+            ],
+            "access": [],
+            "timeLimited": 0
+        },
+        "95095": {
+            "id": 95095,
+            "name": "音律回响",
+            "nameTextID": 1803836,
+            "pinJi": 6,
+            "itemtypeid": 107,
+            "Rank": 47,
+            "icon": 15170,
+            "destribe": "原本是一支普通的话筒，在芙洛莱美妙歌声的滋润下，开始渐渐发生变化……",
+            "destribeTextID": 1803837,
+            "maxNum": 1,
+            "page": 1,
+            "resolvegetitem": [
+                0,
+                0
+            ],
+            "resolvegetitemnum": [
+                0,
+                0
+            ],
+            "access": [],
+            "timeLimited": 0
+        },
+        "95110": {
+            "id": 95110,
+            "name": "虎虎生威",
+            "nameTextID": 1803962,
+            "pinJi": 6,
+            "itemtypeid": 107,
+            "Rank": 62,
+            "icon": 15739,
+            "destribe": "别担心，只是被轻轻抚摸一下，绝对不会有事的，我保证！",
+            "destribeTextID": 1803963,
+            "maxNum": 1,
+            "page": 1,
+            "resolvegetitem": [
+                0,
+                0
+            ],
+            "resolvegetitemnum": [
+                0,
+                0
+            ],
+            "access": [],
+            "timeLimited": 0
         }
     }
 }

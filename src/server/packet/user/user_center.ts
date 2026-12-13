@@ -174,6 +174,8 @@ export default async function(socket:any, rawData:Buffer) {
     await SActiveActivities(socket)//活动列表 未修
     await SShareActivity(socket);//分享活动 未修
     require('../../../data/common/Battle/DungeonHp').Reset(socket, false); // вход в игру — отряд здоров (DungeonHp.ts)
+    const { AwakenFromBag } = require('../../../data/common/Gacha/DrawWeapon');
+    for (const role of User.PlayerInfo.Roles) await AwakenFromBag(socket, role.id, false);
     await SRoleList(socket);//角色列表 修复
     await SSendAssistRoles(socket);//发送助战信息 修复
     await SNeed2RenewShatteredZones(socket);//空包 

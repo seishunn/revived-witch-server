@@ -1,4 +1,8 @@
 {
+ "Разблокировать все наряды": "Unlock all outfits",
+ "Для выбранного аккаунта. Поддерживаемые клиентом наряды можно надеть, пока переключатель включён. Заново откройте «Сменить наряд» в игре.": "Applies to the selected account. You can equip supported outfits while the switch is on. Reopen Change Costumes in the game.",
+ "Все наряды разблокированы": "All outfits unlocked",
+ "Разблокировка нарядов отключена": "Outfit unlock disabled",
  "(Копия сохранится в папке settings/deleted на сервере.)": "(A copy will be saved in the settings/deleted folder on the server.)",
  "(добавлен)": "(added)",
  "(подсвечены": "(highlighted",

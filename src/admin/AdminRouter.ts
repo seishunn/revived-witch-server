@@ -253,6 +253,7 @@ function PlayerView(account: string) {
         exp: Number(data.PlayerInfo.UserInfo?.userexp) || 0,
         maxLevel: require('../data/common/Battle/Rewards').MaxPlayerLevel,
         admin: require('../data/common/User/AdminAccess').HasAdminAccess(data),
+        unlockAllSkins: require('../data/common/Role/Skins').AllSkinsUnlocked(data),
         currencies: Currencies.map(id => ({ id, number: GetItemCount(data, id) })),
         roles: (data.PlayerInfo.Roles || []).map((r: any) => ({ id: r.id, lv: r.lv })),
         items: (data.PlayerInfo.Bags || []).flatMap(([type, bag]: any) => (bag.items || []).map((i: any) => ({ bag: type, id: i.id, number: Number(i.number) || 0 }))),
@@ -309,7 +310,11 @@ router.post('/api/player/:account/item', async (req, res) => {
             const cur = GetItemCount(socket.userData, id);
             const delta = mode === 'add' ? target : target - cur;
             if (cur + delta < 0) return fail(res, 'количество не может быть меньше 0');
-            if (delta > 0) await AddItem(socket, [[id, delta]], !!req.body?.silent);
+            if (delta > 0) {
+                await AddItem(socket, [[id, delta]], !!req.body?.silent);
+                const owner = require('../data/common/Equip/Equip').UniqueEquipOwner(id);
+                if (owner) await require('../data/common/Gacha/DrawWeapon').AwakenFromBag(socket, owner);
+            }
             if (delta < 0) await UseItem(socket, id, -delta);
         }
         SyncOffline(socket, account);
@@ -358,6 +363,17 @@ router.post('/api/player/:account/admin', (req, res) => {
     require('../data/common/User/AdminAccess').SetAdminAccess(socket.userData, req.body.admin);
     SyncOffline(socket, account);
     console.log(`[Admin] игрок ${account}: доступ к GM-панели ${req.body.admin ? 'выдан' : 'снят'}`);
+    ok(res, { player: PlayerView(account) });
+});
+
+router.post('/api/player/:account/unlock-skins', (req, res) => {
+    const account = req.params.account;
+    const socket = SocketFor(account);
+    if (!socket?.userData?.PlayerInfo?.UserInfo) return fail(res, 'игрок не найден', 404);
+    const enabled = req.body?.enabled;
+    if (typeof enabled !== 'boolean') return fail(res, 'enabled: true или false');
+    require('../data/common/Role/Skins').SetAllSkinsUnlocked(socket, enabled);
+    SyncOffline(socket, account);
     ok(res, { player: PlayerView(account) });
 });
 

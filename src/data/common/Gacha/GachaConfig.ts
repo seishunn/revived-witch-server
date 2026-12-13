@@ -75,10 +75,12 @@ export function MarkDollSummonDiscountUsed(user: any, poolId: number) {
     (info.gachaDiscounts ??= {})[poolId] = true;
 }
 
-// UR-куклы: только те, что были UP в баннерах этой версии клиента (значит, вышли и есть в клиенте)
+// В общий пул входят UR из баннеров клиента и куклы, ресурсы которых проверены отдельно.
 const releasedUR = new Set<number>(
     data.pools.filter((p: any) => p.type === 1 && p.up > 0 && p.up < 1000).map((p: any) => p.up)
 );
+const additionalUR = new Set([12, 82, 85, 93, 98, 101, 104, 116, 117, 124]);
+export const HasFeaturedDollBanner = (roleId: number) => releasedUR.has(roleId);
 
 const candidates = (data.roles as any[]).filter(r =>
     r.id !== 1 && r.id !== 62 &&
@@ -89,7 +91,7 @@ const candidates = (data.roles as any[]).filter(r =>
 );
 
 export const RolesByRarity: Record<'ur' | 'ssr' | 'sr' | 'r', number[]> = {
-    ur:  candidates.filter(r => r.rarity === 4 && releasedUR.has(r.id)).map(r => r.id),
+    ur:  candidates.filter(r => r.rarity === 4 && (releasedUR.has(r.id) || additionalUR.has(r.id))).map(r => r.id),
     ssr: candidates.filter(r => r.rarity === 3).map(r => r.id),
     sr:  candidates.filter(r => r.rarity === 2).map(r => r.id),
     r:   candidates.filter(r => r.rarity === 1).map(r => r.id),

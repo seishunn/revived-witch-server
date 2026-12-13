@@ -283,6 +283,26 @@
       "goodId": 22,
       "skinId": 906911,
       "price": 980
+    },
+    {
+      "goodId": 228,
+      "skinId": 911602,
+      "price": 980
+    },
+    {
+      "goodId": 229,
+      "skinId": 911603,
+      "price": 980
+    },
+    {
+      "goodId": 230,
+      "skinId": 909302,
+      "price": 980
+    },
+    {
+      "goodId": 231,
+      "skinId": 909303,
+      "price": 980
     }
   ],
   "nextPackGoodId": 5001

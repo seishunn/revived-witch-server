@@ -7,6 +7,8 @@ import { IsFurnitureId } from '../Yard/Furniture';
 import ChristmasShops from '../Activity/client_christmas_shops.json';
 import { HasSkin, SkinByItem } from '../Role/Skins';
 import { IsFrameItem } from '../User/Heads';
+import { IsUniqueEquip, UniqueEquipOfRole } from '../Equip/Equip';
+import ClientGachaData from '../Gacha/clientdata.json';
 import ItemAttr from '../../excel/item/citemattr.json';
 import { GUILD_SHOP, GUILD_COIN, ShopGoods as GuildShopGoods, ShopLevel as GuildShopLevel, ShopRequiredLevel } from '../Guild/Guild';
 //
@@ -321,12 +323,19 @@ export const DOLL_EQUIP_SHOP = 16, UNIQUE_EQUIP_SHOP = 25;
     ] };
     const UNIQUE = [95008, 95010, 95013, 95056, 95070, 95017, 95011, 95063, 95038, 95099,
         95089, 95064, 95039, 95048, 95041, 95030, 95034, 95043, 95033, 95042, 95069, 95047];
+    const extraUnique = ClientGachaData.uniqueEquipment
+        .filter(({ roleId, itemId }) => UniqueEquipOfRole(roleId) === itemId)
+        .map(({ itemId }) => itemId)
+        .filter(itemId => IsUniqueEquip(itemId) && !UNIQUE.includes(itemId))
+        .sort((a, b) => a - b);
     Shops[UNIQUE_EQUIP_SHOP] = { shopType: 7, moneyType: String(CORE), goods: [
         ...UNIQUE.map((itemId, i) => ({ goodId: 2501 + i, itemId, itemSum: 1, moneyType: CORE, price: 2000, limit: 1 })),
+        ...extraUnique.map(itemId => ({ goodId: 3000 + itemId - 95000, itemId, itemSum: 1, moneyType: CORE, price: 2000, limit: 1 })),
         { goodId: 2601, itemId: 79001, itemSum: 30, moneyType: CORE, price: 10, limit: 10, reset: 'monthly' },
         { goodId: 2602, itemId: 79002, itemSum: 5, moneyType: CORE, price: 20, limit: 10, reset: 'monthly' },
         { goodId: 2603, itemId: 79004, itemSum: 1, moneyType: CORE, price: 200, limit: 1, reset: 'monthly' },
         ...UNIQUE.map((moneyType, i) => ({ goodId: 2701 + i, itemId: CORE, itemSum: 2000, moneyType, price: 1, limit: -1 })),
+        ...extraUnique.map(moneyType => ({ goodId: 3300 + moneyType - 95000, itemId: CORE, itemSum: 2000, moneyType, price: 1, limit: -1 })),
     ] };
 }
 

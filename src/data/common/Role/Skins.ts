@@ -44,12 +44,28 @@ export function HasSkin(user: any, skinId: number): boolean {
     return Stored(user).some(([, id]) => Number(id) === skinId);
 }
 
+export function AllSkinsUnlocked(user: any): boolean {
+    return user.PlayerInfo.UserInfo.unlockAllSkins === true;
+}
+
+function IsAvailableSkin(user: any, skinId: number): boolean {
+    return HasSkin(user, skinId) ||
+        (AllSkinsUnlocked(user) && require('../Shop/PaidShop').ShopSkinList().includes(skinId));
+}
+
+export function CanWearSkin(user: any, roleId: number, skinId: number): boolean {
+    return (RoleSkins.get(roleId) || []).includes(skinId) && IsAvailableSkin(user, skinId);
+}
+
 // Список нарядов куклы для окна нарядов (sgetroleskin)
 export function RoleSkinList(user: any, roleId: number) {
     const selling = new Set<number>(require('../Shop/PaidShop').SellingSkins());
-    return (RoleSkins.get(roleId) || []).map(id => [id, {
-        skinID: id, skinStatus: HasSkin(user, id) ? 1 : 0, isInSelling: selling.has(id) && !HasSkin(user, id) ? 1 : 0,
-    }] as [number, any]);
+    return (RoleSkins.get(roleId) || []).map(id => {
+        const available = IsAvailableSkin(user, id);
+        return [id, {
+            skinID: id, skinStatus: available ? 1 : 0, isInSelling: !available && selling.has(id) ? 1 : 0,
+        }] as [number, any];
+    });
 }
 
 // Коллекция и награды за неё
@@ -62,7 +78,7 @@ function Fetched(user: any): number[] {
 }
 export function SendOverview(socket: any) {
     socket.send(CmdID.item.sgetskinoverview, def('sgetskinoverview').Marshal({
-        skins: OverviewIds.map(id => [id, HasSkin(socket.userData, id) ? 1 : 0] as [number, number]),
+        skins: OverviewIds.map(id => [id, IsAvailableSkin(socket.userData, id) ? 1 : 0] as [number, number]),
     }));
 }
 export function SendCollectTasks(socket: any) {
@@ -107,6 +123,30 @@ export function TakeSkinItems(socket: any, items: [number, number][]): [number, 
     });
 }
 
+function ResetUnavailableSkins(user: any): [number, number][] {
+    const changed: [number, number][] = [];
+    for (const role of user.PlayerInfo.Roles || []) {
+        const roleId = Number(role.id), skinId = Number(role.skin);
+        const base = RoleSkins.get(roleId)?.[0];
+        if (base && skinId && !CanWearSkin(user, roleId, skinId)) {
+            role.skin = base;
+            changed.push([roleId, base]);
+        }
+    }
+    return changed;
+}
+
+export function SetAllSkinsUnlocked(socket: any, enabled: boolean) {
+    const user = socket.userData;
+    user.PlayerInfo.UserInfo.unlockAllSkins = enabled;
+    const changed = enabled ? [] : ResetUnavailableSkins(user);
+    if (socket.offline) return;
+    for (const [roleId, skin2Change] of changed) {
+        socket.send(CmdID.item.schangeskin, def('schangeskin').Marshal({ roleId, skin2Change }));
+    }
+    SendOverview(socket);
+}
+
 // При входе: предметы-наряды из сумок → наряды; надетый чужой наряд (раньше были открыты все) → обычный
 export function FixOnLogin(user: any) {
     const fake = { userData: user, offline: true, send() {} };
@@ -118,12 +158,5 @@ export function FixOnLogin(user: any) {
         }
         if (bag.items && keep.length !== bag.items.length) bag.items = keep;
     }
-    for (const role of user.PlayerInfo.Roles || []) {
-        const sk = Number(role.skin);
-        if (sk && !HasSkin(user, sk)) {
-            const base = (RoleSkins.get(Number(role.id)) || [])[0];
-            console.log(`[Наряды] кукла ${role.id}: наряд ${sk} не получен — надет обычный ${base}`);
-            role.skin = base;
-        }
-    }
+    ResetUnavailableSkins(user);
 }

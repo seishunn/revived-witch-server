@@ -195,6 +195,7 @@ RESTORE_PATCHES = (
     "logic/protocolhandler/protocol/notify/sallunlockfunc.lua",
     "logic/protocolhandler/protocol/chat/schangesubchannel.lua",
     "data/exceldata/recharge/ccommoditclothes.lua",
+    "logic/dialog/shop/fashionbuydialog.lua",
 )
 
 

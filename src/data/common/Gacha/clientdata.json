@@ -2291,6 +2291,11 @@
    "name": "年幼阿卡莎"
   },
   {
+   "id": 93,
+   "rarity": 4,
+   "name": "灾厄医生"
+  },
+  {
    "id": 94,
    "rarity": 4,
    "name": "女神达娜"
@@ -2389,6 +2394,11 @@
    "id": 115,
    "rarity": 4,
    "name": "永夜诺忒娜"
+  },
+  {
+   "id": 116,
+   "rarity": 4,
+   "name": "渡魂者"
   },
   {
    "id": 117,
@@ -2772,6 +2782,10 @@
    "roleid": 92
   },
   {
+   "id": 40092,
+   "roleid": 93
+  },
+  {
    "id": 40094,
    "roleid": 95
   },
@@ -2850,6 +2864,10 @@
   {
    "id": 40114,
    "roleid": 115
+  },
+  {
+   "id": 40115,
+   "roleid": 116
   },
   {
    "id": 40116,
@@ -2972,6 +2990,7 @@
   90,
   91,
   92,
+  93,
   94,
   95,
   97,
@@ -2992,6 +3011,7 @@
   112,
   113,
   115,
+  116,
   117,
   119,
   120,
@@ -3035,6 +3055,304 @@
    "num1": 1,
    "item2": 35012,
    "num2": 5
+  }
+ ],
+ "uniqueEquipment": [
+  {
+   "itemId": 95006,
+   "roleId": 6
+  },
+  {
+   "itemId": 95008,
+   "roleId": 8
+  },
+  {
+   "itemId": 95010,
+   "roleId": 10
+  },
+  {
+   "itemId": 95011,
+   "roleId": 11
+  },
+  {
+   "itemId": 95013,
+   "roleId": 13
+  },
+  {
+   "itemId": 95017,
+   "roleId": 17
+  },
+  {
+   "itemId": 95023,
+   "roleId": 23
+  },
+  {
+   "itemId": 95025,
+   "roleId": 25
+  },
+  {
+   "itemId": 95029,
+   "roleId": 29
+  },
+  {
+   "itemId": 95030,
+   "roleId": 30
+  },
+  {
+   "itemId": 95033,
+   "roleId": 33
+  },
+  {
+   "itemId": 95034,
+   "roleId": 34
+  },
+  {
+   "itemId": 95035,
+   "roleId": 35
+  },
+  {
+   "itemId": 95038,
+   "roleId": 38
+  },
+  {
+   "itemId": 95039,
+   "roleId": 39
+  },
+  {
+   "itemId": 95041,
+   "roleId": 41
+  },
+  {
+   "itemId": 95042,
+   "roleId": 42
+  },
+  {
+   "itemId": 95043,
+   "roleId": 43
+  },
+  {
+   "itemId": 95047,
+   "roleId": 47
+  },
+  {
+   "itemId": 95048,
+   "roleId": 48
+  },
+  {
+   "itemId": 95051,
+   "roleId": 51
+  },
+  {
+   "itemId": 95053,
+   "roleId": 53
+  },
+  {
+   "itemId": 95055,
+   "roleId": 55
+  },
+  {
+   "itemId": 95056,
+   "roleId": 56
+  },
+  {
+   "itemId": 95059,
+   "roleId": 59
+  },
+  {
+   "itemId": 95063,
+   "roleId": 63
+  },
+  {
+   "itemId": 95064,
+   "roleId": 64
+  },
+  {
+   "itemId": 95065,
+   "roleId": 65
+  },
+  {
+   "itemId": 95066,
+   "roleId": 66
+  },
+  {
+   "itemId": 95069,
+   "roleId": 69
+  },
+  {
+   "itemId": 95070,
+   "roleId": 70
+  },
+  {
+   "itemId": 95071,
+   "roleId": 71
+  },
+  {
+   "itemId": 95072,
+   "roleId": 72
+  },
+  {
+   "itemId": 95079,
+   "roleId": 79
+  },
+  {
+   "itemId": 95080,
+   "roleId": 80
+  },
+  {
+   "itemId": 95081,
+   "roleId": 81
+  },
+  {
+   "itemId": 95082,
+   "roleId": 82
+  },
+  {
+   "itemId": 95083,
+   "roleId": 83
+  },
+  {
+   "itemId": 95084,
+   "roleId": 84
+  },
+  {
+   "itemId": 95085,
+   "roleId": 85
+  },
+  {
+   "itemId": 95088,
+   "roleId": 88
+  },
+  {
+   "itemId": 95089,
+   "roleId": 89
+  },
+  {
+   "itemId": 95090,
+   "roleId": 90
+  },
+  {
+   "itemId": 95091,
+   "roleId": 91
+  },
+  {
+   "itemId": 95092,
+   "roleId": 92
+  },
+  {
+   "itemId": 95093,
+   "roleId": 93
+  },
+  {
+   "itemId": 95094,
+   "roleId": 94
+  },
+  {
+   "itemId": 95095,
+   "roleId": 95
+  },
+  {
+   "itemId": 95097,
+   "roleId": 97
+  },
+  {
+   "itemId": 95098,
+   "roleId": 98
+  },
+  {
+   "itemId": 95099,
+   "roleId": 99
+  },
+  {
+   "itemId": 95100,
+   "roleId": 100
+  },
+  {
+   "itemId": 95101,
+   "roleId": 101
+  },
+  {
+   "itemId": 95102,
+   "roleId": 102
+  },
+  {
+   "itemId": 95103,
+   "roleId": 103
+  },
+  {
+   "itemId": 95104,
+   "roleId": 104
+  },
+  {
+   "itemId": 95105,
+   "roleId": 105
+  },
+  {
+   "itemId": 95106,
+   "roleId": 106
+  },
+  {
+   "itemId": 95107,
+   "roleId": 107
+  },
+  {
+   "itemId": 95108,
+   "roleId": 108
+  },
+  {
+   "itemId": 95109,
+   "roleId": 109
+  },
+  {
+   "itemId": 95110,
+   "roleId": 110
+  },
+  {
+   "itemId": 95111,
+   "roleId": 111
+  },
+  {
+   "itemId": 95112,
+   "roleId": 112
+  },
+  {
+   "itemId": 95113,
+   "roleId": 113
+  },
+  {
+   "itemId": 95115,
+   "roleId": 115
+  },
+  {
+   "itemId": 95116,
+   "roleId": 116
+  },
+  {
+   "itemId": 95117,
+   "roleId": 117
+  },
+  {
+   "itemId": 95119,
+   "roleId": 119
+  },
+  {
+   "itemId": 95120,
+   "roleId": 120
+  },
+  {
+   "itemId": 95121,
+   "roleId": 121
+  },
+  {
+   "itemId": 95122,
+   "roleId": 122
+  },
+  {
+   "itemId": 95123,
+   "roleId": 123
+  },
+  {
+   "itemId": 95124,
+   "roleId": 124
   }
  ],
  "resolve": {
@@ -3898,6 +4216,16 @@
     0
    ]
   },
+  "40092": {
+   "items": [
+    781093,
+    0
+   ],
+   "nums": [
+    1,
+    0
+   ]
+  },
   "40094": {
    "items": [
     78195,
@@ -4091,6 +4419,16 @@
   "40114": {
    "items": [
     781115,
+    0
+   ],
+   "nums": [
+    1,
+    0
+   ]
+  },
+  "40115": {
+   "items": [
+    781116,
     0
    ],
    "nums": [
