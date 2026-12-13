@@ -1375,7 +1375,7 @@ document.addEventListener('change', e => {
 });
 document.addEventListener('focusout', ipDone);
 const itemName = id => (CAT.items[id]?.name || 'предмет') + ' (' + id + ')';
-const roleName = id => { const r = CAT.roles[id]; return r ? (r.name + (r.title ? ' — ' + r.title : '')) : ('#' + id); };
+const roleName = id => { const r = CAT.roles[id]; return r?.name ? (r.name + (r.title ? ' — ' + r.title : '')) : ('#' + id); };
 const roleTag = id => { const r = RAR[CAT.roles[id]?.rarity]; return r ? `<span class="tag ${r}">${r.toUpperCase()}</span>` : ''; };
 const CURRENCIES = [35001, 35002, 35011, 35012, 35003];
 const ava = (id, big) => `<img class="ava${big ? ' big' : ''} ${RAR[CAT.roles[id]?.rarity] || ''}" src="/admin/img/role_${id}.png" alt="" loading="lazy" onerror="this.style.visibility='hidden'">`;

@@ -37,6 +37,7 @@ const ok = (res: Response, data: any = {}) => res.json({ ok: true, ...data });
 const fail = (res: Response, error: string, code = 400) => res.status(code).json({ ok: false, error });
 
 // ---------- справочник (из клиента) ----------
+const restoredRoleCatalog = require('./restored-role-catalog.json') as Record<string, { name: string; title: string; rarity: number }>;
 const serverItems = new Set<number>(Object.values((ServerItemAttr as any).Data ?? ServerItemAttr).map((r: any) => r.id));
 let catalogCache: any = null;
 export function Catalog() {
@@ -44,6 +45,12 @@ export function Catalog() {
     const file = path.join(CacheDir, 'catalog.json');
     if (!fs.existsSync(file)) return null;
     catalogCache = JSON.parse(fs.readFileSync(file, 'utf8'));
+    for (const [id, fallback] of Object.entries(restoredRoleCatalog)) {
+        const role = (catalogCache.roles[id] ??= {});
+        role.name = role.name?.trim() || fallback.name;
+        role.title = role.title?.trim() || fallback.title;
+        role.rarity ||= fallback.rarity;
+    }
     // предмет можно выдать/продавать, только если он есть и в таблицах сервера
     for (const [id, it] of Object.entries<any>(catalogCache.items)) it.server = serverItems.has(Number(id));
     return catalogCache;
