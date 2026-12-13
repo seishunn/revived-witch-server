@@ -4,7 +4,7 @@
 // Данные баннеров — из клиента: weapondata.json (tools/export_weapon_data.py).
 import WeaponData from './weapondata.json';
 import { ReadSettings, WriteSettings } from '../../../admin/SettingsFile';
-import { IsEquip, IsUniqueEquip } from '../Equip/Equip';
+import { IsEquip, IsUniqueEquip, UniqueEquipOfRole } from '../Equip/Equip';
 import { RolesByRarity } from './GachaConfig';
 
 const data = WeaponData as any;
@@ -13,6 +13,14 @@ export const Tiers: Tier[] = ['unique', 'legendary', 'gold', 'material'];
 
 const details = new Map<number, number[]>(Object.entries<number[]>(data.details).map(([k, v]) => [Number(k), v]));
 const uniqueRole = new Map<number, number>(Object.entries<number>(data.unique).map(([k, v]) => [Number(k), v]));
+// Оружие Синмары, Грасин и Аурис есть у клиента, но отсутствует в исходных группах Recollection Summon.
+const additionalUnique: number[] = [];
+for (const roleId of [82, 93, 116]) {
+    const itemId = UniqueEquipOfRole(roleId);
+    if (!IsUniqueEquip(itemId)) continue;
+    uniqueRole.set(itemId, roleId);
+    additionalUnique.push(itemId);
+}
 const pools = new Map<number, any>((data.pools as any[]).map(p => [p.id, p]));
 const obtainableRoles = new Set<number>([...RolesByRarity.ur, ...RolesByRarity.ssr, ...RolesByRarity.sr, ...RolesByRarity.r]);
 
@@ -22,7 +30,7 @@ function PoolGroups(poolId: number) {
     const g = show.length >= 5 ? show.slice(1) : show;
     const list = (id: number, ok: (i: number) => boolean) => (details.get(id) || []).filter(ok);
     return {
-        unique: list(g[0], IsUniqueEquip),
+        unique: details.has(g[0]) ? [...new Set([...list(g[0], IsUniqueEquip), ...additionalUnique])] : [],
         legendary: list(g[1], IsEquip),
         gold: list(g[2], IsEquip),
         material: list(g[3], () => true),
