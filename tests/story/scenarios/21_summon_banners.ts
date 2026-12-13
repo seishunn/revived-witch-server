@@ -76,7 +76,7 @@ run(async()=>{
  await request(2,1);
  assert.equal(last.sdrawcard.cards.length,10);
  assert.equal(balance(costs.moneyId),soul-costs.moneyNum-costs.moneyNumTen);
- assert.equal(balance(35001),diamonds);
+ if (costs.moneyId !== 35001) assert.equal(balance(35001),diamonds);
  const lastDraw=last.sdrawcard;
  await request(4,1);
  await request(1,999);
